@@ -192,8 +192,21 @@ if (process.env.NODE_ENV === 'production') {
   // Anything not served as a static/prerendered file above: serve the
   // matching SPA page for known routes, and a real 404 for everything
   // else — no more soft-404s where unknown URLs return HTTP 200.
+  const LEGACY_REDIRECTS = {
+    '/wedding': '/portfolio/wedding',
+    '/packages': '/wedding-photography-packages-bangalore',
+  };
+
   app.get('/*splat', async (req, res) => {
     const reqPath = (req.path.replace(/\/+$/, '') || '/');
+
+    // Addresses from the previous site that Search Console still reports as
+    // 404 — send them (and their rankings) to the matching current page.
+    const legacy = LEGACY_REDIRECTS[reqPath.toLowerCase()];
+    if (legacy) {
+      const query = req.originalUrl.includes('?') ? req.originalUrl.slice(req.originalUrl.indexOf('?')) : '';
+      return res.redirect(301, legacy + query);
+    }
 
     if (STATIC_ROUTES.has(reqPath) || ADMIN_ROUTES.has(reqPath)) {
       return sendRoute(res, reqPath);
