@@ -416,15 +416,19 @@ export const landingPages = [
         heading: 'Where we have worked',
         paragraphs: ['Outside India, our team has photographed and filmed in:'],
         bullets: [
-          'France',
+          'France — see [pre-wedding shoots in Paris](/pre-wedding-shoot-paris)',
           'Italy',
           'Switzerland',
           'Thailand',
-          'Dubai, United Arab Emirates',
+          'Dubai, United Arab Emirates — see [pre-wedding shoots in Dubai](/pre-wedding-shoot-dubai)',
           'The Netherlands',
           'Brussels, Belgium',
           'Sydney, Australia — [Naveen & Kate](/portfolio/wedding/naveen-kate), a high-fashion wedding celebration photographed and filmed by our team',
         ],
+      },
+      {
+        heading: 'Destination pre-wedding shoots',
+        paragraphs: ['Planning a couple shoot abroad before the wedding? See our guides to [pre-wedding shoots in Paris](/pre-wedding-shoot-paris), [Dubai](/pre-wedding-shoot-dubai) and [Europe](/pre-wedding-shoot-europe).'],
       },
       {
         heading: 'How destination weddings work',
@@ -457,6 +461,214 @@ export const landingPages = [
       type: 'Service', serviceType: 'Destination wedding photography',
       areaServed: ['India', 'France', 'Italy', 'Switzerland', 'Thailand', 'United Arab Emirates', 'Netherlands', 'Belgium', 'Australia'],
     },
+  },
+
+  // 6a ────────────────────────────────────────────────────────────────────
+  {
+    path: '/pre-wedding-shoot-paris',
+    hub: 'locations',
+    navLabel: 'Pre-Wedding Shoot in Paris',
+    primaryKeyword: 'pre wedding shoot in paris',
+    metaTitle: 'Pre-Wedding Shoot in Paris from Bangalore | Shoot At Sight',
+    metaDescription: 'Plan a pre-wedding shoot in Paris with a Bengaluru studio that has filmed couples there: Eiffel Tower views, the Louvre and Montmartre. Timing, visas, cost.',
+    eyebrow: 'Destination pre-wedding shoot',
+    h1: 'Pre-Wedding Shoot in Paris',
+    intro: [
+      'Paris is one of the most asked-for pre-wedding destinations, and one we know first-hand: our team has photographed and filmed couples at the Eiffel Tower, the Louvre and Sacré-Cœur.',
+      'We are a Bengaluru studio. Here is where we shoot in Paris, the best time to go, what to plan from India and how the shoot is priced.',
+    ],
+    hero: { src: `${DEST}/paris-eiffel-bridge.webp`, alt: 'A couple on a Paris bridge, framed by its steel arches, with the Eiffel Tower behind them' },
+    galleryTitle: 'From our Paris shoots',
+    gallery: [
+      { src: `${DEST}/paris-louvre.webp`, caption: 'The Louvre', alt: 'Bride in a lace gown and groom in a black suit in front of the Louvre glass pyramid' },
+      { src: `${DEST}/paris-sacre-coeur.webp`, caption: 'Sacré-Cœur, Montmartre', alt: 'A couple beside a vintage red car below the domes of Sacré-Cœur' },
+      { src: `${DEST}/paris-courtyard.webp`, caption: 'A Parisian courtyard', alt: 'A long red fabric caught in the wind as a couple poses in a grand Parisian courtyard' },
+    ],
+    video: {
+      src: `${MEDIA}/film-videos/manisha-akarsh.mp4`,
+      poster: `${MEDIA}/film-videos/manisha-akarsh-poster.webp`,
+      title: 'Manisha & Akarsh — pre-wedding film, Paris',
+    },
+    sections: [
+      {
+        heading: 'Our pre-wedding films in Paris',
+        paragraphs: ['Manisha & Akarsh and Arjun & Shivangi both chose Paris for their pre-wedding films. Watch them, with our other pre-wedding films, on the [films page](/films).'],
+      },
+      {
+        heading: 'Where we shoot in Paris',
+        bullets: [
+          'The Eiffel Tower — from the bridges along the Seine and the viewpoints around it, where the tower frames the couple',
+          'The Louvre — the glass pyramid and the palace courtyards, best before the crowds arrive',
+          'Montmartre and Sacré-Cœur — cobbled lanes, steps and the white domes above the city',
+          'Classic Paris streets and courtyards — stone façades, iron balconies and cafés for a quieter, editorial look',
+        ],
+      },
+      {
+        heading: 'Best time for a Paris pre-wedding shoot',
+        paragraphs: [
+          'Spring (April to June) and early autumn (September and October) usually bring mild weather and soft light. Summer is the busiest season at the landmarks; winter is cold, with short days.',
+          'Whatever the month, we start at sunrise at the busiest landmarks. The light is at its best and the squares are almost empty, which is how the open, uncrowded frames in our Paris films were made.',
+        ],
+      },
+      {
+        heading: 'Planning a Paris shoot from India',
+        bullets: [
+          'Indian passport holders need a Schengen visa for France — apply well before your travel dates',
+          'Covering several landmarks is easier over two mornings than in one rushed day',
+          'Some landmarks and private courtyards need permission for professional shoots — we check this while planning',
+          'Bring one or two outfits per location: gowns and suits, or Indian wear, both photograph beautifully against Paris stone',
+          'Paris is easy to combine with other cities on the same visa — see [pre-wedding shoots in Europe](/pre-wedding-shoot-europe)',
+        ],
+      },
+      {
+        heading: 'Paris pre-wedding shoot cost',
+        paragraphs: [
+          'Paris shoots are quoted individually, based on the number of shoot days, the locations and the team. Travel and accommodation are billed separately.',
+          'Pre-wedding shoots can be booked on their own or with wedding coverage — see [packages and pricing](/wedding-photography-packages-bangalore) and [destination wedding photography](/destination-wedding-photographer).',
+        ],
+      },
+    ],
+    faqs: [
+      { q: 'Have you done pre-wedding shoots in Paris?', a: 'Yes. Our team has photographed and filmed pre-wedding shoots in Paris, including the films of Manisha & Akarsh and Arjun & Shivangi.' },
+      { q: 'How much does a pre-wedding shoot in Paris cost?', a: 'Paris shoots are quoted individually, based on shoot days, locations and team size. Travel and accommodation are billed separately. Send us your dates for a quote.' },
+      { q: 'Do we need a visa for a pre-wedding shoot in Paris?', a: 'Indian passport holders need a Schengen visa to travel to France. Apply well ahead of your travel dates.' },
+      { q: 'What is the best time of day to shoot at the Eiffel Tower?', a: 'Sunrise. The light is soft and the viewpoints are far less crowded than later in the day.' },
+    ],
+    schema: { type: 'Service', serviceType: 'Pre-wedding photography', areaServed: 'Paris' },
+  },
+
+  // 6b ────────────────────────────────────────────────────────────────────
+  {
+    path: '/pre-wedding-shoot-dubai',
+    hub: 'locations',
+    navLabel: 'Pre-Wedding Shoot in Dubai',
+    primaryKeyword: 'pre wedding shoot in dubai',
+    metaTitle: 'Pre-Wedding Shoot in Dubai from Bangalore | Shoot At Sight',
+    metaDescription: 'Plan a pre-wedding shoot in Dubai with a Bengaluru studio that has shot there: the Burj Khalifa, the Dubai Frame and skyline sunsets. Best months and cost.',
+    eyebrow: 'Destination pre-wedding shoot',
+    h1: 'Pre-Wedding Shoot in Dubai',
+    intro: [
+      'Dubai gives a pre-wedding shoot a look that is bold and modern: glass towers, golden landmarks and skyline sunsets, a short flight from India.',
+      'Our team has photographed and filmed pre-wedding shoots in Dubai, including [Srinidhi & Ramya](/portfolio/pre-wedding/srinidhi-and-ramya). Here is where we shoot, when to go and how it is priced.',
+    ],
+    hero: { src: `${DEST}/dubai-burj-khalifa.webp`, alt: 'A couple on a terrace with the Burj Khalifa rising behind them' },
+    galleryTitle: 'From our Dubai shoots',
+    gallery: [
+      { src: `${DEST}/dubai-frame.webp`, caption: 'The Dubai Frame', alt: 'A couple walking towards the camera with the golden Dubai Frame behind' },
+      { src: `${DEST}/dubai-sunset.webp`, caption: 'Dubai skyline at sunset', alt: 'A couple in silhouette under a white arch, with the Dubai skyline at sunset' },
+    ],
+    video: {
+      src: `${MEDIA}/film-videos/srinidhi-ramya.mp4`,
+      poster: `${MEDIA}/film-videos/srinidhi-ramya-poster.webp`,
+      title: 'Srinidhi & Ramya — pre-wedding film, Dubai',
+    },
+    sections: [
+      {
+        heading: 'Where we shoot in Dubai',
+        bullets: [
+          'Downtown and the Burj Khalifa — terraces and promenades with the tower rising behind the couple',
+          'The Dubai Frame — the golden frame makes a striking backdrop for walking shots',
+          'Skyline viewpoints at sunset — silhouettes and warm light over the city',
+          'The desert outside the city — dunes at sunrise or sunset, for couples who want a contrast to the skyline',
+        ],
+      },
+      {
+        heading: 'Best time for a Dubai pre-wedding shoot',
+        paragraphs: [
+          'November to March is the most comfortable time, with warm days and cooler evenings. From May to September it is very hot, so shoots are kept to the hour after sunrise and the hour before sunset.',
+          'Golden hour suits Dubai in any month: the glass towers glow, and the heat is easier on the couple and on outfits.',
+        ],
+      },
+      {
+        heading: 'Planning a Dubai shoot from India',
+        bullets: [
+          'Most Indian passport holders need a UAE visa arranged before travel',
+          'Some hotels, malls and landmarks need permission for professional shoots — we check this while planning',
+          'Two or three outfits work well: one for the skyline, one for sunset, and Indian wear if you want it',
+          'Light, breathable fabrics photograph well and are kinder in the heat',
+        ],
+      },
+      {
+        heading: 'Dubai pre-wedding shoot cost',
+        paragraphs: [
+          'Dubai shoots are quoted individually, based on shoot days, locations and team size. Travel and accommodation are billed separately.',
+          'See all our [pre-wedding films](/films), or [destination wedding photography](/destination-wedding-photographer) if your wedding is abroad too.',
+        ],
+      },
+    ],
+    faqs: [
+      { q: 'Have you done pre-wedding shoots in Dubai?', a: 'Yes. Our team has photographed and filmed pre-wedding shoots in Dubai, including Srinidhi & Ramya, at the Burj Khalifa, the Dubai Frame and the skyline at sunset.' },
+      { q: 'What is the best month for a pre-wedding shoot in Dubai?', a: 'November to March is the most comfortable. In the summer months we shoot only around sunrise and sunset because of the heat.' },
+      { q: 'How much does a pre-wedding shoot in Dubai cost?', a: 'Dubai shoots are quoted individually, based on shoot days, locations and team size. Travel and accommodation are billed separately.' },
+    ],
+    schema: { type: 'Service', serviceType: 'Pre-wedding photography', areaServed: 'Dubai' },
+  },
+
+  // 6c ────────────────────────────────────────────────────────────────────
+  {
+    path: '/pre-wedding-shoot-europe',
+    hub: 'locations',
+    navLabel: 'Pre-Wedding Shoot in Europe',
+    primaryKeyword: 'pre wedding shoot in europe',
+    metaTitle: 'Pre-Wedding Shoot in Europe from Bangalore | Shoot At Sight',
+    metaDescription: 'Pre-wedding shoots in Europe by a Bengaluru studio that has worked in France, Switzerland, Italy, the Netherlands and Belgium. Locations, seasons and visas.',
+    eyebrow: 'Destination pre-wedding shoot',
+    h1: 'Pre-Wedding Shoot in Europe',
+    intro: [
+      'Mountain meadows, canal villages and old city streets — Europe offers more variety for a pre-wedding shoot than almost anywhere, often within one trip.',
+      'Our Bengaluru team has photographed and filmed in France, Switzerland, Italy, the Netherlands and Belgium. Here is how a European pre-wedding shoot works.',
+    ],
+    hero: { src: `${DEST}/canal-boat.webp`, alt: 'A couple in a red wooden boat on a narrow canal lined with hydrangeas' },
+    galleryTitle: 'From our shoots in Europe',
+    gallery: [
+      { src: `${DEST}/alpine-meadow.webp`, caption: 'An alpine meadow', alt: 'A woman reading in a green mountain meadow with snow-capped peaks behind' },
+      { src: `${DEST}/europe-street.webp`, caption: 'Old city streets', alt: 'A couple in long coats embracing on a quiet European street' },
+      { src: `${DEST}/paris-sacre-coeur.webp`, caption: 'Montmartre, Paris', alt: 'A couple beside a vintage red car below the domes of Sacré-Cœur' },
+    ],
+    video: {
+      src: `${MEDIA}/film-videos/shweta-madhu.mp4`,
+      poster: `${MEDIA}/film-videos/shweta-madhu-poster.webp`,
+      title: 'Shweta & Madhu — pre-wedding film, Europe',
+    },
+    sections: [
+      {
+        heading: 'Where we have shot in Europe',
+        bullets: [
+          'France — Paris landmarks and streets; see [pre-wedding shoots in Paris](/pre-wedding-shoot-paris)',
+          'Switzerland — alpine meadows, lakes and snow-capped peaks',
+          'Italy — old towns, lakes and coastline',
+          'The Netherlands — canal villages, boats and flower-lined waterways',
+          'Belgium — Brussels and its historic old town',
+        ],
+      },
+      {
+        heading: 'One trip, several countries',
+        paragraphs: [
+          'France, Switzerland, Italy, the Netherlands and Belgium are all in the Schengen area, so one Schengen visa covers them on a single trip. Many couples pair a city with a landscape — Paris with the Swiss Alps, or Brussels with a Dutch canal village — for two very different looks in one film.',
+        ],
+      },
+      {
+        heading: 'Best time for a pre-wedding shoot in Europe',
+        bullets: [
+          'Late spring to early autumn (May to September) — green meadows, long days and open mountain roads',
+          'April and May — spring flowers in the Netherlands',
+          'Winter — snow in the Alps and festive city streets, with shorter days and cold weather to plan for',
+        ],
+      },
+      {
+        heading: 'Cost and planning',
+        paragraphs: [
+          'European pre-wedding shoots are quoted individually, based on the countries, shoot days and team. Travel and accommodation are billed separately.',
+          'Tell us the places you have in mind and we will help plan a route that fits the light and your dates. See all our [pre-wedding films](/films) and [destination wedding photography](/destination-wedding-photographer).',
+        ],
+      },
+    ],
+    faqs: [
+      { q: 'Which countries in Europe have you shot in?', a: 'Our team has photographed and filmed in France, Switzerland, Italy, the Netherlands and Belgium.' },
+      { q: 'Can we shoot in more than one country on one trip?', a: 'Yes. France, Switzerland, Italy, the Netherlands and Belgium are all in the Schengen area, so one Schengen visa covers them, and we can plan a route across them.' },
+      { q: 'How much does a pre-wedding shoot in Europe cost?', a: 'It is quoted individually, based on the countries, shoot days and team size. Travel and accommodation are billed separately.' },
+    ],
+    schema: { type: 'Service', serviceType: 'Pre-wedding photography', areaServed: ['France', 'Switzerland', 'Italy', 'Netherlands', 'Belgium'] },
   },
 
   // 7 ─────────────────────────────────────────────────────────────────────
