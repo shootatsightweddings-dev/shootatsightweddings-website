@@ -17,7 +17,7 @@ const Blog = () => {
   const container = useRef();
 
   useSEO({
-    title: 'Wedding Photography Journal & Guides | Shoot At Sight',
+    title: 'Wedding & Pre-Wedding Planning Guides | Shoot At Sight',
     description: 'Guides on planning your shoot, choosing locations around Bangalore and looking natural on camera, from Shoot At Sight Weddings.',
   });
   const [posts, setPosts] = useState([]);

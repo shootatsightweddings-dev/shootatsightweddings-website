@@ -40,8 +40,8 @@ const Films = () => {
   }));
 
   useSEO({
-    title: 'Cinematic Wedding Films in Bangalore | Shoot At Sight',
-    description: 'Wedding films from short highlight reels to full documentary edits. Watch real films by Shoot At Sight Weddings.',
+    title: 'Wedding Films & Pre-Wedding Videos, Bangalore | Shoot At Sight',
+    description: 'Watch 12 real wedding and pre-wedding films from Bangalore, Udupi, Sydney, Paris and Dubai: cinematic highlight and full-length films by Shoot At Sight.',
     jsonLd: videosJsonLd,
   });
 

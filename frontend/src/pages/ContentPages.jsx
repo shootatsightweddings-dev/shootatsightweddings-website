@@ -28,7 +28,9 @@ function PageContent({kind,slug}) {
     areaServed:page.areaServed?{'@type':'City',name:page.areaServed}:undefined,
     url:`${origin}/${plural}/${page.slug}`,
   }] : [];
-  useSEO({title:page?.metaTitle || title,description:page?.metaDescription || page?.body?.split('\n')[0] || `Explore ${plural} from Shoot At Sight Weddings.`,canonicalUrl:page?.canonicalUrl,ogImage:page?.heroImage || undefined,jsonLd:schema,noindex:!!slug&&!page});
+  const hubTitle=kind==='service'?'Wedding Photography & Film Services | Shoot At Sight':'Where We Shoot: Bangalore, India & Abroad | Shoot At Sight';
+  const hubDescription=kind==='service'?'Wedding photography, cinematic films, pre-wedding shoots and drone coverage from a Bangalore studio. Packages from ₹1.7 lakh, rated 5.0 on WedMeGood.':'Based in Bangalore, shooting weddings across India and abroad: Udupi, Hyderabad, Mysore, Paris, Dubai, Europe and Sydney. See where we have worked.';
+  useSEO({title:page?.metaTitle || (slug?title:hubTitle),description:page?.metaDescription || page?.body?.split('\n')[0] || (slug?`Explore ${plural} from Shoot At Sight Weddings.`:hubDescription),canonicalUrl:page?.canonicalUrl,ogImage:page?.heroImage || undefined,jsonLd:schema,noindex:!!slug&&!page});
   if(result.loading)return <div className="content-page container section-padding"><p>Loading…</p></div>;
   return <div className="content-page container section-padding">
     <Breadcrumbs currentLabel={page?.title}/>

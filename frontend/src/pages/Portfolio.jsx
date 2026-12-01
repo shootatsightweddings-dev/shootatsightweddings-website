@@ -83,8 +83,8 @@ const Portfolio = () => {
   const featuredTitle = portfolioContent.featuredTitle || defaultPortfolio.featuredTitle;
 
   useSEO({
-    title: `${portfolioHeading} | Shoot At Sight Weddings`,
-    description: "Browse real Bangalore and destination weddings, pre-wedding shoots and cinematic films, with venue, city and coverage detail for each.",
+    title: 'Wedding Portfolio: Real Bangalore Weddings | Shoot At Sight',
+    description: "Full galleries from real weddings in Bangalore, Udupi, Hyderabad and Sydney, plus pre-wedding shoots in Paris and Dubai. Rated 5.0 by 83 couples.",
     ogImage: portfolioHeroImages[0],
   });
 

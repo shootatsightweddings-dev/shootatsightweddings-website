@@ -128,8 +128,8 @@ const FAQ = () => {
   };
 
   useSEO({
-    title: "Wedding Photography FAQ | Booking, Pricing & Delivery | Shoot At Sight",
-    description: "How far ahead to book, how many photographers attend, and when your photos and film are delivered.",
+    title: "Wedding Photography FAQ: Cost & Delivery | Shoot At Sight",
+    description: "Packages from ₹1.7 lakh, photos in 6–8 weeks, films in 8–12 weeks. How far ahead to book, team size and travel, answered by a Bangalore studio.",
     jsonLd: [faqJsonLd],
   });
 

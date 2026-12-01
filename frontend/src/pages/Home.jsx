@@ -30,8 +30,8 @@ const Home = () => {
   const [featuredFilmPlaying, setFeaturedFilmPlaying] = useState(false);
 
   useSEO({
-    title: 'Editorial Wedding Photography & Cinematic Films in Bangalore | Shoot At Sight Weddings',
-    description: 'Bangalore wedding photographers shooting editorial, candid and cinematic weddings. 250+ weddings, 15+ cities. See the portfolio and get in touch.',
+    title: 'Wedding Photographer in Bangalore | Shoot At Sight Weddings',
+    description: 'Candid & editorial wedding photography and cinematic films in Bangalore. 250+ weddings, rated 5.0 on WedMeGood (83 reviews). Packages from ₹1.7 lakh.',
     ogImage: '/NAVEEN%20AND%20KATE/SYD08467.webp',
     jsonLd: reviewsJsonLd,
   });

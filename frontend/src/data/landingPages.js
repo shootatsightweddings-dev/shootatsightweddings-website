@@ -54,7 +54,7 @@ export const landingPages = [
     navLabel: 'Wedding Photography in Bangalore',
     primaryKeyword: 'candid wedding photographer bangalore',
     metaTitle: 'Candid Wedding Photographer in Bangalore | Shoot At Sight Weddings',
-    metaDescription: `Candid, editorial wedding photography and films from a Bengaluru studio. Lead photographer and second shooter, delivery in 6–8 weeks. From ${PRICE}.`,
+    metaDescription: `Candid, editorial wedding photography and films from a Bengaluru studio. Rated 5.0 by 83 couples on WedMeGood. Photos in 6–8 weeks. From ${PRICE}.`,
     eyebrow: 'Bengaluru wedding studio',
     h1: 'Candid Wedding Photographer in Bangalore',
     intro: [
@@ -727,8 +727,8 @@ export const landingPages = [
     hub: 'services',
     navLabel: 'Packages & Pricing',
     primaryKeyword: 'wedding photography packages bangalore',
-    metaTitle: 'Wedding Photography Packages in Bangalore | Shoot At Sight Weddings',
-    metaDescription: `Wedding photography and film packages in Bangalore start at ${PRICE}. What is included, what affects the price, and how booking and payment work.`,
+    metaTitle: 'Wedding Photography Packages in Bangalore | From ₹1.7 Lakh',
+    metaDescription: `Wedding photography and film packages in Bangalore start at ${PRICE}. What is included, what affects the price and how booking works. Rated 5.0 by 83 couples.`,
     eyebrow: 'Packages and pricing',
     h1: 'Wedding Photography Packages and Pricing in Bangalore',
     intro: [
