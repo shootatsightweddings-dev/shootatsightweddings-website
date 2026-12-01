@@ -4,6 +4,7 @@ import useSEO from '../hooks/useSEO';
 import Breadcrumbs from '../components/Breadcrumbs';
 import { inline } from '../utils/pageBody';
 import { landingPages, LANDING_PAGES_PUBLIC } from '../data/landingPages';
+import FilmSources from '../utils/filmSources';
 import './LandingPage.css';
 
 const origin = 'https://www.shootatsightweddings.com';
@@ -105,7 +106,9 @@ function FilmVideo({ video }) {
   if (!immersive) {
     return (
       <figure className="lp-video">
-        <video controls preload="none" playsInline poster={video.poster} src={video.src} aria-label={video.title} />
+        <video controls preload="none" playsInline poster={video.poster} aria-label={video.title}>
+          <FilmSources src={video.src} />
+        </video>
         <figcaption>{video.title}</figcaption>
       </figure>
     );
@@ -123,8 +126,10 @@ function FilmVideo({ video }) {
       <div className="lp-stage-frame">
         <video
           ref={videoRef} muted loop playsInline preload="none"
-          poster={video.poster} src={video.src} aria-label={video.title}
-        />
+          poster={video.poster} aria-label={video.title}
+        >
+          <FilmSources src={video.src} />
+        </video>
         <figcaption className="lp-stage-ui">
           <span>{video.title}</span>
           <button type="button" onClick={toggleSound} aria-pressed={!muted}>
