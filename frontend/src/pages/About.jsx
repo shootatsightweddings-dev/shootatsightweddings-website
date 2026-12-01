@@ -66,8 +66,8 @@ const About = () => {
   };
 
   useSEO({
-    title: 'About Pavithra & the Studio | Shoot At Sight Weddings, Bangalore',
-    description: 'Meet Pavithra, founder and lead visual director of Shoot At Sight Weddings, and the editorial philosophy behind 250+ weddings documented across India.',
+    title: 'Meet Pavithra & Team | Shoot At Sight Weddings, Bangalore',
+    description: 'Meet Pavithra, founder and lead visual director of Shoot At Sight Weddings: 250+ weddings across India and abroad, rated 5.0 by 83 couples on WedMeGood.',
     ogImage: aboutContent.heroBg,
   });
 

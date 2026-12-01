@@ -47,7 +47,7 @@ const BlogPostContent = ({ slug }) => {
   const articleJsonLd = post ? articleSchema(post) : null;
 
   useSEO({
-    title: post ? (post.metaTitle || `${post.title} | Shoot At Sight Weddings Journal`) : 'Article Not Found',
+    title: post ? (post.metaTitle || `${post.title} | Shoot At Sight`) : 'Article Not Found',
     description: post ? (post.metaDescription || post.excerpt) : 'This article could not be found.',
     ogImage: post ? post.img : undefined,
     canonicalUrl: post?.canonicalUrl,

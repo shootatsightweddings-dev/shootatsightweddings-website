@@ -97,8 +97,8 @@ const curatedPreWeddingFrames = [
 
 const PreWeddingGallery = () => {
   useSEO({
-    title: "Pre-Wedding Shoots in Bangalore | Shoot At Sight",
-    description: "Pre-wedding and engagement shoots in Bangalore and on location. Concepts, best locations, and how to book.",
+    title: "Pre-Wedding Shoots: Bangalore, Paris & Dubai | Shoot At Sight",
+    description: "Pre-wedding photos and films from Bangalore, Mysore, Paris, Dubai and Europe. See real couple shoots and plan yours with a 5.0-rated Bangalore studio.",
     ogImage: curatedPreWeddingFrames[0]?.url,
   });
 

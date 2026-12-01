@@ -32,8 +32,8 @@ const Contact = () => {
   };
 
   useSEO({
-    title: 'Contact Shoot At Sight Weddings | Bangalore Wedding Photographers',
-    description: `Check your date and send your wedding details. Call ${contactContent.phone}, WhatsApp us, or email ${contactContent.email}.`,
+    title: 'Book a Wedding Photographer in Bangalore | Shoot At Sight',
+    description: `Check your wedding date: call or WhatsApp ${contactContent.phone}, or email us. Packages from ₹1.7 lakh. Rated 5.0 on WedMeGood by 83 couples.`,
     ogImage: contactContent.contactImg,
   });
 
