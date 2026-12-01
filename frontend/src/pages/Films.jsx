@@ -6,6 +6,7 @@ import useSEO from '../hooks/useSEO';
 import Breadcrumbs from '../components/Breadcrumbs';
 import './Films.css';
 import { DEFAULT_FILMS } from '../data/videoDefaults';
+import FilmSources from '../utils/filmSources';
 
 const Films = () => {
   const [activeFilm, setActiveFilm] = useState(null);
@@ -145,14 +146,15 @@ const Films = () => {
             <div className="film-modal-video">
               <video
                 key={activeFilm.videoUrl}
-                src={activeFilm.videoUrl}
                 poster={activeFilm.posterUrl || undefined}
                 autoPlay
                 controls
                 playsInline
                 preload="metadata"
                 aria-label={activeFilm.label}
-              />
+              >
+                <FilmSources src={activeFilm.videoUrl} />
+              </video>
             </div>
           </div>
         </div>
