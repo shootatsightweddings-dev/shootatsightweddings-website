@@ -239,15 +239,21 @@ export const landingPages = [
     hub: 'locations',
     navLabel: 'Pre-Wedding Shoot Locations in Bangalore',
     primaryKeyword: 'pre wedding shoot locations in bangalore',
-    metaTitle: 'Pre-Wedding Shoot Locations in Bangalore | Shoot At Sight',
-    metaDescription: 'Lalbagh, Cubbon Park, Bangalore Palace and Nandi Hills for a pre-wedding shoot: the look of each, the best light, and permission notes.',
+    metaTitle: '12 Pre-Wedding Shoot Locations in Bangalore | Shoot At Sight',
+    metaDescription: '12 places for a pre-wedding shoot in and around Bangalore, from Cubbon Park to Nandi Hills and Ramanagara: the look, best light, distance and permissions.',
     eyebrow: 'Guide',
-    h1: 'Pre-Wedding Shoot Locations in Bangalore',
+    h1: 'Pre-Wedding Shoot Locations in Bangalore: 12 Places We Recommend',
     intro: [
       'Bangalore has more variety for a pre-wedding shoot than most couples expect: century-old gardens, colonial architecture, a palace and, an hour or two north, hills that sit above the clouds at sunrise.',
-      'Below are four of the most popular places for a pre-wedding photoshoot in Bangalore, what each looks like on camera, when the light is best, and what to check before you go. Rules, timings and fees change, so we confirm current permissions while planning every shoot.',
+      'Below are twelve places for a pre-wedding photoshoot in and around Bangalore: four in the city, six within a short drive, and two easy options when you want privacy. For each one we cover what it looks like on camera, when the light is best, and what to check before you go. Rules, timings and fees change, so we confirm current permissions while planning every shoot.',
+      'Want us to plan it for you? See our [pre-wedding photography](/services/pre-wedding-photography) service.',
     ],
     hero: { src: img.ragini2, alt: 'Portrait in a red sari spread across the floor in front of an ornate carved doorway' },
+    video: {
+      src: `${MEDIA}/film-videos/kiran-tejaswini.mp4`,
+      poster: `${MEDIA}/film-videos/kiran-tejaswini-poster.webp`,
+      title: 'Kiran & Tejaswini — pre-wedding film',
+    },
     sections: [
       {
         heading: '1. Lalbagh Botanical Garden',
@@ -295,6 +301,92 @@ export const landingPages = [
         ],
       },
       {
+        heading: '5. Hesaraghatta Lake and grasslands',
+        paragraphs: [
+          'About 30 km northwest of the city, Hesaraghatta has a wide lake and open grassland that turns gold in the dry months. It gives a clean, open, almost countryside look with big skies, and suits flowing outfits that catch the wind.',
+        ],
+        bullets: [
+          'Best light: the hour before sunset, when the grass glows',
+          'Good to know: parts of the grassland are a protected conservation area, so we check which areas are open for a shoot',
+          'Bring: comfortable footwear for walking between spots',
+        ],
+      },
+      {
+        heading: '6. Muthyala Maduvu (Pearl Valley)',
+        paragraphs: [
+          'Near Anekal, about 40 km south of the city, Muthyala Maduvu is a small waterfall in a rocky, wooded valley. It gives a fresh, green, nature-led look that feels far from the city.',
+        ],
+        bullets: [
+          'Best time of year: after the monsoon, when the water is flowing',
+          'Best light: morning, before the valley gets crowded',
+          'Good to know: rocks near the water are slippery, so we plan safe spots for each outfit',
+        ],
+      },
+      {
+        heading: '7. Ramanagara hills',
+        paragraphs: [
+          'About 50 km southwest on the Mysore road, Ramanagara is known for huge granite hills and rocky, rugged landscapes. It suits bold, cinematic frames and pairs well with a stop on the way to Mysore.',
+        ],
+        bullets: [
+          'Best light: sunrise or late afternoon; midday is harsh and hot on the rocks',
+          'Good to know: some hills are protected areas with their own entry rules, which we check while planning',
+          'Pairs well with: a [cinematic pre-wedding film](/films)',
+        ],
+      },
+      {
+        heading: '8. Manchanabele Dam',
+        paragraphs: [
+          'About 40 km west of the city, Manchanabele is a reservoir surrounded by low hills. Still water, open sky and wide views make it a favourite for golden-hour and sunset portraits.',
+        ],
+        bullets: [
+          'Best light: sunset',
+          'Avoid: weekends, when visitor numbers are higher',
+          'Good to know: access to parts of the waterside can change, so we confirm it shortly before the shoot',
+        ],
+      },
+      {
+        heading: '9. Devanahalli Fort',
+        paragraphs: [
+          'Near the airport, about 40 km north, Devanahalli Fort has old stone walls, bastions and arches. It gives a heritage look without the crowds of the city monuments, and suits traditional outfits.',
+        ],
+        bullets: [
+          'Best light: early morning or late afternoon, when the stone turns warm',
+          'Good to know: it is a protected monument, so professional shoots may need permission',
+          'Easy to combine with: a sunrise at Nandi Hills on the same morning',
+        ],
+      },
+      {
+        heading: '10. Skandagiri',
+        paragraphs: [
+          'Close to Nandi Hills, Skandagiri is a hilltop reached on foot, known for sunrise above the clouds. It is for adventurous couples who are happy to hike in the dark for a truly dramatic dawn.',
+        ],
+        bullets: [
+          'Best light: sunrise',
+          'Good to know: treks run with limited, pre-booked entry, so we book well in advance',
+          'Plan for: a light outfit change at the top, and comfortable shoes for the climb',
+        ],
+      },
+      {
+        heading: '11. City streets and markets',
+        paragraphs: [
+          'Bangalore’s old neighbourhoods, flower markets and colourful streets make a lively, candid backdrop. They suit couples who want everyday, story-led photos rather than formal poses. You can see this style in some of our [pre-wedding films](/films).',
+        ],
+        bullets: [
+          'Best light: early morning, when markets are busy but the light is still soft',
+          'Good to know: public streets are busy, so we keep the crew small and the shoot moving',
+        ],
+      },
+      {
+        heading: '12. Farmhouses and resorts on the outskirts',
+        paragraphs: [
+          'Private farmhouses and resorts around Bangalore give you complete privacy, no crowds and room for set-ups like a picnic, props or several outfit changes. It is the easiest choice if you are camera-shy or want a styled concept.',
+        ],
+        bullets: [
+          'Best light: you choose; most properties allow the full day',
+          'Good to know: booking and fees are arranged directly with the property',
+        ],
+      },
+      {
         heading: 'Choosing between them',
         table: {
           head: ['Location', 'Look', 'Distance from the city', 'Best time'],
@@ -303,6 +395,14 @@ export const landingPages = [
             ['Cubbon Park', 'Green avenues, colonial buildings', 'Central', 'Early morning'],
             ['Bangalore Palace', 'Regal, architectural', 'Central (north)', 'Within opening hours'],
             ['Nandi Hills', 'Sunrise, clouds, hills', 'About 60 km north', 'Sunrise, weekdays'],
+            ['Hesaraghatta', 'Lake, open grassland', 'About 30 km northwest', 'Before sunset'],
+            ['Muthyala Maduvu', 'Waterfall, green valley', 'About 40 km south', 'Morning, after the monsoon'],
+            ['Ramanagara', 'Granite hills, rugged', 'About 50 km southwest', 'Sunrise or late afternoon'],
+            ['Manchanabele', 'Reservoir, hills, sky', 'About 40 km west', 'Sunset'],
+            ['Devanahalli Fort', 'Stone walls, heritage', 'About 40 km north', 'Morning or late afternoon'],
+            ['Skandagiri', 'Hilltop sunrise, clouds', 'Near Nandi Hills', 'Sunrise (pre-booked trek)'],
+            ['City streets', 'Candid, colourful', 'Central', 'Early morning'],
+            ['Farmhouse or resort', 'Private, styled', 'Outskirts', 'Any time'],
           ],
         },
       },
@@ -310,13 +410,16 @@ export const landingPages = [
         heading: 'Planning your pre-wedding shoot',
         paragraphs: [
           'Start with your ideas — the places that matter to you, the mood you want and what you will wear. A mood board helps; read our guide to [designing a pre-wedding moodboard](/blog/behind-the-lens-designing-your-pre-wedding-moodboard). We then suggest a location and time of day that suit the light and the look.',
-          'Pre-wedding sessions are available as an add-on to wedding coverage or as a standalone booking. Want somewhere outside the city? See our [pre-wedding shoot in Ooty](/pre-wedding-shoot-ooty). Browse recent sessions in the [pre-wedding portfolio](/portfolio/pre-wedding).',
+          'Pre-wedding sessions are available as an add-on to wedding coverage or as a standalone booking; see what is included in our [pre-wedding photography](/services/pre-wedding-photography) service. Want somewhere outside the city? See our [pre-wedding shoot in Ooty](/pre-wedding-shoot-ooty). Browse recent sessions in the [pre-wedding portfolio](/portfolio/pre-wedding).',
         ],
       },
     ],
     faqs: [
       { q: 'Do we need permission for a pre-wedding shoot in Lalbagh or Cubbon Park?', a: 'Yes. Both are managed by the Karnataka Horticulture Department, and professional photo or video shoots need prior permission and a fee. We check the current rules while planning.' },
-      { q: 'What is the best time of day for a pre-wedding shoot in Bangalore?', a: 'Early morning, for soft light and fewer people. For Nandi Hills, plan for sunrise.' },
+      { q: 'What is the best time of day for a pre-wedding shoot in Bangalore?', a: 'Early morning, for soft light and fewer people. For Nandi Hills and Skandagiri, plan for sunrise; for Hesaraghatta and Manchanabele, the hour before sunset.' },
+      { q: 'What are the best pre-wedding shoot places near Bangalore, outside the city?', a: 'Nandi Hills, Skandagiri, Hesaraghatta, Muthyala Maduvu, Ramanagara, Manchanabele Dam and Devanahalli Fort are all within about 30 to 60 km. For somewhere further away, consider Ooty or Mysore.' },
+      { q: 'Which location is best if we are camera-shy?', a: 'A private farmhouse or resort, or a quiet weekday morning in Cubbon Park. Fewer people around makes it much easier to relax.' },
+      { q: 'What is the best season for a pre-wedding shoot in Bangalore?', a: 'Bangalore is pleasant most of the year. October to February is the most popular, with cool mornings and clear skies; after the monsoon, waterfalls and green landscapes look their best.' },
       { q: 'Can we book a pre-wedding shoot without wedding coverage?', a: 'Yes. Pre-wedding sessions are available as a standalone booking or as an add-on to wedding coverage.' },
     ],
     schema: { type: 'Article' },
@@ -372,7 +475,7 @@ export const landingPages = [
       },
       {
         heading: 'Prefer to stay in the city?',
-        paragraphs: ['See our guide to [pre-wedding shoot locations in Bangalore](/pre-wedding-shoot-locations-bangalore), or browse the [pre-wedding portfolio](/portfolio/pre-wedding).'],
+        paragraphs: ['See our [pre-wedding photography](/services/pre-wedding-photography) service, our guide to [pre-wedding shoot locations in Bangalore](/pre-wedding-shoot-locations-bangalore), or browse the [pre-wedding portfolio](/portfolio/pre-wedding).'],
       },
     ],
     faqs: [
