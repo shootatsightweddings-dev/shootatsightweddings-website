@@ -151,6 +151,13 @@ if (process.env.NODE_ENV === 'production') {
   // Long-lived immutable cache for Vite's hashed /assets/* bundle files;
   // short/no cache for HTML so deploys (and re-prerendered content) show up
   // immediately instead of being served stale from a browser/CDN cache.
+  // /index.html is a duplicate of the homepage that Google has been showing;
+  // send it to / so the two don't split rankings.
+  app.get('/index.html', (req, res) => {
+    const query = req.originalUrl.includes('?') ? req.originalUrl.slice(req.originalUrl.indexOf('?')) : '';
+    res.redirect(301, '/' + query);
+  });
+
   app.use(express.static(DIST_DIR, {
     // Prerendered routes live at dist/<route>/index.html; without this,
     // serve-static 301-redirects e.g. /about -> /about/ (directory
@@ -195,6 +202,7 @@ if (process.env.NODE_ENV === 'production') {
   const LEGACY_REDIRECTS = {
     '/wedding': '/portfolio/wedding',
     '/packages': '/wedding-photography-packages-bangalore',
+    '/videography.html': '/films',
   };
 
   app.get('/*splat', async (req, res) => {

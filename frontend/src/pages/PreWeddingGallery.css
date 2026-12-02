@@ -374,3 +374,17 @@
     column-count: 1;
   }
 }
+
+.pwg-intro {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.7;
+  color: rgba(60, 48, 36, 0.75);
+  max-width: 620px;
+  margin: 18px auto 0;
+}
+.pwg-intro a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
