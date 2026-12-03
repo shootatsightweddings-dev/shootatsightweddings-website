@@ -517,7 +517,7 @@ export const landingPages = [
       { src: `${DEST}/paris-courtyard.webp`, caption: 'Paris', alt: 'A long red fabric caught in the wind as a couple poses in a grand Parisian courtyard' },
       { src: `${DEST}/alpine-meadow.webp`, caption: 'Alpine meadow, Europe', alt: 'A woman reading in a green mountain meadow with snow-capped peaks behind' },
       { src: `${DEST}/europe-street.webp`, caption: 'City streets, Europe', alt: 'A couple in long coats embracing on a quiet European street' },
-      { src: `${DEST}/canal-boat.webp`, caption: 'Canal village, Europe', alt: 'A couple in a red wooden boat on a narrow canal lined with hydrangeas' },
+      { src: `${DEST}/canal-boat.webp`, caption: 'Giethoorn, the Netherlands', alt: 'A couple in a red wooden boat on a narrow canal lined with hydrangeas in Giethoorn' },
       { src: `${DEST}/dubai-burj-khalifa.webp`, caption: 'Burj Khalifa, Dubai', alt: 'A couple on a terrace with the Burj Khalifa rising behind them' },
       { src: `${DEST}/dubai-frame.webp`, caption: 'Dubai Frame, Dubai', alt: 'A couple walking towards the camera with the golden Dubai Frame behind' },
       { src: `${DEST}/dubai-sunset.webp`, caption: 'Dubai skyline at sunset', alt: 'A couple in silhouette under a white arch, with the Dubai skyline at sunset' },
@@ -730,17 +730,23 @@ export const landingPages = [
       'Mountain meadows, canal villages and old city streets — Europe offers more variety for a pre-wedding shoot than almost anywhere, often within one trip.',
       'Our Bengaluru team has photographed and filmed in France, Switzerland, Italy, the Netherlands and Belgium. Here is how a European pre-wedding shoot works.',
     ],
-    hero: { src: `${DEST}/canal-boat.webp`, alt: 'A couple in a red wooden boat on a narrow canal lined with hydrangeas' },
+    hero: { src: `${DEST}/canal-boat.webp`, alt: 'A couple in a red wooden boat on a narrow canal lined with hydrangeas in Giethoorn, the Netherlands' },
     galleryTitle: 'From our shoots in Europe',
     gallery: [
       { src: `${DEST}/alpine-meadow.webp`, caption: 'An alpine meadow', alt: 'A woman reading in a green mountain meadow with snow-capped peaks behind' },
       { src: `${DEST}/europe-street.webp`, caption: 'Old city streets', alt: 'A couple in long coats embracing on a quiet European street' },
       { src: `${DEST}/paris-sacre-coeur.webp`, caption: 'Montmartre, Paris', alt: 'A couple beside a vintage red car below the domes of Sacré-Cœur' },
+      { src: `${DEST}/giethoorn-boat-above.webp`, caption: 'Giethoorn, the Netherlands', alt: 'Looking down on a couple sitting together in a red wooden boat on a Giethoorn canal' },
+      { src: `${DEST}/giethoorn-boat.webp`, caption: 'Giethoorn, the Netherlands', alt: 'A couple in a red boat drifting past a green canal bank in Giethoorn' },
+      { src: `${DEST}/giethoorn-cottage.webp`, caption: 'Giethoorn, the Netherlands', alt: 'A woman in a white dress outside a dark wooden cottage in Giethoorn' },
+      { src: `${DEST}/brussels-street.webp`, caption: 'Brussels, Belgium', alt: 'A couple walking hand in hand down a Brussels street, with a basilica dome in the distance' },
+      { src: `${DEST}/europe-street-walk.webp`, caption: 'Old city streets', alt: 'A couple in long coats walking hand in hand along a quiet European street corner' },
+      { src: `${DEST}/europe-roses.webp`, caption: 'A rose garden', alt: 'A woman in a floral dress smiling among climbing pink roses' },
     ],
     video: {
       src: `${MEDIA}/film-videos/shweta-madhu.mp4`,
       poster: `${MEDIA}/film-videos/shweta-madhu-poster.webp`,
-      title: 'Shweta & Madhu — pre-wedding film, Europe',
+      title: 'Shweta & Madhu — pre-wedding film, Giethoorn, the Netherlands',
     },
     sections: [
       {
@@ -749,8 +755,14 @@ export const landingPages = [
           'France — Paris landmarks and streets; see [pre-wedding shoots in Paris](/pre-wedding-shoot-paris)',
           'Switzerland — alpine meadows, lakes and snow-capped peaks',
           'Italy — old towns, lakes and coastline',
-          'The Netherlands — canal villages, boats and flower-lined waterways',
+          'The Netherlands — canal villages like Giethoorn, with boats and flower-lined waterways',
           'Belgium — Brussels and its historic old town',
+        ],
+      },
+      {
+        heading: 'Giethoorn, the Netherlands',
+        paragraphs: [
+          'Giethoorn is a small Dutch village with canals instead of streets, thatched cottages and wooden footbridges. Shweta and Madhu’s pre-wedding film was shot here, much of it from a small boat gliding past gardens and hydrangeas. Mornings are the quietest time, before the tourist boats come out.',
         ],
       },
       {
