@@ -746,7 +746,7 @@ export const landingPages = [
     video: {
       src: `${MEDIA}/film-videos/shweta-madhu.mp4`,
       poster: `${MEDIA}/film-videos/shweta-madhu-poster.webp`,
-      title: 'Shweta & Madhu — pre-wedding film, Giethoorn, the Netherlands',
+      title: 'Shweta & Madhu — pre-wedding film, Europe',
     },
     sections: [
       {
@@ -762,7 +762,7 @@ export const landingPages = [
       {
         heading: 'Giethoorn, the Netherlands',
         paragraphs: [
-          'Giethoorn is a small Dutch village with canals instead of streets, thatched cottages and wooden footbridges. Shweta and Madhu’s pre-wedding film was shot here, much of it from a small boat gliding past gardens and hydrangeas. Mornings are the quietest time, before the tourist boats come out.',
+          'Giethoorn is a small Dutch village with canals instead of streets, thatched cottages and wooden footbridges. It is one of the places we have shot pre-wedding photos in Europe, from small boats gliding past gardens and hydrangeas. Mornings are the quietest time, before the tourist boats come out.',
         ],
       },
       {
