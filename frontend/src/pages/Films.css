@@ -34,6 +34,69 @@
   margin: 0 0 36px;
 }
 
+/* Wedding / Pre-wedding tabs */
+.films-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: -30px 0 50px;
+}
+
+.films-tab {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #8a6d3f;
+  background: transparent;
+  border: 1px solid rgba(176, 141, 87, 0.5);
+  border-radius: 999px;
+  padding: 12px 26px;
+  cursor: pointer;
+  transition: background 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+}
+
+.films-tab:hover {
+  border-color: #b08d57;
+}
+
+.films-tab.is-active {
+  background: #b08d57;
+  border-color: #b08d57;
+  color: #fff;
+}
+
+.films-tab:focus-visible {
+  outline: 2px solid #b08d57;
+  outline-offset: 3px;
+}
+
+.films-tab-count {
+  opacity: 0.7;
+  margin-left: 4px;
+}
+
+.films-tabs ~ .films-section {
+  margin-top: 0;
+}
+
+.films-section[hidden] {
+  display: none;
+}
+
+/* With tabs the section title repeats the tab label, so keep it for
+   screen readers and search engines but don't show it twice. */
+.films-tabs ~ .films-section .films-section-title {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
 .films-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
