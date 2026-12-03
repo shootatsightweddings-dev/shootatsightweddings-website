@@ -839,7 +839,7 @@ export const landingPages = [
     hub: 'services',
     navLabel: 'Packages & Pricing',
     primaryKeyword: 'wedding photography packages bangalore',
-    metaTitle: 'Wedding Photography Packages & Cost in Bangalore | From ₹1.7L',
+    metaTitle: 'Wedding Photography Cost in Bangalore, from ₹1.7L | Shoot At Sight',
     metaDescription: `Wedding photography cost in Bangalore: our photo and film packages start at ${PRICE}. What is included, what changes the price, and how to compare quotes.`,
     eyebrow: 'Packages and pricing',
     h1: 'Wedding Photography Packages and Cost in Bangalore',
