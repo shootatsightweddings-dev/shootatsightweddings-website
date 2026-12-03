@@ -10,6 +10,12 @@ import FilmSources from '../utils/filmSources';
 
 const Films = () => {
   const [activeFilm, setActiveFilm] = useState(null);
+  // Which category tab is open. #pre-wedding in the URL opens that tab directly.
+  // #pre-wedding in the URL opens that tab directly. The app uses createRoot
+  // (no hydration), so reading the hash here can't cause a mismatch.
+  const [activeTab, setActiveTab] = useState(() => (
+    typeof window !== 'undefined' && window.location.hash === '#pre-wedding' ? 'pre-wedding' : 'wedding'
+  ));
   const { config } = useSiteConfig();
 
   const filmsContent = config?.films_page || {
@@ -73,6 +79,15 @@ const Films = () => {
     setActiveFilm(null);
   };
 
+  const selectTab = (key) => {
+    setActiveTab(key);
+    if (typeof window !== 'undefined') {
+      window.history.replaceState(null, '', key === 'pre-wedding' ? '#pre-wedding' : window.location.pathname + window.location.search);
+    }
+  };
+  const hasTabs = filmSections.length > 1;
+  const shownTab = filmSections.some((section) => section.key === activeTab) ? activeTab : filmSections[0]?.key;
+
   return (
     <div className="films-page section-padding">
       <Breadcrumbs />
@@ -87,9 +102,36 @@ const Films = () => {
           </p>
         </div>
 
+        {hasTabs && (
+          <div className="films-tabs" role="tablist" aria-label="Film type">
+            {filmSections.map((section) => (
+              <button
+                key={section.key}
+                type="button"
+                role="tab"
+                id={`films-tab-${section.key}`}
+                aria-controls={`films-panel-${section.key}`}
+                aria-selected={shownTab === section.key}
+                className={`films-tab${shownTab === section.key ? ' is-active' : ''}`}
+                onClick={() => selectTab(section.key)}
+              >
+                {section.title} <span className="films-tab-count">{section.films.length}</span>
+              </button>
+            ))}
+          </div>
+        )}
+
         {filmSections.map((section) => (
-        <section key={section.key} className="films-section" aria-labelledby={`films-${section.key}`}>
-        {filmSections.length > 1 && <h2 id={`films-${section.key}`} className="films-section-title">{section.title}</h2>}
+        // Both panels stay in the HTML (good for search engines); only the open tab is shown.
+        <section
+          key={section.key}
+          id={`films-panel-${section.key}`}
+          className="films-section"
+          role={hasTabs ? 'tabpanel' : undefined}
+          aria-labelledby={hasTabs ? `films-tab-${section.key}` : undefined}
+          hidden={hasTabs && shownTab !== section.key}
+        >
+        {hasTabs && <h2 className="films-section-title">{section.title}</h2>}
         <div className="films-grid">
           {section.films.map((film) => (
             <div
