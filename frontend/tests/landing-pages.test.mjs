@@ -28,12 +28,13 @@ test('route list used by the server and prerender matches the local page data', 
 
 test('every internal link points at a real route', () => {
   for (const page of landingPages) {
-    for (const href of links(page)) {
+    for (const link of links(page)) {
+      const href = link.split('#')[0]; // /films#pre-wedding -> /films
       const ok = STATIC.includes(href) || routes.includes(href)
         || shootPaths.includes(href)
         || (/^\/(services|locations)\/[a-z0-9-]+$/.test(href) && contentPages.includes(`slug: '${href.split('/')[2]}'`))
         || (href.startsWith('/blog/') && blog.includes(`'${href.slice(6)}'`));
-      assert.ok(ok, `${page.path} links to unknown route ${href}`);
+      assert.ok(ok, `${page.path} links to unknown route ${link}`);
     }
   }
 });
