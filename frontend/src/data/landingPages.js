@@ -839,10 +839,10 @@ export const landingPages = [
     hub: 'services',
     navLabel: 'Packages & Pricing',
     primaryKeyword: 'wedding photography packages bangalore',
-    metaTitle: 'Wedding Packages in Bangalore from ₹1.7 Lakh | Shoot At Sight',
-    metaDescription: `Wedding photography and film packages in Bangalore start at ${PRICE}. What is included, what affects the price and how booking works. Rated 5.0 by 83 couples.`,
+    metaTitle: 'Wedding Photography Packages & Cost in Bangalore | From ₹1.7L',
+    metaDescription: `Wedding photography cost in Bangalore: our photo and film packages start at ${PRICE}. What is included, what changes the price, and how to compare quotes.`,
     eyebrow: 'Packages and pricing',
-    h1: 'Wedding Photography Packages and Pricing in Bangalore',
+    h1: 'Wedding Photography Packages and Cost in Bangalore',
     intro: [
       `Our wedding photography and film packages start at ${PRICE}. Every wedding is different, so the final quote is built around the scale and plan of your celebration.`,
       'Here is exactly what the package includes, what changes the price, and how booking and payment work — so there are no surprises.',
@@ -870,6 +870,36 @@ export const landingPages = [
         ],
       },
       {
+        heading: 'What a typical Bangalore wedding needs',
+        paragraphs: [
+          'Most weddings we photograph in Bangalore run over two or three days. A common plan looks like this:',
+        ],
+        bullets: [
+          'Day 1: haldi and mehendi, often at home or a smaller venue',
+          'Day 2: sangeet or reception in the evening',
+          'Day 3: the muhurtham and wedding ceremony, often starting early in the morning',
+        ],
+      },
+      {
+        heading: 'More events, more coverage',
+        paragraphs: [
+          'Each extra event adds hours and sometimes another photographer, which is why two weddings on the same date can have very different quotes. If you are working to a budget, tell us which moments matter most and we will suggest where full coverage is worth it and where a shorter visit is enough.',
+        ],
+      },
+      {
+        heading: 'How to compare wedding photography quotes',
+        paragraphs: ['Quotes are only comparable when they cover the same things. Before you choose, check:'],
+        bullets: [
+          'How many photographers and videographers will be there, and for how many hours',
+          'Which events are covered, and whether travel between venues is included',
+          'How many edited photographs you get, and whether you also receive the unedited images',
+          'Delivery times: ours are 6–8 weeks for edited photographs and 8–12 weeks for highlight films',
+          'Whether a film, pre-wedding shoot or drone footage is included or extra',
+          'The payment schedule, and what happens if a date changes',
+          'Recent full weddings, not just highlights: see our [wedding portfolio](/portfolio/wedding) and [films](/films)',
+        ],
+      },
+      {
         heading: 'How booking and payment work',
         table: {
           head: ['Stage', 'Payment'],
@@ -882,7 +912,7 @@ export const landingPages = [
       },
       {
         heading: 'Getting a quote',
-        paragraphs: ['Send us your dates, venues, the events you want covered and any films or sessions you are considering, and we will reply with availability and a quote. For the October–February season, get in touch 9–12 months ahead.'],
+        paragraphs: ['Send us your dates, venues, the events you want covered and any films or sessions you are considering through our [contact page](/contact), and we will reply with availability and a quote. For the October–February season, get in touch 9–12 months ahead.'],
       },
     ],
     faqs: [
@@ -890,6 +920,10 @@ export const landingPages = [
       { q: 'How do we confirm our booking?', a: 'With a signed contract and an initial payment of 30% of the total package. The remaining 60% is paid on the event day and the final 10% before the raw images are delivered.' },
       { q: 'Is a wedding film included?', a: 'Films can be added to any photography package or booked on their own; they are quoted as part of your package.' },
       { q: 'Are travel costs included?', a: 'No. For weddings outside Bengaluru, travel and accommodation are billed separately based on the location.' },
+      { q: 'Why do wedding photography prices in Bangalore vary so much?', a: 'Quotes differ mainly in team size, hours of coverage, the number of events, and what is delivered: a film, albums or unedited images. Compare what each quote actually includes, not just the total.' },
+      { q: 'Can we book a pre-wedding shoot with our wedding package?', a: 'Yes. A [pre-wedding shoot](/services/pre-wedding-photography) can be added to your wedding package or booked on its own.' },
+      { q: 'How far in advance should we book?', a: 'For weddings between October and February, the busiest season, get in touch 9–12 months ahead. For other months, a few months is often enough, but popular dates fill early.' },
+      { q: 'When will we receive our photos and film?', a: 'Edited photographs are delivered within 6–8 weeks and highlight films within 8–12 weeks, through a private online gallery.' },
     ],
     schema: { type: 'Service', serviceType: 'Wedding photography', areaServed: 'Bengaluru', price: '170000' },
   },
