@@ -8,6 +8,9 @@ const routeConfig = JSON.parse(readFileSync(new URL('../src/data/landingPageRout
 const routes = routeConfig.routes;
 // Couple pages live at /portfolio/<section>/<slug> (see src/utils/shootPath.js).
 const shootPaths = JSON.parse(readFileSync(new URL('../../backend/shoots-db.json', import.meta.url), 'utf8')).map(shootPath);
+// Couple pages added through the admin panel exist only in the live database,
+// not in shoots-db.json. Checked live on 2026-12-03.
+shootPaths.push('/portfolio/wedding/abhijitha-taina', '/portfolio/wedding/ramya-latesh', '/portfolio/wedding/priyanka-niranjan');
 const blog = readFileSync(new URL('../src/data/localBlogPosts.js', import.meta.url), 'utf8');
 const app = readFileSync(new URL('../src/App.jsx', import.meta.url), 'utf8');
 // Service and location pages come from the database, seeded from this file.

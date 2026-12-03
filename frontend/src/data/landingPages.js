@@ -81,6 +81,15 @@ export const landingPages = [
         ],
       },
       {
+        heading: 'More wedding stories',
+        paragraphs: ['Every celebration is different. A few more from our [wedding portfolio](/portfolio/wedding):'],
+        bullets: [
+          '[Abhijitha & Taina](/portfolio/wedding/abhijitha-taina) — a Kerala-style wedding in white and gold, with a boat-shaped floral mandap',
+          '[Ramya & Latesh](/portfolio/wedding/ramya-latesh) — a South Indian wedding with an umbrella procession and the muhurtham under a floral mandap',
+          '[Priyanka & Niranjan](/portfolio/wedding/priyanka-niranjan) — sangeet, haldi, mehendi and the baraat in Hyderabad',
+        ],
+      },
+      {
         heading: 'What candid wedding photography means to us',
         paragraphs: [
           'Candid photography is about being present without directing every moment. On the day, we read the room — who is about to laugh, who is close to tears, which grandparent is watching from the side — and position ourselves for it.',
@@ -222,7 +231,7 @@ export const landingPages = [
       },
       {
         heading: 'Watch more',
-        paragraphs: ['See more of our work on the [films page](/films).'],
+        paragraphs: ['See more of our work on the [films page](/films), or read what is included in our [cinematic wedding films](/services/cinematic-wedding-films) service.'],
       },
     ],
     faqs: [
