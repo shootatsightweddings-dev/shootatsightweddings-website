@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react';
+import { useLocation, useNavigate } from 'react-router-dom';
 import { useGSAP } from '@gsap/react';
 import gsap from 'gsap';
 import { useSiteConfig } from '../context/siteConfigState';
@@ -10,12 +11,11 @@ import FilmSources from '../utils/filmSources';
 
 const Films = () => {
   const [activeFilm, setActiveFilm] = useState(null);
-  // Which category tab is open. #pre-wedding in the URL opens that tab directly.
-  // #pre-wedding in the URL opens that tab directly. The app uses createRoot
-  // (no hydration), so reading the hash here can't cause a mismatch.
-  const [activeTab, setActiveTab] = useState(() => (
-    typeof window !== 'undefined' && window.location.hash === '#pre-wedding' ? 'pre-wedding' : 'wedding'
-  ));
+  // The open tab comes from the URL: /films#pre-wedding opens Pre-wedding Films,
+  // so links from the portfolio and landing pages land on the right tab.
+  const { hash } = useLocation();
+  const navigate = useNavigate();
+  const activeTab = hash === '#pre-wedding' ? 'pre-wedding' : 'wedding';
   const { config } = useSiteConfig();
 
   const filmsContent = config?.films_page || {
@@ -80,10 +80,7 @@ const Films = () => {
   };
 
   const selectTab = (key) => {
-    setActiveTab(key);
-    if (typeof window !== 'undefined') {
-      window.history.replaceState(null, '', key === 'pre-wedding' ? '#pre-wedding' : window.location.pathname + window.location.search);
-    }
+    navigate({ hash: key === 'pre-wedding' ? '#pre-wedding' : '' }, { replace: true, preventScrollReset: true });
   };
   const hasTabs = filmSections.length > 1;
   const shownTab = filmSections.some((section) => section.key === activeTab) ? activeTab : filmSections[0]?.key;
