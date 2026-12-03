@@ -339,7 +339,7 @@ export const landingPages = [
         bullets: [
           'Best light: sunrise or late afternoon; midday is harsh and hot on the rocks',
           'Good to know: some hills are protected areas with their own entry rules, which we check while planning',
-          'Pairs well with: a [cinematic pre-wedding film](/films)',
+          'Pairs well with: a [cinematic pre-wedding film](/films#pre-wedding)',
         ],
       },
       {
@@ -378,7 +378,7 @@ export const landingPages = [
       {
         heading: '11. City streets and markets',
         paragraphs: [
-          'Bangalore’s old neighbourhoods, flower markets and colourful streets make a lively, candid backdrop. They suit couples who want everyday, story-led photos rather than formal poses. You can see this style in some of our [pre-wedding films](/films).',
+          'Bangalore’s old neighbourhoods, flower markets and colourful streets make a lively, candid backdrop. They suit couples who want everyday, story-led photos rather than formal poses. You can see this style in some of our [pre-wedding films](/films#pre-wedding).',
         ],
         bullets: [
           'Best light: early morning, when markets are busy but the light is still soft',
@@ -604,7 +604,7 @@ export const landingPages = [
     sections: [
       {
         heading: 'Our pre-wedding films in Paris',
-        paragraphs: ['Manisha & Akarsh and Arjun & Shivangi both chose Paris for their pre-wedding films. Watch them, with our other pre-wedding films, on the [films page](/films).'],
+        paragraphs: ['Manisha & Akarsh and Arjun & Shivangi both chose Paris for their pre-wedding films. Watch them, with our other pre-wedding films, on the [films page](/films#pre-wedding).'],
       },
       {
         heading: 'Where we shoot in Paris',
@@ -704,7 +704,7 @@ export const landingPages = [
         heading: 'Dubai pre-wedding shoot cost',
         paragraphs: [
           'Dubai shoots are quoted individually, based on shoot days, locations and team size. Travel and accommodation are billed separately.',
-          'See all our [pre-wedding films](/films), or [destination wedding photography](/destination-wedding-photographer) if your wedding is abroad too.',
+          'See all our [pre-wedding films](/films#pre-wedding), or [destination wedding photography](/destination-wedding-photographer) if your wedding is abroad too.',
         ],
       },
     ],
@@ -783,7 +783,7 @@ export const landingPages = [
         heading: 'Cost and planning',
         paragraphs: [
           'European pre-wedding shoots are quoted individually, based on the countries, shoot days and team. Travel and accommodation are billed separately.',
-          'Tell us the places you have in mind and we will help plan a route that fits the light and your dates. See all our [pre-wedding films](/films) and [destination wedding photography](/destination-wedding-photographer).',
+          'Tell us the places you have in mind and we will help plan a route that fits the light and your dates. See all our [pre-wedding films](/films#pre-wedding) and [destination wedding photography](/destination-wedding-photographer).',
         ],
       },
     ],
