@@ -1002,9 +1002,24 @@ export default function VisualPageViewer({
                 </button>
               </div>
 
-              {/* Films Grid */}
-              <div style={{ maxWidth: '1200px', margin: '0 auto', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(340px, 1fr))', gap: '30px' }}>
-                {(config?.films_page?.list || []).map((film, idx) => (
+              {/* Films Grid, split like the public /films page. idx stays the
+                  film's position in the full list, so edit/delete/upload hit
+                  the right entry. */}
+              {[
+                { key: 'wedding', title: 'Wedding Films', match: (film) => film.category !== 'pre-wedding' },
+                { key: 'pre-wedding', title: 'Pre-wedding Films', match: (film) => film.category === 'pre-wedding' },
+              ].map((group) => {
+                const entries = (config?.films_page?.list || [])
+                  .map((film, idx) => ({ film, idx }))
+                  .filter(({ film }) => group.match(film));
+                if (entries.length === 0) return null;
+                return (
+              <div key={group.key} style={{ maxWidth: '1200px', margin: '0 auto 50px' }}>
+              <h3 style={{ color: '#C5A46D', fontFamily: 'Playfair Display, serif', fontSize: '1.6rem', margin: '0 0 20px', textAlign: 'left' }}>
+                {group.title} ({entries.length})
+              </h3>
+              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(340px, 1fr))', gap: '30px' }}>
+                {entries.map(({ film, idx }) => (
                   <div key={idx} style={{ background: '#111', borderRadius: '10px', overflow: 'hidden', border: '1px solid rgba(255,255,255,0.08)', position: 'relative', textAlign: 'left' }}>
                     <div style={{ height: '240px', position: 'relative' }}>
                       <img 
@@ -1079,6 +1094,9 @@ export default function VisualPageViewer({
                   </div>
                 ))}
               </div>
+              </div>
+                );
+              })}
             </div>
           </VisualSectionWrapper>
         </div>
