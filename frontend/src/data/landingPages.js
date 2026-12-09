@@ -248,10 +248,10 @@ export const landingPages = [
     hub: 'locations',
     navLabel: 'Pre-Wedding Shoot Locations in Bangalore',
     primaryKeyword: 'pre wedding shoot locations in bangalore',
-    metaTitle: '12 Pre-Wedding Shoot Locations in Bangalore | Shoot At Sight',
-    metaDescription: '12 places for a pre-wedding shoot in and around Bangalore, from Cubbon Park to Nandi Hills and Ramanagara: the look, best light, distance and permissions.',
+    metaTitle: 'Pre-Wedding Shoot Locations & Places in Bangalore | Shoot At Sight',
+    metaDescription: '12 pre-wedding shoot places in and around Bangalore, from Cubbon Park to Nandi Hills: the look, best light, distance, permissions and low-cost options.',
     eyebrow: 'Guide',
-    h1: 'Pre-Wedding Shoot Locations in Bangalore: 12 Places We Recommend',
+    h1: 'Pre-Wedding Shoot Locations in Bangalore: 12 Best Places',
     intro: [
       'Bangalore has more variety for a pre-wedding shoot than most couples expect: century-old gardens, colonial architecture, a palace and, an hour or two north, hills that sit above the clouds at sunrise.',
       'Below are twelve places for a pre-wedding photoshoot in and around Bangalore: four in the city, six within a short drive, and two easy options when you want privacy. For each one we cover what it looks like on camera, when the light is best, and what to check before you go. Rules, timings and fees change, so we confirm current permissions while planning every shoot.',
@@ -416,6 +416,12 @@ export const landingPages = [
         },
       },
       {
+        heading: 'Low-cost and free pre-wedding shoot places',
+        paragraphs: [
+          'If you want to keep costs down, public places such as Hesaraghatta’s grasslands, the open land around Manchanabele Dam, Ramanagara’s hills and the city’s streets and markets do not usually charge a shoot fee. Gardens, the palace and private farmhouses do. Rules change, and some places still restrict tripods, drones or large crews, so we check before every shoot.',
+        ],
+      },
+      {
         heading: 'Planning your pre-wedding shoot',
         paragraphs: [
           'Start with your ideas — the places that matter to you, the mood you want and what you will wear. A mood board helps; read our guide to [designing a pre-wedding moodboard](/blog/behind-the-lens-designing-your-pre-wedding-moodboard). We then suggest a location and time of day that suit the light and the look.',
@@ -427,6 +433,7 @@ export const landingPages = [
       { q: 'Do we need permission for a pre-wedding shoot in Lalbagh or Cubbon Park?', a: 'Yes. Both are managed by the Karnataka Horticulture Department, and professional photo or video shoots need prior permission and a fee. We check the current rules while planning.' },
       { q: 'What is the best time of day for a pre-wedding shoot in Bangalore?', a: 'Early morning, for soft light and fewer people. For Nandi Hills and Skandagiri, plan for sunrise; for Hesaraghatta and Manchanabele, the hour before sunset.' },
       { q: 'What are the best pre-wedding shoot places near Bangalore, outside the city?', a: 'Nandi Hills, Skandagiri, Hesaraghatta, Muthyala Maduvu, Ramanagara, Manchanabele Dam and Devanahalli Fort are all within about 30 to 60 km. For somewhere further away, consider Ooty or Mysore.' },
+      { q: 'Are there free places for a pre-wedding shoot in Bangalore?', a: 'Public places such as Hesaraghatta, Manchanabele Dam, Ramanagara and the city streets do not usually charge a shoot fee, while Lalbagh, Cubbon Park, Bangalore Palace and private farmhouses do. Rules change, so we confirm before every shoot.' },
       { q: 'Which location is best if we are camera-shy?', a: 'A private farmhouse or resort, or a quiet weekday morning in Cubbon Park. Fewer people around makes it much easier to relax.' },
       { q: 'What is the best season for a pre-wedding shoot in Bangalore?', a: 'Bangalore is pleasant most of the year. October to February is the most popular, with cool mornings and clear skies; after the monsoon, waterfalls and green landscapes look their best.' },
       { q: 'Can we book a pre-wedding shoot without wedding coverage?', a: 'Yes. Pre-wedding sessions are available as a standalone booking or as an add-on to wedding coverage.' },
@@ -440,8 +447,8 @@ export const landingPages = [
     hub: 'locations',
     navLabel: 'Pre-Wedding Shoot in Ooty',
     primaryKeyword: 'pre wedding shoot in ooty',
-    metaTitle: 'Pre-Wedding Shoot in Ooty from Bangalore | Shoot At Sight',
-    metaDescription: 'Plan a pre-wedding shoot in Ooty with a Bengaluru studio: tea estates, pine forests and mist. Packages, travel and the best months to go.',
+    metaTitle: 'Ooty Pre-Wedding Shoot: Places, Best Months & Cost | Shoot At Sight',
+    metaDescription: 'Ooty pre-wedding shoot places, from tea estates and pine forests to lakes, plus the best months to go, travel from Bangalore and how packages are priced.',
     eyebrow: 'Destination pre-wedding shoot',
     h1: 'Pre-Wedding Shoot in Ooty',
     intro: [
@@ -851,7 +858,7 @@ export const landingPages = [
     hub: 'services',
     navLabel: 'Packages & Pricing',
     primaryKeyword: 'wedding photography packages bangalore',
-    metaTitle: 'Wedding Photography Cost in Bangalore, from ₹1.7L | Shoot At Sight',
+    metaTitle: 'Wedding Photography Packages & Cost in Bangalore | Shoot At Sight',
     metaDescription: `Wedding photography cost in Bangalore: our photo and film packages start at ${PRICE}. What is included, what changes the price, and how to compare quotes.`,
     eyebrow: 'Packages and pricing',
     h1: 'Wedding Photography Packages and Cost in Bangalore',
