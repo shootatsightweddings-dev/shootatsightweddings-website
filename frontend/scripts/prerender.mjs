@@ -146,17 +146,36 @@ async function prerenderRoute(page, routePath) {
   return html;
 }
 
+const xmlEscape = (value) => value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+
+// Photos shown on a page, for the image sitemap: this site's own JPEG/PNG/WebP
+// files only (no icons or SVGs), as absolute URLs, at most 1,000 per page.
+function pageImages(html) {
+  const found = new Set();
+  for (const match of html.matchAll(/<img\b[^>]*?\ssrc="([^"]+)"/gi)) {
+    let src = match[1].replace(/&amp;/g, '&');
+    if (src.startsWith('/') && !src.startsWith('//')) src = `${SITE_URL}${src}`;
+    let url;
+    try { url = new URL(src); } catch { continue; }
+    if (url.origin !== SITE_URL || !/\.(jpe?g|png|webp)$/i.test(url.pathname) || /logo/i.test(url.pathname)) continue;
+    found.add(url.href);
+    if (found.size >= 1000) break;
+  }
+  return [...found];
+}
+
 function buildSitemap(entries) {
   const now = new Date().toISOString();
   const urls = entries
-    .map(({ path: p, changefreq, priority, lastmod }) => `  <url>
+    .map(({ path: p, changefreq, priority, lastmod, images = [] }) => `  <url>
     <loc>${SITE_URL}${p}</loc>
     <lastmod>${lastmod || now}</lastmod>
     <changefreq>${changefreq}</changefreq>
-    <priority>${priority}</priority>
+    <priority>${priority}</priority>${images.map((src) => `
+    <image:image><image:loc>${xmlEscape(src)}</image:loc></image:image>`).join('')}
   </url>`)
     .join('\n');
-  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`;
+  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${urls}\n</urlset>\n`;
 }
 
 async function main() {
@@ -231,6 +250,7 @@ async function main() {
       for (let attempt = 1; attempt <= MAX_ATTEMPTS; attempt++) {
         try {
           const html = await prerenderRoute(page, route.path);
+          route.images = pageImages(html);
           const hasH1 = /<h1[\s>]/i.test(html);
           console.log(`ok (${(html.length / 1024).toFixed(0)} KiB, h1: ${hasH1 ? 'yes' : 'NO'})${attempt > 1 ? ` on attempt ${attempt}` : ''}`);
           break;
