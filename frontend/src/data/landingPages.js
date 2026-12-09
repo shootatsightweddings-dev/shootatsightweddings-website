@@ -196,7 +196,7 @@ export const landingPages = [
     hub: 'services',
     navLabel: 'Cinematic Wedding Films',
     primaryKeyword: 'cinematic wedding films bangalore',
-    metaTitle: 'Cinematic Wedding Films in Bangalore | Shoot At Sight',
+    metaTitle: 'Wedding Videography & Cinematic Films, Bangalore | Shoot At Sight',
     metaDescription: 'Cinematic wedding films from a Bengaluru studio: 3–5 minute highlight films and full-length documentary films. Add to photography or book on their own.',
     eyebrow: 'Wedding cinematography',
     h1: 'Cinematic Wedding Films in Bangalore',
@@ -770,6 +770,7 @@ export const landingPages = [
         heading: 'Giethoorn, the Netherlands',
         paragraphs: [
           'Giethoorn is a small Dutch village with canals instead of streets, thatched cottages and wooden footbridges. It is one of the places we have shot pre-wedding photos in Europe, from small boats gliding past gardens and hydrangeas. Mornings are the quietest time, before the tourist boats come out.',
+          'See the full set in [Shweta & Madhu’s pre-wedding shoot](/portfolio/pre-wedding/shweta-madhu), which also takes in a mountain valley, rose gardens and city streets.',
         ],
       },
       {
