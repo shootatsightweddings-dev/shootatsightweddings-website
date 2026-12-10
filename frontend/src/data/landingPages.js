@@ -116,7 +116,7 @@ export const landingPages = [
       },
       {
         heading: 'Pre-wedding shoots and weddings outside Bangalore',
-        paragraphs: ['Planning a couple shoot first? Read our guide to [pre-wedding shoot locations in Bangalore](/pre-wedding-shoot-locations-bangalore), or consider a [pre-wedding shoot in Ooty](/pre-wedding-shoot-ooty). We also travel for weddings across India and abroad — see [destination wedding photography](/destination-wedding-photographer).'],
+        paragraphs: ['Planning a couple shoot first? See how our [pre-wedding shoot in Bangalore](/services/pre-wedding-photography) works, read our guide to [pre-wedding shoot locations in Bangalore](/pre-wedding-shoot-locations-bangalore), or consider a [pre-wedding shoot in Ooty](/pre-wedding-shoot-ooty). We also travel for weddings across India and abroad — see [destination wedding photography](/destination-wedding-photographer).'],
       },
     ],
     faqs: [
@@ -255,7 +255,7 @@ export const landingPages = [
     intro: [
       'Bangalore has more variety for a pre-wedding shoot than most couples expect: century-old gardens, colonial architecture, a palace and, an hour or two north, hills that sit above the clouds at sunrise.',
       'Below are twelve places for a pre-wedding photoshoot in and around Bangalore: four in the city, six within a short drive, and two easy options when you want privacy. For each one we cover what it looks like on camera, when the light is best, and what to check before you go. Rules, timings and fees change, so we confirm current permissions while planning every shoot.',
-      'Want us to plan it for you? See our [pre-wedding photography](/services/pre-wedding-photography) service.',
+      'Want us to plan it for you? See how we run a [pre-wedding shoot in Bangalore](/services/pre-wedding-photography), from choosing the place to the finished photos and film.',
     ],
     hero: { src: img.ragini2, alt: 'Portrait in a red sari spread across the floor in front of an ornate carved doorway' },
     video: {
@@ -425,7 +425,7 @@ export const landingPages = [
         heading: 'Planning your pre-wedding shoot',
         paragraphs: [
           'Start with your ideas — the places that matter to you, the mood you want and what you will wear. A mood board helps; read our guide to [designing a pre-wedding moodboard](/blog/behind-the-lens-designing-your-pre-wedding-moodboard). We then suggest a location and time of day that suit the light and the look.',
-          'Pre-wedding sessions are available as an add-on to wedding coverage or as a standalone booking; see what is included in our [pre-wedding photography](/services/pre-wedding-photography) service. Want somewhere outside the city? See our [pre-wedding shoot in Ooty](/pre-wedding-shoot-ooty). Browse recent sessions in the [pre-wedding portfolio](/portfolio/pre-wedding).',
+          'Pre-wedding sessions are available as an add-on to wedding coverage or as a standalone booking; see what is included in our [pre-wedding shoot in Bangalore](/services/pre-wedding-photography). Want somewhere outside the city? See our [pre-wedding shoot in Ooty](/pre-wedding-shoot-ooty). Browse recent sessions in the [pre-wedding portfolio](/portfolio/pre-wedding).',
         ],
       },
     ],
@@ -491,7 +491,7 @@ export const landingPages = [
       },
       {
         heading: 'Prefer to stay in the city?',
-        paragraphs: ['See our [pre-wedding photography](/services/pre-wedding-photography) service, our guide to [pre-wedding shoot locations in Bangalore](/pre-wedding-shoot-locations-bangalore), or browse the [pre-wedding portfolio](/portfolio/pre-wedding).'],
+        paragraphs: ['See how our [pre-wedding shoot in Bangalore](/services/pre-wedding-photography) works, our guide to [pre-wedding shoot locations in Bangalore](/pre-wedding-shoot-locations-bangalore), or browse the [pre-wedding portfolio](/portfolio/pre-wedding).'],
       },
     ],
     faqs: [
