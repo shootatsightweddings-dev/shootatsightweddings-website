@@ -159,7 +159,7 @@ const PreWeddingGallery = () => {
           </h1>
           <p className="pwg-tagline">CAPTURING YOUR LOVE&apos;S FIRST GLANCE</p>
           <p className="pwg-intro">
-            Planning yours? See our <Link to="/services/pre-wedding-photography">pre-wedding photography</Link> service,
+            Planning yours? See how our <Link to="/services/pre-wedding-photography">pre-wedding shoot in Bangalore</Link> works,
             {" "}<Link to="/pre-wedding-shoot-locations-bangalore">12 pre-wedding shoot locations in Bangalore</Link>,
             {" "}or shoots abroad in <Link to="/pre-wedding-shoot-paris">Paris</Link>, <Link to="/pre-wedding-shoot-dubai">Dubai</Link> and <Link to="/pre-wedding-shoot-europe">Europe</Link>.
           </p>
