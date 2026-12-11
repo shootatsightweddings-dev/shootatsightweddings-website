@@ -109,6 +109,21 @@ jobs:
           health=$(check "$SITE_URL/api/health"); echo "API health: $health"
           home=$(check "$SITE_URL/"); echo "Homepage: $home"
 
+      - name: Tell Bing and other IndexNow engines the pages changed
+        # Bing's index also feeds ChatGPT search and Copilot. Best effort:
+        # never fails the deploy. The key is public by design (served at
+        # /<key>.txt from frontend/public).
+        continue-on-error: true
+        env:
+          INDEXNOW_KEY: 2717c55315c7a6a542f51043797ca5f0
+        run: |
+          host=${SITE_URL#https://}
+          urls=$(curl -fsS -m 30 --retry 3 "$SITE_URL/sitemap.xml" | grep -o '<loc>[^<]*</loc>' | sed 's#</\?loc>##g' | jq -R . | jq -sc .)
+          echo "Submitting $(echo "$urls" | jq length) URLs"
+          jq -n --arg host "$host" --arg key "$INDEXNOW_KEY" --arg loc "$SITE_URL/$INDEXNOW_KEY.txt" --argjson urls "$urls" \
+            '{host: $host, key: $key, keyLocation: $loc, urlList: $urls}' |
+            curl -sS -m 30 -o /dev/null -w 'IndexNow: HTTP %{http_code}\n' -H 'Content-Type: application/json; charset=utf-8' --data @- https://api.indexnow.org/indexnow
+
       - name: Remove SSH key
         if: always()
         run: rm -f ~/.ssh/deploy_key

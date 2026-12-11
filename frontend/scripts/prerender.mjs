@@ -146,6 +146,40 @@ async function prerenderRoute(page, routePath) {
   return html;
 }
 
+// Title and description of a rendered page, for llms.txt.
+const decodeEntities = (v) => v.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>');
+function pageMeta(html) {
+  const title = html.match(/<title>([^<]*)<\/title>/i)?.[1] ?? '';
+  const description = html.match(/<meta name="description" content="([^"]*)"/i)?.[1] ?? '';
+  return { title: decodeEntities(title).trim(), description: decodeEntities(description).trim() };
+}
+
+// llms.txt (https://llmstxt.org): a plain summary of the site and its public
+// pages for AI assistants, built from the same routes as the sitemap.
+function buildLlmsTxt(routes) {
+  const groups = [
+    ['Main pages', (p) => !/^\/(portfolio|blog|services|locations)\//.test(p)],
+    ['Services and locations', (p) => /^\/(services|locations)\//.test(p)],
+    ['Real weddings and shoots', (p) => p.startsWith('/portfolio/')],
+    ['Blog', (p) => p.startsWith('/blog/')],
+  ];
+  const line = (r) => `- [${(r.meta?.title || r.path).replace(/ \| Shoot At Sight.*$/, '')}](${SITE_URL}${r.path})${r.meta?.description ? `: ${r.meta.description}` : ''}`;
+  const sections = groups.map(([name, test]) => {
+    const items = routes.filter((r) => test(r.path));
+    return items.length ? `## ${name}\n\n${items.map(line).join('\n')}\n` : '';
+  }).filter(Boolean);
+  return `# Shoot At Sight Weddings
+
+> Wedding photography and film studio in Bengaluru (Bangalore), India, led by founder Pavithra. Candid and editorial wedding photography, cinematic wedding films, pre-wedding shoots and drone coverage, in Bangalore, across India and abroad. Rated 5.0 by 83 couples on WedMeGood. Packages start at ₹1.7 lakh.
+
+- Studio: #7, Sindhoor, 2nd Cross Rd, Venugopal Reddy Layout, Arekere, Bengaluru, Karnataka 560076
+- Phone: +91 99002 33338
+- Email: connect@shootatsightweddings.com
+- Website: ${SITE_URL}/
+
+${sections.join('\n')}`;
+}
+
 const xmlEscape = (value) => value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
 // Photos shown on a page, for the image sitemap: this site's own JPEG/PNG/WebP
@@ -251,6 +285,7 @@ async function main() {
         try {
           const html = await prerenderRoute(page, route.path);
           route.images = pageImages(html);
+          route.meta = pageMeta(html);
           const hasH1 = /<h1[\s>]/i.test(html);
           console.log(`ok (${(html.length / 1024).toFixed(0)} KiB, h1: ${hasH1 ? 'yes' : 'NO'})${attempt > 1 ? ` on attempt ${attempt}` : ''}`);
           break;
@@ -272,6 +307,9 @@ async function main() {
     const sitemapXml = buildSitemap(sitemapRoutes);
     writeFileSync(path.join(DIST_DIR, 'sitemap.xml'), sitemapXml, 'utf8');
     console.log(`[prerender] Wrote sitemap.xml with ${sitemapRoutes.length} URLs (${allRoutes.length - sitemapRoutes.length} unlisted).`);
+
+    writeFileSync(path.join(DIST_DIR, 'llms.txt'), buildLlmsTxt(sitemapRoutes), 'utf8');
+    console.log('[prerender] Wrote llms.txt.');
 
     const manifest = allRoutes.map((r) => r.path);
     writeFileSync(path.join(DIST_DIR, 'route-manifest.json'), JSON.stringify(manifest, null, 2), 'utf8');
