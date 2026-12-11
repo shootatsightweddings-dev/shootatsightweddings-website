@@ -53,7 +53,7 @@ export const landingPages = [
     hub: 'locations',
     navLabel: 'Wedding Photography in Bangalore',
     primaryKeyword: 'candid wedding photographer bangalore',
-    metaTitle: 'Candid Wedding Photographer in Bangalore | Shoot At Sight',
+    metaTitle: 'Candid Wedding Photographers in Bangalore, Rated 5.0 | Shoot At Sight',
     metaDescription: `Candid, editorial wedding photography and films from a Bengaluru studio. Rated 5.0 by 83 couples on WedMeGood. Photos in 6–8 weeks. From ${PRICE}.`,
     eyebrow: 'Bengaluru wedding studio',
     h1: 'Candid Wedding Photographer in Bangalore',
@@ -90,6 +90,37 @@ export const landingPages = [
         ],
       },
       {
+        heading: 'How to choose the best wedding photographer in Bangalore',
+        paragraphs: ['Every studio calls itself one of the best wedding photographers in Bangalore, and "best" really means best for your wedding. Before you book anyone, including us, check these six things:'],
+        bullets: [
+          'Full wedding galleries, not only a highlight reel. Ask to see one complete wedding from start to finish, so you know how the whole day is covered.',
+          'Reviews on an independent site, such as WedMeGood or Google, and how many there are. A high rating from many couples tells you more than a few testimonials on the studio’s own website.',
+          'Who will actually photograph your wedding: the person whose work you liked, or someone else from the team.',
+          'Delivery time for the edited photographs and films, in writing.',
+          'What the price includes: number of photographers, events, hours, films, albums and drone coverage.',
+          'Whether their editing style will still look good in twenty years: natural skin tones age better than heavy filters.',
+        ],
+      },
+      {
+        heading: 'Why couples choose Shoot At Sight',
+        bullets: [
+          'Rated 5.0 by 83 couples on [WedMeGood](https://www.wedmegood.com/profile/Shoot-At-Sight-Weddings-4600076)',
+          '250+ weddings photographed across India and abroad, including musicians [Raghu Dixit and Varijashree’s wedding](/portfolio/wedding/raghudixith-varijashree) in Bangalore',
+          'Weddings and pre-wedding shoots abroad, in [Paris](/pre-wedding-shoot-paris), [Dubai](/pre-wedding-shoot-dubai), [Europe](/pre-wedding-shoot-europe) and Sydney',
+          'A studio led by founder [Pavithra](/about), with a lead photographer and a second shooter in our standard packages',
+          'Edited photographs delivered within 6–8 weeks',
+        ],
+      },
+      {
+        heading: 'What couples say',
+        paragraphs: ['A few recent reviews from couples on [WedMeGood](https://www.wedmegood.com/profile/Shoot-At-Sight-Weddings-4600076), where you can read all 83:'],
+        bullets: [
+          '“Pavitra and her team are true cinematic storytellers...their ability to capture heart and memory is what makes them elite.” — M Kiran Kumar',
+          '“They captured the moments we wanted, and the ones we were happily surprised by. So hands on. So lovely.” — Priyanka Kamath',
+          '“The team was very professional, friendly, and made us feel comfortable throughout the shoot.” — Shrinidhi T',
+        ],
+      },
+      {
         heading: 'What candid wedding photography means to us',
         paragraphs: [
           'Candid photography is about being present without directing every moment. On the day, we read the room — who is about to laugh, who is close to tears, which grandparent is watching from the side — and position ourselves for it.',
@@ -120,6 +151,7 @@ export const landingPages = [
       },
     ],
     faqs: [
+      { q: 'Who is the best wedding photographer in Bangalore?', a: 'It depends on the style you want and your budget. Shortlist studios whose full wedding galleries you love, then compare independent reviews, who will shoot your day, delivery times and what the price includes. Shoot At Sight Weddings is rated 5.0 by 83 couples on WedMeGood and has photographed 250+ weddings.' },
       { q: 'Are you based in Bangalore?', a: 'Yes. Shoot At Sight Weddings is based in Bengaluru, and most of the weddings we photograph take place in and around the city.' },
       { q: 'How much does a candid wedding photographer cost in Bangalore?', a: `Our wedding photography and film packages start at ${PRICE}. The final quote depends on the number of events, hours of coverage, team size and any films or pre-wedding sessions you add.` },
       { q: 'How many photographers will cover our wedding?', a: 'Our standard packages include a lead photographer and a second shooter. Additional photographers can be arranged for larger events; for intimate weddings, one photographer may be enough.' },
