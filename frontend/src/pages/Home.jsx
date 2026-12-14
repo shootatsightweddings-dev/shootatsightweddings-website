@@ -12,18 +12,9 @@ import { Link } from 'react-router-dom';
 import { useSiteConfig } from '../context/siteConfigState';
 import useSEO from '../hooks/useSEO';
 import { DEFAULT_VIDEO_URL, DEFAULT_POSTER_URL } from '../data/videoDefaults';
-import { realReviews, SOURCE_URL } from '../data/realReviews';
 
-const reviewsJsonLd = realReviews.map((r) => ({
-  '@context': 'https://schema.org',
-  '@type': 'Review',
-  itemReviewed: { '@type': 'LocalBusiness', name: 'Shoot At Sight Weddings' },
-  author: { '@type': 'Person', name: r.name },
-  reviewRating: { '@type': 'Rating', ratingValue: r.rating, bestRating: 5 },
-  reviewBody: r.quote,
-  datePublished: r.approxDate,
-  publisher: { '@type': 'Organization', name: 'WedMeGood', url: SOURCE_URL },
-}));
+// No Review markup: Google does not show stars for reviews a business
+// publishes about itself, and the WedMeGood reviews stay visible on the page.
 
 const Home = () => {
   const { config } = useSiteConfig();
@@ -33,7 +24,6 @@ const Home = () => {
     title: 'Wedding Photographer in Bangalore | Shoot At Sight Weddings',
     description: 'Candid & editorial wedding photography and cinematic films in Bangalore. 250+ weddings, rated 5.0 on WedMeGood (83 reviews). Packages from ₹1.7 lakh.',
     ogImage: '/NAVEEN%20AND%20KATE/SYD08467.webp',
-    jsonLd: reviewsJsonLd,
   });
 
   const featuredFilmContent = config?.featured_film || {
