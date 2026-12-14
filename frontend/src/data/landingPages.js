@@ -280,7 +280,7 @@ export const landingPages = [
     hub: 'locations',
     navLabel: 'Pre-Wedding Shoot Locations in Bangalore',
     primaryKeyword: 'pre wedding shoot locations in bangalore',
-    metaTitle: 'Pre-Wedding Shoot Locations & Places in Bangalore | Shoot At Sight',
+    metaTitle: 'Best Pre-Wedding Shoot Places & Locations, Bangalore | Shoot At Sight',
     metaDescription: '12 pre-wedding shoot places in and around Bangalore, from Cubbon Park to Nandi Hills: the look, best light, distance, permissions and low-cost options.',
     eyebrow: 'Guide',
     h1: 'Pre-Wedding Shoot Locations in Bangalore: 12 Best Places',
@@ -296,6 +296,21 @@ export const landingPages = [
       title: 'Kiran & Tejaswini — pre-wedding film',
     },
     sections: [
+      {
+        heading: 'The best places for a pre-wedding shoot in Bangalore, at a glance',
+        paragraphs: [
+          'The best places for a pre-wedding shoot in Bangalore are Lalbagh and Cubbon Park for gardens, Bangalore Palace for a regal look, Nandi Hills and Skandagiri for sunrise above the clouds, and Hesaraghatta or Manchanabele Dam for open, golden-hour landscapes. Each is described in detail below.',
+        ],
+        bullets: [
+          'Best for gardens and greenery: Lalbagh Botanical Garden, Cubbon Park',
+          'Best for a royal, heritage look: Bangalore Palace, Devanahalli Fort',
+          'Best for sunrise and clouds: Nandi Hills, Skandagiri',
+          'Best for sunset and open skies: Hesaraghatta Lake, Manchanabele Dam',
+          'Best for nature and waterfalls: Muthyala Maduvu, Ramanagara hills',
+          'Best for privacy: a farmhouse or resort on the outskirts',
+          'Best free options: Hesaraghatta, Manchanabele, Ramanagara and the city streets',
+        ],
+      },
       {
         heading: '1. Lalbagh Botanical Garden',
         paragraphs: [
