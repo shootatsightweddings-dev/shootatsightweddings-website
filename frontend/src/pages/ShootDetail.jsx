@@ -218,7 +218,9 @@ const ShootDetail = () => {
       description:shoot.metaDescription || shoot.desc,image:shoot.hero ? absoluteUrl(shoot.hero) : undefined,
       datePublished:isoDate(shoot.createdAt),dateModified:isoDate(shoot.updatedAt),
       author:{'@type':'Organization','@id':'https://www.shootatsightweddings.com/#business',name:'Shoot At Sight Weddings'},
-      about:{'@type':'Event',name:shoot.title,location:shoot.location},
+      // A private wedding is not a public Event for Google (it then demands
+      // startDate and a Place), so describe where it happened instead.
+      ...(shoot.location ? { contentLocation:{'@type':'Place',name:shoot.location} } : {}),
     }] : [])],
   });
 
