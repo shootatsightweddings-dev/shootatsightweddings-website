@@ -72,6 +72,17 @@ export const landingPages = [
     ],
     sections: [
       {
+        heading: 'Shoot At Sight Weddings at a glance',
+        paragraphs: ['Shoot At Sight Weddings is a candid wedding photography and film studio based in Arekere, Bengaluru, led by founder Pavithra. It has photographed 250+ weddings in India and abroad and is rated 5.0 by 83 couples on WedMeGood.'],
+        bullets: [
+          'Style: candid and editorial wedding photography, plus cinematic wedding films',
+          'Team: a lead photographer and a second shooter in standard packages',
+          `Price: packages from ${PRICE}`,
+          'Delivery: edited photographs within 6–8 weeks',
+          'Also: pre-wedding shoots, drone coverage and destination weddings',
+        ],
+      },
+      {
         heading: 'Recent weddings we photographed in Bangalore',
         paragraphs: ['These are real celebrations from our Bengaluru portfolio. Each one opens the full gallery.'],
         bullets: [
@@ -239,6 +250,15 @@ export const landingPages = [
     hero: { src: img.raghu1, alt: 'A laughing guest in a green kurta and jasmine garland at Raghu Dixit and Varijashree’s wedding' },
     video: TEASER,
     sections: [
+      {
+        heading: 'Our wedding films at a glance',
+        bullets: [
+          'Highlight film: 3–5 minutes, delivered in 8–12 weeks',
+          'Full-length documentary film: delivered in up to 16 weeks',
+          'Can be added to any photography package or booked on its own',
+          'Shared through a private streaming link',
+        ],
+      },
       {
         heading: 'Film options',
         table: {
@@ -505,6 +525,16 @@ export const landingPages = [
     // No hero until the studio supplies photographs actually taken in Ooty.
     sections: [
       {
+        heading: 'Ooty pre-wedding shoot at a glance',
+        bullets: [
+          'Best places: tea estates, pine forests, lakes and grassland, heritage buildings and the hill railway',
+          'Best light: early morning and late afternoon',
+          'Season: cool all year; winter is often clear, the monsoon brings mist and rain',
+          'From Bangalore: a long drive via Mysuru, so most couples stay at least one night',
+          'Cost: quoted individually; travel and accommodation are billed separately',
+        ],
+      },
+      {
         heading: 'Where we shoot in Ooty',
         bullets: [
           'Tea estates — layered green slopes that work in clear light and in mist (most are private, so access is arranged in advance)',
@@ -578,6 +608,10 @@ export const landingPages = [
     ],
     video: TEASER,
     sections: [
+      {
+        heading: 'Destination weddings at a glance',
+        paragraphs: [`Shoot At Sight Weddings is a Bengaluru studio that travels for weddings and pre-wedding shoots across India and abroad, including France, Italy, Switzerland, Thailand, Dubai, the Netherlands, Belgium and Sydney. Packages start at ${PRICE} before travel; travel and accommodation are billed separately, and delivery is the same as at home: 6–8 weeks for photographs and 8–12 weeks for highlight films.`],
+      },
       {
         heading: 'Where we have worked',
         paragraphs: ['Outside India, our team has photographed and filmed in:'],
@@ -916,6 +950,10 @@ export const landingPages = [
     ],
     hero: { src: img.aish4, alt: 'The groom in a velvet tuxedo jacket, seated against heavy curtains' },
     sections: [
+      {
+        heading: 'Wedding photography cost in Bangalore, at a glance',
+        paragraphs: [`Our wedding photography and film packages start at ${PRICE}, with a lead photographer and a second shooter. The final price depends on the number of events, hours of coverage, team size and add-ons such as a film, a pre-wedding shoot or drone coverage. Payment is 30% at booking, 60% on the event day and 10% before the raw images are delivered.`],
+      },
       {
         heading: `The wedding package — from ${PRICE}`,
         bullets: [
