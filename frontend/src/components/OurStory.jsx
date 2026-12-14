@@ -1,6 +1,7 @@
 import { useLayoutEffect, useRef } from 'react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
+import { Link } from 'react-router-dom';
 import { useSiteConfig } from '../context/siteConfigState';
 import './OurStory.css';
 
@@ -106,6 +107,10 @@ const OurStory = () => {
             </p>
             <p className="story-p-new">
               {storyContent.pBody}
+            </p>
+            <p className="story-p-new">
+              Based in Bengaluru, we are <Link to="/wedding-photography-bangalore">candid wedding photographers in Bangalore</Link> who
+              also travel across India and abroad. See our <Link to="/wedding-photography-packages-bangalore">wedding photography packages</Link>.
             </p>
 
             <div className="story-stats-row">
