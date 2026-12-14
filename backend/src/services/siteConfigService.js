@@ -198,7 +198,7 @@ const defaultConfigs = [
       studioTitleMain: 'Curating',
       studioTitleHighlight: 'Legacy',
       studioTitleEnd: 'Through Light.',
-      studioDesc: 'Founded in 2018, Shoot @ Sight is a boutique photography studio specializing in high-end, editorial wedding narratives. We believe your story deserves to be told with the intentionality of fine art.',
+      studioDesc: 'Founded in 2021, Shoot At Sight Weddings is a boutique photography studio specializing in high-end, editorial wedding narratives. We believe your story deserves to be told with the intentionality of fine art.',
       teamImg: '/common/team.webp',
       teamCaption: 'The Shoot @ Sight Creative Collective, 2026',
       philosophyBg: '/common/camera_lens_detail.webp',
