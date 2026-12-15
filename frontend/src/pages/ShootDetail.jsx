@@ -202,6 +202,8 @@ const ShootDetail = () => {
         creator: { '@type': 'Organization', name: 'Shoot At Sight Weddings' },
         copyrightNotice: `© ${new Date().getFullYear()} Shoot At Sight Weddings`,
         creditText: 'Shoot At Sight Weddings',
+        // Where to ask about using a photo (Google image licence details).
+        acquireLicensePage: 'https://www.shootatsightweddings.com/contact',
       }))
     : [];
 

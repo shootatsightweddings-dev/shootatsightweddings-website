@@ -40,7 +40,8 @@ const Films = () => {
     name: film.videoTitle || film.label,
     description: `${film.videoTitle || film.label} — a ${film.category === 'pre-wedding' ? 'pre-wedding' : 'wedding'} film by Shoot At Sight Weddings, ${film.location}.`,
     thumbnailUrl: absolute(film.posterUrl),
-    uploadDate: film.uploadDate,
+    // Google wants a full date-time with a time zone; films are dated in IST.
+    uploadDate: /^\d{4}-\d{2}-\d{2}$/.test(film.uploadDate) ? `${film.uploadDate}T00:00:00+05:30` : film.uploadDate,
     contentUrl: absolute(film.videoUrl),
     publisher: { '@type': 'Organization', name: 'Shoot At Sight Weddings' },
   }));
