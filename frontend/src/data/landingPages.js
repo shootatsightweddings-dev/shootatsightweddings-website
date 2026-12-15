@@ -102,7 +102,7 @@ export const landingPages = [
       },
       {
         heading: 'How to choose the best wedding photographer in Bangalore',
-        paragraphs: ['Every studio calls itself one of the best wedding photographers in Bangalore, and "best" really means best for your wedding. Before you book anyone, including us, check these six things:'],
+        paragraphs: ['Every studio calls itself one of the best wedding photographers in Bangalore, and "best" really means best for your wedding. Before you book anyone, including us, check these six things. Our [guide to choosing a wedding photographer in Bangalore](/how-to-choose-wedding-photographer-bangalore) goes further, with the questions to ask and what to get in writing.'],
         bullets: [
           'Full wedding galleries, not only a highlight reel. Ask to see one complete wedding from start to finish, so you know how the whole day is covered.',
           'Reviews on an independent site, such as WedMeGood or Google, and how many there are. A high rating from many couples tells you more than a few testimonials on the studio’s own website.',
@@ -1015,7 +1015,7 @@ export const landingPages = [
       },
       {
         heading: 'How to compare wedding photography quotes',
-        paragraphs: ['Quotes are only comparable when they cover the same things. Before you choose, check:'],
+        paragraphs: ['Quotes are only comparable when they cover the same things. Before you choose, check the list below; for the full checklist, see [how to choose a wedding photographer in Bangalore](/how-to-choose-wedding-photographer-bangalore).'],
         bullets: [
           'How many photographers and videographers will be there, and for how many hours',
           'Which events are covered, and whether travel between venues is included',
