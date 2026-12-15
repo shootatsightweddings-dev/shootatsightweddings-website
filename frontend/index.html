@@ -11,6 +11,18 @@
 
       gtag('config', 'G-V25HW3VSXB');
       gtag('config', 'AW-18456408306');
+
+      // Count enquiry taps (WhatsApp, phone, email) as GA4 events, wherever
+      // the link sits on the site. One listener, so new links are covered too.
+      document.addEventListener('click', function (e) {
+        var a = e.target.closest && e.target.closest('a[href]');
+        if (!a) return;
+        var href = a.getAttribute('href') || '';
+        var name = /^https:\/\/(wa\.me|api\.whatsapp\.com)\//.test(href) ? 'whatsapp_click'
+          : href.indexOf('tel:') === 0 ? 'phone_click'
+          : href.indexOf('mailto:') === 0 ? 'email_click' : null;
+        if (name) gtag('event', name, { link_url: href, page_path: location.pathname });
+      }, true);
     </script>
 
     <!-- Ahrefs Web Analytics (cookieless traffic stats) -->

@@ -87,6 +87,7 @@ Investment Range: ${form.investment}
 Artistic Scope / Vision:
 ${form.vision}`
     );
+    window.gtag?.('event', 'contact_form_submit', { page_path: window.location.pathname });
     window.location.href = `mailto:${contactContent.email}?subject=${subject}&body=${body}`;
   };
 
