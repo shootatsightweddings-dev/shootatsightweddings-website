@@ -3,6 +3,7 @@ import { useEffect, useRef, useState } from 'react';
 import useSEO from '../hooks/useSEO';
 import Breadcrumbs from '../components/Breadcrumbs';
 import { inline } from '../utils/pageBody';
+import { faqSchema } from '../utils/faqSchema';
 import { landingPages, LANDING_PAGES_PUBLIC } from '../data/landingPages';
 import FilmSources from '../utils/filmSources';
 import './LandingPage.css';
@@ -15,6 +16,11 @@ const absolute = url => (url && !/^https?:\/\//.test(url) ? `${origin}${url}` : 
 const plain = text => text.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1');
 
 function buildSchema(page) {
+  const faq = faqSchema(page.faqs, `${origin}${page.path}`);
+  return [...mainSchema(page), ...(faq ? [faq] : [])];
+}
+
+function mainSchema(page) {
   const url = `${origin}${page.path}`;
   if (page.schema.type === 'Article') {
     return [{
