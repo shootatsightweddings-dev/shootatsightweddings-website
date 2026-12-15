@@ -27,7 +27,7 @@ function mainSchema(page) {
       '@context': 'https://schema.org', '@type': 'Article', '@id': `${url}#article`,
       headline: page.h1, description: page.metaDescription, url, mainEntityOfPage: url,
       image: page.hero ? [absolute(page.hero.src)] : undefined,
-      datePublished: GUIDE_DATE, dateModified: GUIDE_DATE,
+      datePublished: page.datePublished || GUIDE_DATE, dateModified: page.dateModified || page.datePublished || GUIDE_DATE,
       author: { '@id': `${origin}/#business` }, publisher: { '@id': `${origin}/#business` },
     }];
   }
