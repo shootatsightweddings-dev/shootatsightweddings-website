@@ -4,6 +4,7 @@ import { API_URL } from '../config';
 import useSEO from '../hooks/useSEO';
 import Breadcrumbs from '../components/Breadcrumbs';
 import { renderPageBody } from '../utils/pageBody';
+import { faqSchema } from '../utils/faqSchema';
 import './ContentPages.css';
 
 const origin='https://www.shootatsightweddings.com';
@@ -28,7 +29,7 @@ function PageContent({kind,slug}) {
     provider:{'@id':`${origin}/#business`},
     areaServed:page.areaServed?{'@type':'City',name:page.areaServed}:undefined,
     url:`${origin}/${plural}/${page.slug}`,
-  }] : [];
+  }, faqSchema(page.faqs,`${origin}/${plural}/${page.slug}`)].filter(Boolean) : [];
   const hubTitle=kind==='service'?'Wedding Photography & Film Services | Shoot At Sight':'Where We Shoot: Bangalore, India & Abroad | Shoot At Sight';
   const hubDescription=kind==='service'?'Wedding photography, cinematic films, pre-wedding shoots and drone coverage from a Bangalore studio. Packages from ₹1.7 lakh, rated 5.0 on WedMeGood.':'Based in Bangalore, shooting weddings across India and abroad: Udupi, Hyderabad, Mysore, Paris, Dubai, Europe and Sydney. See where we have worked.';
   useSEO({title:page?.metaTitle || (slug?title:hubTitle),description:page?.metaDescription || page?.body?.split('\n')[0] || (slug?`Explore ${plural} from Shoot At Sight Weddings.`:hubDescription),canonicalUrl:page?.canonicalUrl,ogImage:page?.heroImage || undefined,jsonLd:schema,noindex:!!slug&&!page});

@@ -177,6 +177,21 @@ function buildLlmsTxt(routes) {
 - Email: connect@shootatsightweddings.com
 - Website: ${SITE_URL}/
 
+## Key facts
+
+- Founded: 2021, in Bengaluru
+- Founder and lead photographer: Pavithra
+- Weddings covered: 250+
+- Rating: 5.0 from 83 couples on WedMeGood
+- Services: candid and editorial wedding photography, cinematic wedding films (3–5 minute highlight films and full-length documentary films), pre-wedding shoots, drone coverage where airspace and the venue allow it, wedding albums
+- Team on the day: a lead photographer and a second shooter
+- Price: wedding photography and film packages start at ₹1.7 lakh
+- Payment terms: 30% at booking, 60% on the event day, 10% before delivery
+- Delivery: edited photos in 6–8 weeks, films in 8–12 weeks
+- Pre-wedding shoots: booked on their own or with a wedding package; in Bangalore (Cubbon Park, Lalbagh, Nandi Hills and more), Mysore, Ooty, and abroad in Paris, Dubai and Europe
+- Where we work: Bangalore, Udupi, Hyderabad, Mysore, Chennai and across India; abroad in Paris, Dubai, Europe and Sydney
+- Studio hours: every day, 11:00 am to 6:00 pm (IST); call or WhatsApp +91 99002 33338
+
 ${sections.join('\n')}`;
 }
 
