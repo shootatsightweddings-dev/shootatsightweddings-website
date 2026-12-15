@@ -1055,6 +1055,140 @@ export const landingPages = [
     ],
     schema: { type: 'Service', serviceType: 'Wedding photography', areaServed: 'Bengaluru', price: '170000' },
   },
+  {
+    path: '/how-to-choose-wedding-photographer-bangalore',
+    hub: 'services',
+    navLabel: 'How to Choose a Wedding Photographer',
+    primaryKeyword: 'how to choose a wedding photographer in bangalore',
+    metaTitle: 'How to Choose a Wedding Photographer in Bangalore | Shoot At Sight',
+    metaDescription: 'A 7-step guide to choosing a wedding photographer in Bangalore: style, budget, full galleries, reviews, questions to ask, the contract and when to book.',
+    eyebrow: 'Guide',
+    h1: 'How to Choose a Wedding Photographer in Bangalore',
+    intro: [
+      'Choosing a wedding photographer in Bangalore comes down to seven checks: decide the style you want, count your events before comparing prices, look at full wedding galleries, read recent reviews, ask the right questions, get the deliverables in writing, and book early enough for your date.',
+      'This guide walks through each step, with the questions we suggest asking any studio — including us — and the warning signs worth noticing before you pay an advance.',
+    ],
+    hero: { src: img.aishHero, alt: 'Aishwarya and Akshay holding hands on stage at their wedding reception, with cold sparklers either side' },
+    datePublished: '2026-12-15',
+    sections: [
+      {
+        heading: 'The short answer: 7 steps',
+        bullets: [
+          'Pick a style: candid, traditional, editorial or a mix, and whether you also want a film',
+          'Count your events and days, then compare total prices, not day rates',
+          'Ask for two or three complete wedding galleries, not just highlights',
+          'Read recent reviews on Google and wedding directories, and look for detail',
+          'Call or meet the photographer who will actually shoot your wedding',
+          'Get the team size, hours, deliverables, delivery times and payment schedule in writing',
+          'Book 9–12 months ahead for an October–February wedding',
+        ],
+      },
+      {
+        heading: '1. Decide the style you want',
+        paragraphs: [
+          'Most Bangalore studios offer more than one style, but each has a strength. Know which one matters most to you before you compare portfolios:',
+        ],
+        table: {
+          head: ['Style', 'What it looks like', 'Best for'],
+          rows: [
+            ['Candid', 'Unposed moments: reactions, laughter, family interactions', 'Couples who want the day as it felt, not as it was arranged'],
+            ['Traditional', 'Posed family groups and every ritual covered in order', 'Families who want a complete record of the ceremonies and every guest'],
+            ['Editorial', 'Composed, magazine-style portraits with careful light', 'Couples who want a few striking portraits of themselves'],
+            ['Cinematic film', 'A short, edited film with music, plus a longer film of the day', 'Couples who want to relive the sound and movement of the day'],
+          ],
+        },
+      },
+      {
+        heading: '2. Count your events before you compare prices',
+        paragraphs: [
+          'A South Indian wedding in Bangalore often runs over two or three days: haldi and mehendi, a sangeet or reception, then the muhurtham, which can start early in the morning. Some studios quote per day and others quote a package for the whole wedding, so list every event and its hours first, then compare the total.',
+          'Check what each quote leaves out: a second shooter, the cinematic film edit, the number of edited photographs, the unedited images and travel are the items most often charged as extras. Our own [packages and pricing](/wedding-photography-packages-bangalore) page shows what we include.',
+        ],
+      },
+      {
+        heading: '3. Look at complete weddings, not just highlights',
+        paragraphs: [
+          'Any photographer can show twenty great frames. A full gallery shows whether they are consistent through the whole day: the dim mandap, the crowded reception, the family photos, the moments between rituals. Ask for two or three complete weddings similar to yours in size and venue. You can see full weddings in our [wedding portfolio](/portfolio/wedding) and full films on our [films page](/films).',
+        ],
+      },
+      {
+        heading: '4. Read reviews the right way',
+        bullets: [
+          'Look for reviews from the last year or two, on Google and on wedding directories',
+          'Specific reviews that name the event, the team or the delivery time are more useful than "great work!"',
+          'Notice how the studio replies to a less-than-perfect review',
+          'Ask the studio for a recent couple you can speak to',
+        ],
+      },
+      {
+        heading: '5. Questions to ask before you book',
+        bullets: [
+          'Who exactly will photograph our wedding, and can we speak to them before booking?',
+          'How many photographers and videographers will there be, and for how many hours each day?',
+          'Have you shot at our venue or a similar one? How do you handle low light at evening events?',
+          'How many edited photographs do we receive, and do we also get the unedited images?',
+          'When will we receive the photos, the highlight film and the full film?',
+          'What is the payment schedule, and what happens if our date changes?',
+          'Is travel between venues, or outside Bangalore, included?',
+        ],
+      },
+      {
+        heading: '6. Get the details in writing',
+        paragraphs: ['A clear contract protects both sides. Before you pay an advance, make sure it states:'],
+        table: {
+          head: ['Item', 'What to confirm'],
+          rows: [
+            ['Team', 'Number of photographers and videographers, and who the lead is'],
+            ['Coverage', 'Every event, date, venue and the hours for each'],
+            ['Deliverables', 'Number of edited photos, unedited images, films, albums and how you receive them'],
+            ['Delivery times', 'A date or number of weeks for photos and for each film'],
+            ['Payment', 'The advance, when the rest is due, and the cancellation or date-change terms'],
+            ['Extras', 'Travel, accommodation, drone coverage and anything else billed separately'],
+          ],
+        },
+      },
+      {
+        heading: '7. Book at the right time',
+        paragraphs: [
+          'October to February is the busiest wedding season in Bangalore, and popular photographers fill those dates first. For a wedding in that season, start talking to studios 9–12 months ahead. For other months, a few months is often enough, though auspicious muhurtham dates fill early all year.',
+        ],
+      },
+      {
+        heading: 'Things to check for a Bangalore wedding',
+        bullets: [
+          'Travel time between venues: Bangalore traffic can turn a 10 km move into an hour, so plan the team around it',
+          'Early muhurtham timings: confirm the team arrives in time for preparation, not just the ceremony',
+          'Venue rules: some venues restrict flash, tripods or drones, so ask the venue and the photographer early — see [drone wedding coverage](/drone-wedding-coverage)',
+          'A pre-wedding shoot: it is also a good trial run with your photographer — see [pre-wedding shoot locations in Bangalore](/pre-wedding-shoot-locations-bangalore)',
+        ],
+      },
+      {
+        heading: 'Warning signs',
+        bullets: [
+          'Only a highlight reel or a handful of photos, and no full galleries',
+          'Vague answers about who will shoot or how many people are on the team',
+          'No written contract, or no delivery time in writing',
+          'A very low day rate that grows once every event, film and extra is added',
+          'Pressure to pay a large advance immediately to "hold the date"',
+        ],
+      },
+      {
+        heading: 'How we work at Shoot At Sight',
+        paragraphs: [
+          `Shoot At Sight Weddings is a Bengaluru studio that has photographed 250+ weddings and holds a 5.0 rating from 83 reviews on WedMeGood. Our wedding packages start at ${PRICE} with a lead photographer and a second shooter, and payment is 30% at booking, 60% on the event day and 10% before the raw images are delivered. Edited photographs arrive in 6–8 weeks and highlight films in 8–12 weeks. Send us your dates and venues on the [contact page](/contact) and we will reply with availability and a quote.`,
+        ],
+      },
+    ],
+    faqs: [
+      { q: 'How do I choose a wedding photographer in Bangalore?', a: 'Decide the style you want, count your events and compare total prices, look at complete wedding galleries, read recent detailed reviews, ask who will actually shoot and what you will receive, get it in writing, and book 9–12 months ahead for an October–February wedding.' },
+      { q: 'What should I ask a wedding photographer before booking?', a: 'Who will shoot your wedding, how many photographers and videographers there will be and for how long, how many edited photos you get and whether you receive the unedited images, the delivery times, the payment schedule, and whether travel is included.' },
+      { q: 'How far in advance should I book a wedding photographer in Bangalore?', a: 'For weddings between October and February, the busiest season, book 9–12 months ahead. For other months a few months is often enough, though popular muhurtham dates fill early.' },
+      { q: 'Should I choose candid or traditional wedding photography?', a: 'Candid captures unposed moments and emotion; traditional covers every ritual and posed family groups. Many couples book a mix, so ask how a studio balances the two on the day.' },
+      { q: 'Why do wedding photography quotes in Bangalore vary so much?', a: 'Studios quote differently (per day or per package) and include different things: team size, hours, films, albums and unedited images. List your events and compare the total for the same deliverables.' },
+      { q: 'How much does Shoot At Sight charge?', a: `Our wedding photography and film packages start at ${PRICE}, with a lead photographer and a second shooter. The final quote depends on the events, hours, team size and add-ons.` },
+    ],
+    schema: { type: 'Article' },
+  },
 ];
 
 export const landingPageByPath = Object.fromEntries(landingPages.map(page => [page.path, page]));
