@@ -940,8 +940,8 @@ export const landingPages = [
     hub: 'services',
     navLabel: 'Packages & Pricing',
     primaryKeyword: 'wedding photography packages bangalore',
-    metaTitle: 'Wedding Photography Packages & Cost in Bangalore | Shoot At Sight',
-    metaDescription: `Wedding photography cost in Bangalore: our photo and film packages start at ${PRICE}. What is included, what changes the price, and how to compare quotes.`,
+    metaTitle: 'Wedding Photography Packages & Cost in Bangalore 2026 | Shoot At Sight',
+    metaDescription: `Wedding photography cost in Bangalore in 2026: how studios quote, per-day vs package rates, and our photo and film packages from ${PRICE}.`,
     eyebrow: 'Packages and pricing',
     h1: 'Wedding Photography Packages and Cost in Bangalore',
     intro: [
@@ -953,6 +953,28 @@ export const landingPages = [
       {
         heading: 'Wedding photography cost in Bangalore, at a glance',
         paragraphs: [`Our wedding photography and film packages start at ${PRICE}, with a lead photographer and a second shooter. The final price depends on the number of events, hours of coverage, team size and add-ons such as a film, a pre-wedding shoot or drone coverage. Payment is 30% at booking, 60% on the event day and 10% before the raw images are delivered.`],
+      },
+      {
+        heading: 'How wedding photography is priced in Bangalore (2026)',
+        paragraphs: [
+          'Wedding photography prices in Bangalore vary a lot, mostly because studios quote in different ways. Before comparing numbers, check which kind of quote you are looking at:',
+        ],
+        table: {
+          head: ['Type of quote', 'What it usually covers', 'What to check'],
+          rows: [
+            ['Per day, photography only', 'One photographer or a small team for a single event day', 'How many days your wedding needs in total, and whether a second shooter costs extra'],
+            ['Per day, photo + video', 'A photographer and a videographer for one day', 'Whether a cinematic film edit is included or only raw or basic footage'],
+            ['Full wedding package', 'All events over two or three days, a team, edited photos, and often a film', 'Which events and hours are included, delivery times and the payment schedule'],
+            ['Shoot At Sight wedding package', `From ${PRICE}: lead photographer and second shooter, preparation to reception, edited photos in 6–8 weeks`, 'Films, a pre-wedding shoot and drone coverage can be added; travel outside Bengaluru is extra'],
+          ],
+        },
+      },
+      {
+        heading: 'Per-day rates vs a wedding package',
+        paragraphs: [
+          'A low per-day rate can end up costing more once every event is added. A three-day South Indian wedding needs three days of coverage before a film, albums or travel are added. Multiply the day rate by the days you need, then compare that total with a package price.',
+          'Also check what each quote leaves out: second shooters, the cinematic film edit, the number of edited photographs, and the unedited images are the items most often charged as extras.',
+        ],
       },
       {
         heading: `The wedding package — from ${PRICE}`,
@@ -1021,7 +1043,8 @@ export const landingPages = [
       },
     ],
     faqs: [
-      { q: 'How much does wedding photography cost in Bangalore?', a: `Our wedding photography and film packages start at ${PRICE}. The final price depends on the number of events, hours of coverage, team size, add-ons and any travel.` },
+      { q: 'How much does wedding photography cost in Bangalore?', a: `Our wedding photography and film packages start at ${PRICE}. Other studios may quote per day or per package, so compare the total for all your events, not a single day rate. The final price depends on the number of events, hours of coverage, team size, add-ons and any travel.` },
+      { q: 'Is it cheaper to pay per day or book a package?', a: 'For a one-day event, a per-day rate can be cheaper. For a two- or three-day wedding, add up every day plus the film and any extras; a package often costs the same or less and keeps one team across all events.' },
       { q: 'How do we confirm our booking?', a: 'With a signed contract and an initial payment of 30% of the total package. The remaining 60% is paid on the event day and the final 10% before the raw images are delivered.' },
       { q: 'Is a wedding film included?', a: 'Films can be added to any photography package or booked on their own; they are quoted as part of your package.' },
       { q: 'Are travel costs included?', a: 'No. For weddings outside Bengaluru, travel and accommodation are billed separately based on the location.' },
