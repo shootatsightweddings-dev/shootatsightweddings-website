@@ -1,0 +1,66 @@
+name: Optimize images
+
+# Manual only. Shrinks a fixed list of heavy photos on the VPS (see
+# scripts/optimize-media.cjs). Originals are backed up on the server first.
+# Run with dry_run on to see the savings without changing anything.
+
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Only report the savings (no files changed)'
+        type: boolean
+        default: true
+
+concurrency:
+  group: production-deploy
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  optimize:
+    runs-on: ubuntu-latest
+    environment: production
+    timeout-minutes: 15
+    env:
+      VPS_HOST: ${{ secrets.VPS_HOST }}
+      VPS_USER: ${{ secrets.VPS_USER }}
+      VPS_PORT: ${{ vars.VPS_PORT || '22' }}
+      APP_DIR: ${{ vars.APP_DIR }}
+      DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Configure SSH
+        env:
+          VPS_SSH_KEY: ${{ secrets.VPS_SSH_KEY }}
+          VPS_KNOWN_HOSTS: ${{ secrets.VPS_KNOWN_HOSTS }}
+        run: |
+          install -m 700 -d ~/.ssh
+          printf '%s\n' "$VPS_SSH_KEY" > ~/.ssh/deploy_key
+          chmod 600 ~/.ssh/deploy_key
+          printf '%s\n' "$VPS_KNOWN_HOSTS" > ~/.ssh/known_hosts
+          chmod 644 ~/.ssh/known_hosts
+
+      - name: Optimize on the VPS
+        run: |
+          remote="cd $(printf %q "$APP_DIR")/backend && DRY_RUN=$DRY_RUN node -"
+          for attempt in 1 2 3; do
+            set +e
+            ssh -i ~/.ssh/deploy_key -p "$VPS_PORT" \
+              -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes -o BatchMode=yes \
+              -o ConnectTimeout=30 -o ServerAliveInterval=30 \
+              "$VPS_USER@$VPS_HOST" "$remote" < scripts/optimize-media.cjs
+            status=$?
+            set -e
+            [ "$status" -ne 255 ] && exit "$status"
+            echo "::warning::SSH connection failed (attempt $attempt of 3); retrying in 30 seconds."
+            sleep 30
+          done
+          exit 255
+
+      - name: Remove SSH key
+        if: always()
+        run: rm -f ~/.ssh/deploy_key
