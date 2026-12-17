@@ -49,8 +49,9 @@ function App() {
   return (
     <SiteConfigProvider>
       <SmoothScroll />
+      {!isAdminRoute && <a className="skip-link" href="#main-content">Skip to main content</a>}
       {!isAdminRoute && <Navbar />}
-      <main>
+      <main id="main-content" tabIndex={-1}>
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/films" element={<Films />} />

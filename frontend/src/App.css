@@ -277,3 +277,17 @@
   z-index: 2;
   background: var(--bg-color);
 }
+
+/* Skip link: hidden until focused with the keyboard */
+.skip-link {
+  position: absolute;
+  left: 12px;
+  top: -64px;
+  z-index: 10000;
+  padding: 10px 16px;
+  background: #1a1a1a;
+  color: #fff;
+  text-decoration: none;
+}
+.skip-link:focus { top: 12px; }
+main:focus { outline: none; }

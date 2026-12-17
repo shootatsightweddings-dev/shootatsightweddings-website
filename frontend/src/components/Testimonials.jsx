@@ -138,7 +138,7 @@ const Testimonials = () => {
               <p className="split-quote-text">"{activeItem.quote}"</p>
 
               <div className="split-author-meta">
-                <h4 className="author-name">{activeItem.author}</h4>
+                <h3 className="author-name">{activeItem.author}</h3>
                 <span className="author-loc">{activeItem.location}</span>
               </div>
 
@@ -214,7 +214,7 @@ const Testimonials = () => {
                       <img src={activeItem.photo} alt={activeItem.author} className="client-avatar-img" />
                     </div>
                     <div className="avatar-meta">
-                      <h4 className="author-name">{activeItem.author}</h4>
+                      <h3 className="author-name">{activeItem.author}</h3>
                       <span className="author-loc">{activeItem.location}</span>
                       <div className="star-rating-row small">
                         {[...Array(activeItem.rating || 5)].map((_, i) => (
@@ -270,7 +270,7 @@ const Testimonials = () => {
                   </div>
                   <p className="grid-card-quote">"{t.quote}"</p>
                   <div className="grid-card-footer">
-                    <h4 className="author-name">{t.author}</h4>
+                    <h3 className="author-name">{t.author}</h3>
                     <span className="author-loc">{t.location}</span>
                   </div>
                 </div>
