@@ -100,6 +100,7 @@ const OurStory = () => {
           <div className="story-content-new">
             <div className="vertical-label">{storyContent.tagline}</div>
             <h1 className="section-title-large" style={{ marginBottom: '40px' }}>
+              <span className="story-h1-kicker">Wedding Photographer in Bangalore</span>
               {storyContent.titleMain} <br />of <i>{storyContent.titleHighlight}</i>
             </h1>
             <p className="story-p-lead">

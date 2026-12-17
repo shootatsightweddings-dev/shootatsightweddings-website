@@ -8,9 +8,12 @@ import Experience from '../components/Experience';
 import FlyingDrone from '../components/FlyingDrone';
 import Testimonials from '../components/Testimonials';
 import RealReviews from '../components/RealReviews';
+import HomeFaq from '../components/HomeFaq';
 import { Link } from 'react-router-dom';
 import { useSiteConfig } from '../context/siteConfigState';
 import useSEO from '../hooks/useSEO';
+import { faqSchema } from '../utils/faqSchema';
+import { homeFaqs } from '../data/homeFaqs';
 import { DEFAULT_VIDEO_URL, DEFAULT_POSTER_URL } from '../data/videoDefaults';
 
 // No Review markup: Google does not show stars for reviews a business
@@ -24,6 +27,18 @@ const Home = () => {
     title: 'Wedding Photographer in Bangalore | Shoot At Sight Weddings',
     description: 'Candid & editorial wedding photography and cinematic films in Bangalore. 250+ weddings, rated 5.0 on WedMeGood (83 reviews). Packages from ₹1.7 lakh.',
     ogImage: '/NAVEEN%20AND%20KATE/SYD08467.webp',
+    jsonLd: [
+      {
+        '@context': 'https://schema.org',
+        '@type': 'WebSite',
+        '@id': 'https://www.shootatsightweddings.com/#website',
+        url: 'https://www.shootatsightweddings.com/',
+        name: 'Shoot At Sight Weddings',
+        inLanguage: 'en-IN',
+        publisher: { '@id': 'https://www.shootatsightweddings.com/#business' },
+      },
+      faqSchema(homeFaqs, 'https://www.shootatsightweddings.com/'),
+    ].filter(Boolean),
   });
 
   const featuredFilmContent = config?.featured_film || {
@@ -128,6 +143,7 @@ const Home = () => {
 
         <Testimonials />
         <RealReviews />
+        <HomeFaq />
 
         <section
           className="cta-section section-padding"

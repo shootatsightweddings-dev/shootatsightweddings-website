@@ -144,7 +144,7 @@ const RecentShoots = () => {
               </div>
               <div className="horizontal-item-info">
                 <span className="item-cat-new">{shoot.cat}</span>
-                <h4 className="item-title-new">{shoot.title}</h4>
+                <h3 className="item-title-new">{shoot.title}</h3>
               </div>
             </div>
           </Link>
