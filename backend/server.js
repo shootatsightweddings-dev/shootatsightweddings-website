@@ -72,7 +72,15 @@ app.use('/uploads', express.static(path.join(__dirname, 'uploads')));
 
 // Site photos and videos stored on this server (backend/media), served at
 // their folder paths (e.g. /common/team.webp).
-app.use(express.static(path.join(__dirname, 'media')));
+app.use(express.static(path.join(__dirname, 'media'), {
+  // Photos were re-fetched on every visit (max-age=0). Cache images for a week;
+  // a replaced file shows up within that time.
+  setHeaders: (res, filePath) => {
+    if (/\.(webp|jpe?g|png|avif|gif|svg)$/i.test(filePath)) {
+      res.setHeader('Cache-Control', 'public, max-age=604800');
+    }
+  },
+}));
 
 app.use('/api', routes);
 
