@@ -9,7 +9,11 @@
 .lp-eyebrow { font-family:var(--font-sans); font-size:12px; letter-spacing:.2em; text-transform:uppercase; color:var(--accent); margin:0 0 14px; }
 .landing-page h1.section-title-large { font-size:clamp(34px, 2.4vw + 18px, 60px); line-height:1.1; letter-spacing:-0.01em; margin:0 0 24px; }
 .lp-intro p { font-size:17px; line-height:1.75; color:var(--text-secondary); margin:0 0 14px; }
-.lp-header .btn-premium { margin-top:14px; }
+.lp-actions { display:flex; flex-wrap:wrap; gap:14px; margin-top:14px; }
+.lp-actions .btn-premium { text-align:center; }
+.lp-whatsapp { background:var(--accent); color:var(--text-primary); }
+.lp-whatsapp:hover { background:transparent; color:var(--text-primary); }
+.lp-cta .lp-actions { justify-content:center; }
 .lp-hero img { width:100%; height:auto; aspect-ratio:4/5; max-height:calc(100vh - 190px); min-height:420px; object-fit:cover; border-radius:8px; display:block; }
 
 /* Body: one centred reading column. */
@@ -87,4 +91,10 @@
   .lp-gallery { grid-template-columns:repeat(2,minmax(0,1fr)); }
   .lp-related ul { grid-template-columns:1fr; }
   .lp-cta { padding:28px 20px; }
+  .lp-actions .btn-premium { flex:1 1 100%; padding:18px 20px; }
+  /* Buttons straight after the first paragraph, so they show without scrolling. */
+  .lp-header { display:flex; flex-direction:column; }
+  .lp-intro { display:contents; }
+  .lp-header .lp-actions { order:1; margin:6px 0 24px; }
+  .lp-intro p:not(:first-child) { order:2; }
 }

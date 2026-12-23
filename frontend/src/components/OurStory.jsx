@@ -110,7 +110,7 @@ const OurStory = () => {
               {storyContent.pBody}
             </p>
             <p className="story-p-new">
-              Based in Bengaluru, we are <Link to="/wedding-photography-bangalore">candid wedding photographers in Bangalore</Link> who
+              Based in Bengaluru, we are <Link to="/wedding-photography-bangalore">candid wedding photographers in Bengaluru</Link> who
               also travel across India and abroad. See our <Link to="/wedding-photography-packages-bangalore">wedding photography packages</Link>.
             </p>
 
