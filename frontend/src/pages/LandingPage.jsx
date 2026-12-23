@@ -11,6 +11,20 @@ import './LandingPage.css';
 const origin = 'https://www.shootatsightweddings.com';
 const GUIDE_DATE = '2026-11-18';
 
+// Clicks are counted as whatsapp_click by the listener in index.html.
+const WHATSAPP_URL = `https://wa.me/919900233338?text=${encodeURIComponent(
+  "Hello Shoot At Sight Weddings! I'd like to check your availability.\nDate:\nVenue:\nEvents:",
+)}`;
+
+function EnquiryButtons({ formLabel }) {
+  return (
+    <div className="lp-actions">
+      <a className="btn-premium lp-whatsapp" href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer">WhatsApp us</a>
+      <Link className="btn-premium" to="/contact">{formLabel}</Link>
+    </div>
+  );
+}
+
 const absolute = url => (url && !/^https?:\/\//.test(url) ? `${origin}${url}` : url);
 
 const plain = text => text.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1');
@@ -191,7 +205,7 @@ export default function LandingPage({ page }) {
             <p className="lp-eyebrow">{page.eyebrow}</p>
             <h1 className="section-title-large">{page.h1}</h1>
             <div className="lp-intro">{page.intro.map((text, i) => <p key={i}>{inline(text, `intro${i}`)}</p>)}</div>
-            <Link className="btn-premium" to="/contact">Check your date</Link>
+            <EnquiryButtons formLabel="Check your date" />
           </header>
           {page.hero && (
             <div className="lp-hero">
@@ -239,7 +253,7 @@ export default function LandingPage({ page }) {
         <section className="lp-cta">
           <h2>Tell us about your celebration</h2>
           <p>Share your dates, venues and the events you would like covered, and we will reply with availability and a quote.</p>
-          <Link className="btn-premium" to="/contact">Enquire about your date</Link>
+          <EnquiryButtons formLabel="Enquire about your date" />
         </section>
 
         <nav className="lp-related" aria-label="More wedding photography services">

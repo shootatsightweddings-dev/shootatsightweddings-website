@@ -51,14 +51,14 @@ export const landingPages = [
   {
     path: '/wedding-photography-bangalore',
     hub: 'locations',
-    navLabel: 'Wedding Photography in Bangalore',
-    primaryKeyword: 'candid wedding photographer bangalore',
-    metaTitle: 'Candid Wedding Photographers in Bangalore, Rated 5.0 | Shoot At Sight',
-    metaDescription: `Candid, editorial wedding photography and films from a Bengaluru studio. Rated 5.0 by 83 couples on WedMeGood. Photos in 6–8 weeks. From ${PRICE}.`,
+    navLabel: 'Wedding Photographer in Bengaluru',
+    primaryKeyword: 'wedding photographer in bengaluru',
+    metaTitle: 'Wedding Photographer in Bengaluru (Bangalore) | Shoot At Sight',
+    metaDescription: `Candid wedding photographers in Bengaluru, rated 5.0 by 83 couples on WedMeGood. 250+ weddings, photos in 6–8 weeks, packages from ${PRICE}.`,
     eyebrow: 'Bengaluru wedding studio',
-    h1: 'Candid Wedding Photographer in Bangalore',
+    h1: 'Wedding Photographer in Bengaluru',
     intro: [
-      'Shoot At Sight Weddings is a wedding photography and film studio based in Bengaluru. We photograph weddings candidly: we follow the people, rituals and quiet in-between moments as they happen, rather than staging the day.',
+      'Shoot At Sight Weddings is a team of candid wedding photographers in Bengaluru (Bangalore), making wedding photographs and films. We photograph weddings candidly: we follow the people, rituals and quiet in-between moments as they happen, rather than staging the day.',
       'We still make time for the portraits and family photographs you want to keep. Most of our celebrations take place in and around Bangalore, from intimate home ceremonies to multi-day weddings with several events.',
     ],
     hero: { src: img.aishHero, alt: 'Aishwarya and Akshay holding hands on stage at their wedding reception, with cold sparklers either side' },
@@ -83,7 +83,7 @@ export const landingPages = [
         ],
       },
       {
-        heading: 'Recent weddings we photographed in Bangalore',
+        heading: 'Recent weddings we photographed in Bengaluru',
         paragraphs: ['These are real celebrations from our Bengaluru portfolio. Each one opens the full gallery.'],
         bullets: [
           '[Raghu Dixit & Varijashree](/portfolio/wedding/raghudixith-varijashree) — a musical celebration of love and art',
@@ -101,7 +101,7 @@ export const landingPages = [
         ],
       },
       {
-        heading: 'How to choose the best wedding photographer in Bangalore',
+        heading: 'How to choose the best wedding photographer in Bengaluru',
         paragraphs: ['Every studio calls itself one of the best wedding photographers in Bangalore, and "best" really means best for your wedding. Before you book anyone, including us, check these six things. Our [guide to choosing a wedding photographer in Bangalore](/how-to-choose-wedding-photographer-bangalore) goes further, with the questions to ask and what to get in writing.'],
         bullets: [
           'Full wedding galleries, not only a highlight reel. Ask to see one complete wedding from start to finish, so you know how the whole day is covered.',
@@ -149,8 +149,8 @@ export const landingPages = [
         ],
       },
       {
-        heading: 'Pricing',
-        paragraphs: [`Wedding photography and film packages start at ${PRICE}. The final quote depends on the number of events, hours of coverage, team size and add-ons. See [wedding photography packages and pricing in Bangalore](/wedding-photography-packages-bangalore) for inclusions and payment terms.`],
+        heading: 'What a wedding photographer in Bengaluru costs',
+        paragraphs: [`Our wedding photography and film packages start at ${PRICE}. The final quote depends on the number of events, hours of coverage, team size and add-ons. See [wedding photography packages and pricing in Bangalore](/wedding-photography-packages-bangalore) for inclusions and payment terms.`],
       },
       {
         heading: 'When to book',
@@ -200,7 +200,7 @@ export const landingPages = [
         heading: 'How editorial differs from candid',
         paragraphs: [
           'Candid photography waits for moments; editorial photography also builds them. For portraits we choose the setting, direct posture and movement lightly, and use the light and lines of your venue the way a fashion shoot would.',
-          'We do not pose the whole day. Ceremonies and family moments are still documented as they happen — see our [candid wedding photography in Bangalore](/wedding-photography-bangalore). Editorial work is concentrated in planned portrait sessions within your timeline.',
+          'We do not pose the whole day. Ceremonies and family moments are still documented as they happen — see our [candid wedding photographers in Bengaluru](/wedding-photography-bangalore). Editorial work is concentrated in planned portrait sessions within your timeline.',
         ],
       },
       {
@@ -649,7 +649,7 @@ export const landingPages = [
       },
       {
         heading: 'Getting married in Bangalore instead?',
-        paragraphs: ['See our [wedding photography in Bangalore](/wedding-photography-bangalore).'],
+        paragraphs: ['See our page on hiring a [wedding photographer in Bengaluru](/wedding-photography-bangalore).'],
       },
     ],
     faqs: [
