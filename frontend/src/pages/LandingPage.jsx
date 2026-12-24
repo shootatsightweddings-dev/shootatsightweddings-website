@@ -172,7 +172,7 @@ function Section({ section, index }) {
           <table>
             <thead><tr>{section.table.head.map(h => <th key={h} scope="col">{h}</th>)}</tr></thead>
             <tbody>{section.table.rows.map((row, r) => (
-              <tr key={r}>{row.map((cell, c) => c === 0 ? <th key={c} scope="row">{cell}</th> : <td key={c}>{cell}</td>)}</tr>
+              <tr key={r}>{row.map((cell, c) => c === 0 ? <th key={c} scope="row">{inline(cell, `${index}-${r}-${c}`)}</th> : <td key={c}>{inline(cell, `${index}-${r}-${c}`)}</td>)}</tr>
             ))}</tbody>
           </table>
         </div>

@@ -62,13 +62,17 @@ export const landingPages = [
       'We still make time for the portraits and family photographs you want to keep. Most of our celebrations take place in and around Bangalore, from intimate home ceremonies to multi-day weddings with several events.',
     ],
     hero: { src: img.aishHero, alt: 'Aishwarya and Akshay holding hands on stage at their wedding reception, with cold sparklers either side' },
+    galleryTitle: 'Real weddings at Bangalore venues',
     gallery: [
-      { src: img.raghu1, alt: 'A laughing guest in a green kurta and jasmine garland at Raghu Dixit and Varijashree’s wedding' },
-      { src: img.aish2, alt: 'Haldi ceremony: family members applying turmeric to the groom’s face' },
-      { src: img.raghu2, alt: 'Black-and-white candid of an elderly woman in a garland at Raghu Dixit and Varijashree’s wedding' },
-      { src: img.aish1, alt: 'Smiling woman in a green silk sari among garden foliage at Aishwarya and Akshay’s wedding' },
-      { src: img.raghuHero, alt: 'Black-and-white candid of an elderly man in garlands greeting guests' },
-      { src: img.ragini3, alt: 'Smiling portrait in an orange lehenga against a stone wall, from Ragini’s Bangalore session' },
+      { src: '/shoots/ramya-lathendra/ssp02813.webp', alt: 'Groom arriving under a ceremonial umbrella with traditional dancers at Tridalam Resort, Bangalore', caption: 'Tridalam Resort' },
+      { src: '/shoots/rakshak-anjali/ngd_2591.webp', alt: 'Groom dancing with traditional drummers at Royalton Leisure, Bangalore', caption: 'Royalton Leisure' },
+      { src: '/shoots/gangi-sakshi/vij09948.webp', alt: 'Couple laughing with turmeric on their faces at their haldi at Happy Retreats KAI near Bangalore', caption: 'Happy Retreats KAI' },
+      { src: '/shoots/ramya-lathendra/ssp03176.webp', alt: 'South Indian bride in gold jewellery smiling during a wedding ritual at Tridalam Resort', caption: 'Tridalam Resort' },
+      { src: '/shoots/rakshak-anjali/ngd_3627.webp', alt: 'Couple dancing under string lights at their evening celebration at Royalton Leisure, Bangalore', caption: 'Royalton Leisure' },
+      { src: '/shoots/ramya-lathendra/ssp04429.webp', alt: 'Bride and groom laughing together in flower garlands after their wedding at Tridalam Resort', caption: 'Tridalam Resort' },
+      { src: img.raghu1, alt: 'A laughing guest in a green kurta and jasmine garland at Raghu Dixit and Varijashree’s wedding', caption: 'Raghu Dixit & Varijashree' },
+      { src: img.aish2, alt: 'Haldi ceremony: family members applying turmeric to the groom’s face', caption: 'Aishwarya & Akshay' },
+      { src: img.raghu2, alt: 'Black-and-white candid of an elderly woman in a garland at Raghu Dixit and Varijashree’s wedding', caption: 'Raghu Dixit & Varijashree' },
     ],
     sections: [
       {
@@ -83,21 +87,28 @@ export const landingPages = [
         ],
       },
       {
-        heading: 'Recent weddings we photographed in Bengaluru',
-        paragraphs: ['These are real celebrations from our Bengaluru portfolio. Each one opens the full gallery.'],
-        bullets: [
-          '[Raghu Dixit & Varijashree](/portfolio/wedding/raghudixith-varijashree) — a musical celebration of love and art',
-          '[Aishwarya & Akshay](/portfolio/wedding/aishwarya-and-akshay) — an editorial wedding story',
-          '[Ragini](/portfolio/portrait/ragini) — a portrait session in soft, cinematic light',
-        ],
+        heading: 'Bangalore wedding venues we have photographed',
+        paragraphs: ['These are real weddings from our portfolio. Each name opens the full gallery, so you can see how a complete celebration was covered at that venue.'],
+        table: {
+          head: ['Venue', 'Wedding', 'What we photographed'],
+          rows: [
+            ['Tridalam Resort, north Bangalore', '[Ramya & Latesh](/portfolio/wedding/ramya-latesh)', 'A South Indian wedding morning with the umbrella procession and muhurtham'],
+            ['Vara The Pavilion, Yelahanka', '[Chinmayee & Vishnu](/portfolio/wedding/chinmayee-vishnu)', 'Sangeet with fireworks, haldi with dhol, and the muhurtham under rose petals'],
+            ['Royalton Leisure, Bangalore', '[Rakshak & Anjali](/portfolio/wedding/rakshak-anjali)', 'Traditional drummers, an evening with sparklers and a morning wedding'],
+            ['Happy Retreats KAI, near Bangalore', '[Gangi & Sakshi](/portfolio/wedding/gangi-sakshi)', 'A haldi in yellow and peach, a dance evening and a wedding under a white floral mandap'],
+          ],
+        },
       },
       {
-        heading: 'More wedding stories',
-        paragraphs: ['Every celebration is different. A few more from our [wedding portfolio](/portfolio/wedding):'],
+        heading: 'Wedding types and rituals we photograph',
+        paragraphs: ['Every community has its own order of rituals, and the moments that matter most often last only a few seconds. We go through your events with you beforehand so nothing important is missed. Some examples from our [wedding portfolio](/portfolio/wedding):'],
         bullets: [
-          '[Abhijitha & Taina](/portfolio/wedding/abhijitha-taina) — a Kerala-style wedding in white and gold, with a boat-shaped floral mandap',
-          '[Ramya & Latesh](/portfolio/wedding/ramya-latesh) — a South Indian wedding with an umbrella procession and the muhurtham under a floral mandap',
-          '[Priyanka & Niranjan](/portfolio/wedding/priyanka-niranjan) — sangeet, haldi, mehendi and the baraat in Hyderabad',
+          'South Indian weddings: the umbrella procession and muhurtham at [Ramya & Latesh’s wedding](/portfolio/wedding/ramya-latesh)',
+          'Kerala-style weddings: a boat-shaped floral mandap and live traditional music at [Abhijitha & Taina’s wedding](/portfolio/wedding/abhijitha-taina) in Chennai',
+          'Haldi, mehendi, sangeet and baraat: [Priyanka & Niranjan’s celebrations](/portfolio/wedding/priyanka-niranjan) in Hyderabad',
+          'Beach and destination weddings: [Shipra & Kalpesh](/portfolio/wedding/shipra-kalpesh) at Mattu Beach, Udupi',
+          'Musicians’ weddings: [Raghu Dixit & Varijashree](/portfolio/wedding/raghudixith-varijashree) in Bangalore',
+          'Editorial weddings: [Aishwarya & Akshay](/portfolio/wedding/aishwarya-and-akshay)',
         ],
       },
       {
@@ -164,6 +175,8 @@ export const landingPages = [
     faqs: [
       { q: 'Who is the best wedding photographer in Bangalore?', a: 'It depends on the style you want and your budget. Shortlist studios whose full wedding galleries you love, then compare independent reviews, who will shoot your day, delivery times and what the price includes. Shoot At Sight Weddings is rated 5.0 by 83 couples on WedMeGood and has photographed 250+ weddings.' },
       { q: 'Are you based in Bangalore?', a: 'Yes. Shoot At Sight Weddings is based in Bengaluru, and most of the weddings we photograph take place in and around the city.' },
+      { q: 'Which wedding venues in Bangalore have you worked at?', a: 'Our portfolio includes full weddings at Tridalam Resort in north Bangalore, Vara The Pavilion in Yelahanka, Royalton Leisure, and Happy Retreats KAI near Bangalore. We also photograph weddings at homes and other venues across the city.' },
+      { q: 'Do you photograph South Indian weddings?', a: 'Yes. We have photographed South Indian weddings in Bangalore, including the procession and muhurtham, and a Kerala-style wedding in Chennai. Share your order of rituals with us before the day so we can plan the coverage around it.' },
       { q: 'How much does a candid wedding photographer cost in Bangalore?', a: `Our wedding photography and film packages start at ${PRICE}. The final quote depends on the number of events, hours of coverage, team size and any films or pre-wedding sessions you add.` },
       { q: 'How many photographers will cover our wedding?', a: 'Our standard packages include a lead photographer and a second shooter. Additional photographers can be arranged for larger events; for intimate weddings, one photographer may be enough.' },
       { q: 'How far in advance should we book?', a: 'For October to February, book 9–12 months ahead. For other months, around six months is usually sufficient.' },
@@ -307,7 +320,7 @@ export const landingPages = [
     intro: [
       'Bangalore has more variety for a pre-wedding shoot than most couples expect: century-old gardens, colonial architecture, a palace and, an hour or two north, hills that sit above the clouds at sunrise.',
       'Below are twelve places for a pre-wedding photoshoot in and around Bangalore: four in the city, six within a short drive, and two easy options when you want privacy. For each one we cover what it looks like on camera, when the light is best, and what to check before you go. Rules, timings and fees change, so we confirm current permissions while planning every shoot.',
-      'Want us to plan it for you? See how we run a [pre-wedding shoot in Bangalore](/services/pre-wedding-photography), or read about our [pre-wedding photographer service in Bangalore](/pre-wedding-photographer-bangalore), from choosing the place to the finished photos and film.',
+      'Want us to plan it for you? See how our [pre-wedding photographers in Bangalore](/pre-wedding-photographer-bangalore) work, from choosing the place to the finished photos and film.',
     ],
     hero: { src: img.ragini2, alt: 'Portrait in a red sari spread across the floor in front of an ornate carved doorway' },
     video: {
@@ -492,7 +505,7 @@ export const landingPages = [
         heading: 'Planning your pre-wedding shoot',
         paragraphs: [
           'Start with your ideas — the places that matter to you, the mood you want and what you will wear. A mood board helps; read our guide to [designing a pre-wedding moodboard](/blog/behind-the-lens-designing-your-pre-wedding-moodboard). We then suggest a location and time of day that suit the light and the look.',
-          'Pre-wedding sessions are available as an add-on to wedding coverage or as a standalone booking; see what is included in our [pre-wedding shoot in Bangalore](/services/pre-wedding-photography) and how it is priced in our [pre-wedding photographer in Bangalore](/pre-wedding-photographer-bangalore) page. Want somewhere outside the city? See our [pre-wedding shoot in Ooty](/pre-wedding-shoot-ooty). Browse recent sessions in the [pre-wedding portfolio](/portfolio/pre-wedding).',
+          'Pre-wedding sessions are available as an add-on to wedding coverage or as a standalone booking; see what is included and how it is priced on our [pre-wedding photographer in Bangalore](/pre-wedding-photographer-bangalore) page. Want somewhere outside the city? See our [pre-wedding shoot in Ooty](/pre-wedding-shoot-ooty). Browse recent sessions in the [pre-wedding portfolio](/portfolio/pre-wedding).',
         ],
       },
     ],
@@ -568,7 +581,7 @@ export const landingPages = [
       },
       {
         heading: 'Prefer to stay in the city?',
-        paragraphs: ['See how our [pre-wedding shoot in Bangalore](/services/pre-wedding-photography) works, our guide to [pre-wedding shoot locations in Bangalore](/pre-wedding-shoot-locations-bangalore), or browse the [pre-wedding portfolio](/portfolio/pre-wedding).'],
+        paragraphs: ['See how a [pre-wedding shoot in Bangalore](/pre-wedding-photographer-bangalore) works, our guide to [pre-wedding shoot locations in Bangalore](/pre-wedding-shoot-locations-bangalore), or browse the [pre-wedding portfolio](/portfolio/pre-wedding).'],
       },
     ],
     faqs: [
@@ -1154,7 +1167,7 @@ export const landingPages = [
       { q: 'Is a wedding film included?', a: 'Films can be added to any photography package or booked on their own; they are quoted as part of your package.' },
       { q: 'Are travel costs included?', a: 'No. For weddings outside Bengaluru, travel and accommodation are billed separately based on the location.' },
       { q: 'Why do wedding photography prices in Bangalore vary so much?', a: 'Quotes differ mainly in team size, hours of coverage, the number of events, and what is delivered: a film, albums or unedited images. Compare what each quote actually includes, not just the total.' },
-      { q: 'Can we book a pre-wedding shoot with our wedding package?', a: 'Yes. A [pre-wedding shoot](/services/pre-wedding-photography) can be added to your wedding package or booked on its own.' },
+      { q: 'Can we book a pre-wedding shoot with our wedding package?', a: 'Yes. A [pre-wedding shoot](/pre-wedding-photographer-bangalore) can be added to your wedding package or booked on its own.' },
       { q: 'How far in advance should we book?', a: 'For weddings between October and February, the busiest season, get in touch 9–12 months ahead. For other months, a few months is often enough, but popular dates fill early.' },
       { q: 'When will we receive our photos and film?', a: 'Edited photographs are delivered within 6–8 weeks and highlight films within 8–12 weeks, through a private online gallery.' },
     ],
