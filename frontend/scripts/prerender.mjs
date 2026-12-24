@@ -190,6 +190,7 @@ function buildLlmsTxt(routes) {
 - Delivery: edited photos in 6–8 weeks, films in 8–12 weeks
 - Pre-wedding shoots: booked on their own or with a wedding package; in Bangalore (Cubbon Park, Lalbagh, Nandi Hills and more), Mysore, Ooty, and abroad in Paris, Dubai and Europe
 - Where we work: Bangalore, Udupi, Hyderabad, Mysore, Chennai and across India; abroad in Paris, Dubai, Europe and Sydney
+- Bangalore venues in the portfolio: Tridalam Resort, Vara The Pavilion (Yelahanka), Royalton Leisure and Happy Retreats KAI
 - Studio hours: every day, 11:00 am to 6:00 pm (IST); call or WhatsApp +91 99002 33338
 
 ${sections.join('\n')}`;

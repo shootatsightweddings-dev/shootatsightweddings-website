@@ -11,6 +11,8 @@ const shootPaths = JSON.parse(readFileSync(new URL('../../backend/shoots-db.json
 // Couple pages added through the admin panel exist only in the live database,
 // not in shoots-db.json. Checked live on 2026-12-03.
 shootPaths.push('/portfolio/wedding/abhijitha-taina', '/portfolio/wedding/ramya-latesh', '/portfolio/wedding/priyanka-niranjan', '/portfolio/pre-wedding/shweta-madhu');
+// Checked live on 2026-12-24.
+shootPaths.push('/portfolio/wedding/gangi-sakshi', '/portfolio/wedding/rakshak-anjali', '/portfolio/wedding/chinmayee-vishnu', '/portfolio/wedding/shipra-kalpesh');
 const blog = readFileSync(new URL('../src/data/localBlogPosts.js', import.meta.url), 'utf8');
 const app = readFileSync(new URL('../src/App.jsx', import.meta.url), 'utf8');
 // Service and location pages come from the database, seeded from this file.
