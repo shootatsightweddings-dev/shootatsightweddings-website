@@ -73,3 +73,12 @@ test('while unpublished, no other page on the site links to the landing pages', 
     for (const route of routes) assert.ok(!text.includes(`'${route}'`) && !text.includes(`"${route}"`) && !text.includes(`(${route})`), `${file.pathname} links to hidden page ${route}`);
   }
 });
+
+test('merged service pages redirect to a landing page and nothing links to the old address', () => {
+  const merged = JSON.parse(readFileSync(new URL('../src/data/mergedPages.json', import.meta.url), 'utf8'));
+  for (const [from, to] of Object.entries(merged)) {
+    assert.ok(routes.includes(to), `${from} redirects to unknown page ${to}`);
+    assert.ok(!contentPages.includes(`](${from})`), `a content page still links to ${from}`);
+    for (const page of landingPages) assert.ok(!links(page).includes(from), `${page.path} still links to ${from}`);
+  }
+});

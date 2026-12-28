@@ -39,6 +39,9 @@ const BASE_URL = `http://localhost:${PORT}`;
 // published ("public": true in landingPageRoutes.json).
 const LANDING = JSON.parse(readFileSync(path.join(__dirname, '../src/data/landingPageRoutes.json'), 'utf8'));
 
+// Pages that now 301 to another page: not prerendered or listed in the sitemap.
+const MERGED = JSON.parse(readFileSync(path.join(__dirname, '../src/data/mergedPages.json'), 'utf8'));
+
 const STATIC_ROUTES = [
   { path: '/', changefreq: 'weekly', priority: '1.0' },
   { path: '/about', changefreq: 'monthly', priority: '0.8' },
@@ -266,7 +269,7 @@ async function main() {
     if (!pageResponse.ok) throw new Error('Could not enumerate published service and location pages');
     const { pages: contentPages = [] } = await pageResponse.json();
     const dynamicRoutes = [
-      ...contentPages.map(page=>({path:`/${page.kind === 'service' ? 'services' : 'locations'}/${page.slug}`,changefreq:'monthly',priority:'0.7',lastmod:page.updatedAt})),
+      ...contentPages.map(page=>({path:`/${page.kind === 'service' ? 'services' : 'locations'}/${page.slug}`,changefreq:'monthly',priority:'0.7',lastmod:page.updatedAt})).filter(route=>!MERGED[route.path]),
       ...shoots.map((s) => ({
         path: shootPath(s),
         changefreq: 'monthly',

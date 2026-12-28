@@ -1,13 +1,15 @@
 import { useEffect, useState } from 'react';
-import { Link, useParams } from 'react-router-dom';
+import { Link, Navigate, useParams } from 'react-router-dom';
 import { API_URL } from '../config';
 import useSEO from '../hooks/useSEO';
 import Breadcrumbs from '../components/Breadcrumbs';
 import { renderPageBody } from '../utils/pageBody';
 import { faqSchema } from '../utils/faqSchema';
+import mergedPages from '../data/mergedPages.json';
 import './ContentPages.css';
 
 const origin='https://www.shootatsightweddings.com';
+const pagePath=(plural,slug)=>mergedPages[`/${plural}/${slug}`] || `/${plural}/${slug}`;
 
 function PageContent({kind,slug}) {
   const [result,setResult]=useState({loading:true,pages:[],page:null});
@@ -44,13 +46,15 @@ function PageContent({kind,slug}) {
       <Link className="btn-premium" to="/contact">Discuss your celebration</Link>
       <p><Link to="/portfolio">Explore the portfolio</Link> · <Link to="/films">Watch our films</Link></p>
     </> : <div className="content-page-grid">{result.pages.map(item=><article key={item.slug}>
-      <h2><Link to={`/${plural}/${item.slug}`}>{item.title}</Link></h2><p>{item.metaDescription || item.body.split('\n')[0]}</p>
-      <Link to={`/${plural}/${item.slug}`}>Explore {item.title}</Link>
+      <h2><Link to={pagePath(plural,item.slug)}>{item.title}</Link></h2><p>{item.metaDescription || item.body.split('\n')[0]}</p>
+      <Link to={pagePath(plural,item.slug)}>Explore {item.title}</Link>
     </article>)}</div>}
   </div>;
 }
 
 export default function ContentPages({kind}) {
   const {slug}=useParams();
+  const merged=mergedPages[`/${kind==='service'?'services':'locations'}/${slug}`];
+  if(merged)return <Navigate to={merged} replace/>;
   return <PageContent key={`${kind}/${slug || ''}`} kind={kind} slug={slug}/>;
 }

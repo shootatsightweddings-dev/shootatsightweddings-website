@@ -211,6 +211,9 @@ if (process.env.NODE_ENV === 'production') {
     '/wedding': '/portfolio/wedding',
     '/packages': '/wedding-photography-packages-bangalore',
     '/videography.html': '/films',
+    // Service pages merged into the landing page for the same search, so the
+    // two no longer compete (see frontend/src/data/mergedPages.json).
+    ...require('../frontend/src/data/mergedPages.json'),
   };
 
   app.get('/*splat', async (req, res) => {

@@ -51,14 +51,14 @@ export const landingPages = [
   {
     path: '/wedding-photography-bangalore',
     hub: 'locations',
-    navLabel: 'Wedding Photographer in Bengaluru',
-    primaryKeyword: 'wedding photographer in bengaluru',
-    metaTitle: 'Wedding Photographer in Bengaluru (Bangalore) | Shoot At Sight',
-    metaDescription: `Candid wedding photographers in Bengaluru, rated 5.0 by 83 couples on WedMeGood. 250+ weddings, photos in 6–8 weeks, packages from ${PRICE}.`,
+    navLabel: 'Wedding Photographer in Bangalore',
+    primaryKeyword: 'wedding photographer in bangalore',
+    metaTitle: 'Wedding Photographer in Bangalore (Bengaluru) | Shoot At Sight',
+    metaDescription: `Candid wedding photographers in Bangalore, rated 5.0 by 83 couples on WedMeGood. 250+ weddings, a team of five, packages from ${PRICE}.`,
     eyebrow: 'Bengaluru wedding studio',
-    h1: 'Wedding Photographer in Bengaluru',
+    h1: 'Wedding Photographer in Bangalore (Bengaluru)',
     intro: [
-      'Shoot At Sight Weddings is a team of candid wedding photographers in Bengaluru (Bangalore), making wedding photographs and films. We photograph weddings candidly: we follow the people, rituals and quiet in-between moments as they happen, rather than staging the day.',
+      'Shoot At Sight Weddings is a team of candid wedding photographers in Bangalore (Bengaluru), making wedding photographs and films. We photograph weddings candidly: we follow the people, rituals and quiet in-between moments as they happen, rather than staging the day.',
       'We still make time for the portraits and family photographs you want to keep. Most of our celebrations take place in and around Bangalore, from intimate home ceremonies to multi-day weddings with several events.',
     ],
     hero: { src: img.aishHero, alt: 'Aishwarya and Akshay holding hands on stage at their wedding reception, with cold sparklers either side' },
@@ -82,7 +82,7 @@ export const landingPages = [
           'Style: candid and editorial wedding photography, plus cinematic wedding films',
           'Team: two photographers, two videographers and a director in our wedding package',
           `Price: packages from ${PRICE}`,
-          'Delivery: edited photographs within 6–8 weeks',
+          'Delivery: first 150 photos in 5 to 6 working days, the full package in 45 to 50 days',
           'Also: pre-wedding shoots, drone coverage and destination weddings',
         ],
       },
@@ -112,7 +112,7 @@ export const landingPages = [
         ],
       },
       {
-        heading: 'How to choose the best wedding photographer in Bengaluru',
+        heading: 'How to choose the best wedding photographer in Bangalore',
         paragraphs: ['Every studio calls itself one of the best wedding photographers in Bangalore, and "best" really means best for your wedding. Before you book anyone, including us, check these six things. Our [guide to choosing a wedding photographer in Bangalore](/how-to-choose-wedding-photographer-bangalore) goes further, with the questions to ask and what to get in writing.'],
         bullets: [
           'Full wedding galleries, not only a highlight reel. Ask to see one complete wedding from start to finish, so you know how the whole day is covered.',
@@ -160,12 +160,20 @@ export const landingPages = [
         ],
       },
       {
-        heading: 'What a wedding photographer in Bengaluru costs',
+        heading: 'What a wedding photographer in Bangalore costs',
         paragraphs: [`Our wedding photography and film packages start at ${PRICE}. The final quote depends on the number of events, hours of coverage, team size and add-ons. See [wedding photography packages and pricing in Bangalore](/wedding-photography-packages-bangalore) for inclusions and payment terms.`],
       },
       {
+        heading: 'How booking works',
+        bullets: [
+          'Tell us your dates, venues and the events you want photographed',
+          'We suggest the coverage and team size for your wedding and send a quote',
+          'Before the wedding, we plan the timeline and your must-have family photographs with you',
+        ],
+      },
+      {
         heading: 'When to book',
-        paragraphs: ['Bengaluru’s peak wedding season runs from October to February. For those months, book 9–12 months ahead; for other months, around six months is usually enough. Edited photographs are delivered within 6–8 weeks of the wedding.'],
+        paragraphs: ['Bengaluru’s peak wedding season runs from October to February. For those months, book 9–12 months ahead; for other months, around six months is usually enough.'],
       },
       {
         heading: 'Pre-wedding shoots and weddings outside Bangalore',
@@ -180,7 +188,8 @@ export const landingPages = [
       { q: 'How much does a candid wedding photographer cost in Bangalore?', a: `Our wedding photography and film packages start at ${PRICE}. The final quote depends on the number of events, hours of coverage, team size and any films or pre-wedding sessions you add.` },
       { q: 'How many photographers will cover our wedding?', a: 'Our wedding package has a team of five: two photographers, two videographers and a director. Additional photographers can be arranged for larger events.' },
       { q: 'How far in advance should we book?', a: 'For October to February, book 9–12 months ahead. For other months, around six months is usually sufficient.' },
-      { q: 'How long until we receive our photographs?', a: 'Edited photographs are delivered within 6–8 weeks of the wedding through a private online gallery.' },
+      { q: 'How long until we receive our photographs?', a: 'The first 150 photos arrive in 5 to 6 working days and the full package in 45 to 50 days, through a private online gallery.' },
+      { q: 'Which wedding events do you photograph?', a: 'All of them, if you want: haldi, mehendi, sangeet, the wedding ceremony and the reception. You choose which events to cover, and the quote is built around them.' },
     ],
     schema: { type: 'Service', serviceType: 'Wedding photography', areaServed: 'Bengaluru' },
   },
@@ -213,7 +222,7 @@ export const landingPages = [
         heading: 'How editorial differs from candid',
         paragraphs: [
           'Candid photography waits for moments; editorial photography also builds them. For portraits we choose the setting, direct posture and movement lightly, and use the light and lines of your venue the way a fashion shoot would.',
-          'We do not pose the whole day. Ceremonies and family moments are still documented as they happen — see our [candid wedding photographers in Bengaluru](/wedding-photography-bangalore). Editorial work is concentrated in planned portrait sessions within your timeline.',
+          'We do not pose the whole day. Ceremonies and family moments are still documented as they happen — see our [candid wedding photographers in Bangalore](/wedding-photography-bangalore). Editorial work is concentrated in planned portrait sessions within your timeline.',
         ],
       },
       {
@@ -476,22 +485,22 @@ export const landingPages = [
         ],
       },
       {
-        heading: 'Choosing between them',
+        heading: 'Compare all 12 places: distance, best time, fees and permission',
         table: {
-          head: ['Location', 'Look', 'Distance from the city', 'Best time'],
+          head: ['Location', 'Look', 'Distance from the city', 'Best time', 'Shoot fee and permission'],
           rows: [
-            ['Lalbagh', 'Garden, glasshouse, lake', 'Central (south)', 'Early morning, weekdays'],
-            ['Cubbon Park', 'Green avenues, colonial buildings', 'Central', 'Early morning'],
-            ['Bangalore Palace', 'Regal, architectural', 'Central (north)', 'Within opening hours'],
-            ['Nandi Hills', 'Sunrise, clouds, hills', 'About 60 km north', 'Sunrise, weekdays'],
-            ['Hesaraghatta', 'Lake, open grassland', 'About 30 km northwest', 'Before sunset'],
-            ['Muthyala Maduvu', 'Waterfall, green valley', 'About 40 km south', 'Morning, after the monsoon'],
-            ['Ramanagara', 'Granite hills, rugged', 'About 50 km southwest', 'Sunrise or late afternoon'],
-            ['Manchanabele', 'Reservoir, hills, sky', 'About 40 km west', 'Sunset'],
-            ['Devanahalli Fort', 'Stone walls, heritage', 'About 40 km north', 'Morning or late afternoon'],
-            ['Skandagiri', 'Hilltop sunrise, clouds', 'Near Nandi Hills', 'Sunrise (pre-booked trek)'],
-            ['City streets', 'Candid, colourful', 'Central', 'Early morning'],
-            ['Farmhouse or resort', 'Private, styled', 'Outskirts', 'Any time'],
+            ['Lalbagh', 'Garden, glasshouse, lake', 'Central (south)', 'Early morning, weekdays', 'Fee and prior permission'],
+            ['Cubbon Park', 'Green avenues, colonial buildings', 'Central', 'Early morning', 'Fee and prior permission'],
+            ['Bangalore Palace', 'Regal, architectural', 'Central (north)', 'Within opening hours', 'Charged by the palace, separate from entry'],
+            ['Nandi Hills', 'Sunrise, clouds, hills', 'About 60 km north', 'Sunrise, weekdays', 'Check current rules before you go'],
+            ['Hesaraghatta', 'Lake, open grassland', 'About 30 km northwest', 'Before sunset', 'Usually no shoot fee; some areas are protected'],
+            ['Muthyala Maduvu', 'Waterfall, green valley', 'About 40 km south', 'Morning, after the monsoon', 'Check current rules before you go'],
+            ['Ramanagara', 'Granite hills, rugged', 'About 50 km southwest', 'Sunrise or late afternoon', 'Usually no shoot fee; some hills are protected'],
+            ['Manchanabele', 'Reservoir, hills, sky', 'About 40 km west', 'Sunset', 'Usually no shoot fee'],
+            ['Devanahalli Fort', 'Stone walls, heritage', 'About 40 km north', 'Morning or late afternoon', 'Protected monument; may need permission'],
+            ['Skandagiri', 'Hilltop sunrise, clouds', 'Near Nandi Hills', 'Sunrise (pre-booked trek)', 'Pre-booked trek entry'],
+            ['City streets', 'Candid, colourful', 'Central', 'Early morning', 'Usually no shoot fee'],
+            ['Farmhouse or resort', 'Private, styled', 'Outskirts', 'Any time', 'Set by the property'],
           ],
         },
       },
@@ -564,6 +573,20 @@ export const landingPages = [
         ],
       },
       {
+        heading: 'A sample Ooty pre-wedding shoot plan',
+        paragraphs: ['Most couples stay at least one night. This is an example, and we adjust it to the weather, your outfits and the places you choose:'],
+        table: {
+          head: ['When', 'Plan'],
+          rows: [
+            ['Day 1, daytime', 'Drive from Bangalore via Mysuru and check in'],
+            ['Day 1, late afternoon', 'A short first session on open grassland or by a lake, in soft light'],
+            ['Day 2, early morning', 'Tea estates or a lake, when mist and reflections are most likely'],
+            ['Day 2, midday', 'A break, lunch and an outfit change while the light is harsh'],
+            ['Day 2, afternoon', 'Pine forest, or a heritage building for a styled look, then the drive back or a second night'],
+          ],
+        },
+      },
+      {
         heading: 'Ooty pre-wedding shoot packages and cost',
         paragraphs: [
           'Ooty pre-wedding shoots are quoted individually. The price depends on the number of shoot days, the locations and permissions involved, and the size of the team. Travel and accommodation are billed separately, based on the location.',
@@ -587,6 +610,8 @@ export const landingPages = [
     faqs: [
       { q: 'How much does a pre-wedding shoot in Ooty cost?', a: 'Ooty shoots are quoted individually, based on shoot days, locations and team size. Travel and accommodation are billed separately. Contact us with your dates for a quote.' },
       { q: 'Do you travel from Bangalore to Ooty for pre-wedding shoots?', a: 'Yes. We are based in Bengaluru and travel to Ooty for pre-wedding shoots.' },
+      { q: 'How many days do we need for an Ooty pre-wedding shoot?', a: 'Plan for at least one night. It gives you an evening and an early morning session, and some spare time if the weather changes.' },
+      { q: 'What is the best month for a pre-wedding shoot in Ooty?', a: 'It depends on the look you want. Winter is cold and often clear, the monsoon brings mist and rain, and the summer holidays are the busiest.' },
       { q: 'Can we shoot in the tea estates?', a: 'Many tea estates are private, so access has to be arranged with the owners in advance. We plan this with you.' },
     ],
     schema: { type: 'Service', serviceType: 'Pre-wedding photography', areaServed: 'Ooty' },
@@ -662,7 +687,7 @@ export const landingPages = [
       },
       {
         heading: 'Getting married in Bangalore instead?',
-        paragraphs: ['See our page on hiring a [wedding photographer in Bengaluru](/wedding-photography-bangalore).'],
+        paragraphs: ['See our page on hiring a [wedding photographer in Bangalore](/wedding-photography-bangalore).'],
       },
     ],
     faqs: [
@@ -999,7 +1024,7 @@ export const landingPages = [
       {
         heading: 'Where we shoot',
         paragraphs: [
-          'In and around Bangalore we shoot at gardens, heritage places, lakes and hilltops; every place, with the best light for each, is in our [pre-wedding shoot locations guide](/pre-wedding-shoot-locations-bangalore). We also travel for pre-wedding shoots in [Ooty](/pre-wedding-shoot-ooty), [Paris](/pre-wedding-shoot-paris), [Dubai](/pre-wedding-shoot-dubai) and [Europe](/pre-wedding-shoot-europe).',
+          'In and around Bangalore we shoot at gardens, heritage places, lakes and hilltops; every place, with the best light for each, is in our [pre-wedding shoot locations guide](/pre-wedding-shoot-locations-bangalore). We also travel for pre-wedding shoots in [Ooty](/pre-wedding-shoot-ooty), [Paris](/pre-wedding-shoot-paris), [Dubai](/pre-wedding-shoot-dubai) and [Europe](/pre-wedding-shoot-europe). Closer to home, we filmed Abhishek & Ashitha’s pre-wedding at Lalitha Mahal in Mysore.',
         ],
       },
       {
@@ -1032,7 +1057,7 @@ export const landingPages = [
       {
         heading: 'See our work',
         paragraphs: [
-          'Browse the [pre-wedding portfolio](/portfolio/pre-wedding), or the full sessions of [Shweta & Madhu in Europe](/portfolio/pre-wedding/shweta-madhu) and [Srinidhi & Ramya in Dubai](/portfolio/pre-wedding/srinidhi-and-ramya). For ideas on styling, read our guide to [designing a pre-wedding moodboard](/blog/behind-the-lens-designing-your-pre-wedding-moodboard). More on what is included: [pre-wedding photography](/services/pre-wedding-photography).',
+          'Browse the [pre-wedding portfolio](/portfolio/pre-wedding), or the full sessions of [Shweta & Madhu in Europe](/portfolio/pre-wedding/shweta-madhu) and [Srinidhi & Ramya in Dubai](/portfolio/pre-wedding/srinidhi-and-ramya). For ideas on styling, read our guide to [designing a pre-wedding moodboard](/blog/behind-the-lens-designing-your-pre-wedding-moodboard).',
         ],
       },
     ],
