@@ -4,6 +4,7 @@ import useSEO from "../hooks/useSEO";
 import Breadcrumbs from "../components/Breadcrumbs";
 import { API_URL } from "../config";
 import { shootPath } from "../utils/shootPath";
+import { photo, showFallback } from "../utils/photo";
 import "./PreWeddingGallery.css";
 
 
@@ -178,7 +179,7 @@ const PreWeddingGallery = () => {
                 className="pwg-couple-card"
               >
                 <div className="pwg-couple-img-wrap">
-                  <img src={shoot.heroImage} alt={shoot.title} loading="lazy" />
+                  <img loading="lazy" {...photo(shoot.heroImage, "(max-width: 768px) 60vw, 450px")} alt={shoot.title} />
                 </div>
                 <div className="pwg-couple-overlay">
                   <span className="pwg-couple-name">{shoot.title}</span>
@@ -206,13 +207,10 @@ const PreWeddingGallery = () => {
             >
               <div className="pwg-cell-img-wrap">
                 <img
-                  src={frame.url}
-                  alt={frame.title}
                   loading="lazy"
-                  onError={(e) => {
-                    e.target.onerror = null;
-                    e.target.src = "/common/KRP_9777.webp";
-                  }}
+                  {...photo(frame.url, "(max-width: 768px) 60vw, 450px")}
+                  alt={frame.title}
+                  onError={(e) => showFallback(e, "/common/KRP_9777.webp")}
                 />
                 <div className="pwg-cell-zoom">EXPLORE FULLSCREEN</div>
               </div>

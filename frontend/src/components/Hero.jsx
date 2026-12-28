@@ -4,6 +4,7 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useSiteConfig } from "../context/siteConfigState";
 import "./Hero.css";
 import { DEFAULT_MOBILE_VIDEO_URL } from "../data/videoDefaults";
+import useAfterLoad from "../hooks/useAfterLoad";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -64,8 +65,10 @@ const Hero = () => {
   // The build-time prerender (a headless browser at desktop width) snapshots
   // this page. Leave the video address out of that snapshot: otherwise phones
   // start downloading the 23 MB desktop teaser from the static HTML before
-  // the app swaps in the mobile reel.
-  const renderVideoSrc = typeof window === "undefined" || !window.__PRERENDER__;
+  // the app swaps in the mobile reel. For visitors, wait until the page has
+  // loaded: the still frame shows meanwhile and the video no longer holds up
+  // everything else.
+  const renderVideoSrc = useAfterLoad();
 
   // iPhone Safari only autoplays a video it knows is muted and inline. React
   // sets `muted` as a property, not an attribute, so set both and start

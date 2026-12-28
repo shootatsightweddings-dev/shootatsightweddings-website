@@ -6,6 +6,7 @@ import { useSiteConfig } from '../context/siteConfigState';
 import useSEO from '../hooks/useSEO';
 import Breadcrumbs from '../components/Breadcrumbs';
 import './Contact.css';
+import { photo } from '../utils/photo';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -126,7 +127,7 @@ ${form.vision}`
             <div className="contact-image-vertical-label">{contactContent.verticalLabel}</div>
             <div className="contact-image-backdrop"></div>
             <div className="contact-image-wrapper">
-              <img src={contactContent.contactImg} alt={contactContent.contactImgAlt || "Shoot At Sight Weddings studio"} />
+              <img {...photo(contactContent.contactImg, '(max-width: 992px) 100vw, 50vw')} alt={contactContent.contactImgAlt || "Shoot At Sight Weddings studio"} />
             </div>
           </div>
 

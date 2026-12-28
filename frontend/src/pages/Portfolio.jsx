@@ -4,6 +4,8 @@ import useSEO from "../hooks/useSEO";
 import Breadcrumbs from "../components/Breadcrumbs";
 import { useSiteConfig } from "../context/siteConfigState";
 import { defaultPortfolio } from "../data/portfolioDefaults";
+import { photo } from "../utils/photo";
+import { photoAlt } from "../data/photoAlts";
 import "./Portfolio.css";
 
 /* ══════════════════════════
@@ -49,7 +51,7 @@ const Lightbox = ({ images, startIndex, onClose }) => {
 
       {/* Image */}
       <div className={`lb-img-wrap ${slideClass}`} onClick={(e) => e.stopPropagation()}>
-        <img src={images[current]} alt={`Image ${current + 1}`} />
+        <img src={images[current]} alt={photoAlt(images[current], `Image ${current + 1}`)} />
       </div>
 
       {/* Prev */}
@@ -139,7 +141,7 @@ const Portfolio = () => {
               }`}
               onClick={() => openLb(portfolioHeroImages, index)}
             >
-              <img src={img} alt={`Portfolio frame ${index + 1}`} loading="eager" />
+              <img loading="eager" {...photo(img, "(max-width: 768px) 450px, 700px")} alt={photoAlt(img, `Portfolio frame ${index + 1}`)} />
             </div>
           ))}
         </div>
@@ -170,7 +172,7 @@ const Portfolio = () => {
           <div className="ptf-col-panels">
             {col.panels.map((panel) => (
               <Link key={panel.label} to={panel.to} className="ptf-col-panel">
-                <img src={panel.img} alt={panel.label} loading="lazy" className="ptf-col-panel-img" style={panel.position || panel.positionMobile ? { "--pos": panel.position, "--pos-m": panel.positionMobile } : undefined} />
+                <img loading="lazy" {...photo(panel.img, "(max-width: 768px) 100vw, 700px")} alt={panel.label} className="ptf-col-panel-img" style={panel.position || panel.positionMobile ? { "--pos": panel.position, "--pos-m": panel.positionMobile } : undefined} />
                 <div className={`ptf-col-panel-text${panel.labelAt ? ` ptf-col-panel-text--${panel.labelAt}` : ""}`}><span>{panel.label}</span></div>
               </Link>
             ))}
@@ -188,7 +190,7 @@ const Portfolio = () => {
         <div className="ptf-featured-grid">
           {featuredImages.map((img, i) => (
             <div key={i} className="ptf-featured-cell" onClick={() => openLb(featuredImages, i)}>
-              <img src={img} alt={`Featured ${i + 1}`} loading="lazy" />
+              <img loading="lazy" {...photo(img, "(max-width: 768px) 60vw, 500px")} alt={photoAlt(img, `Featured ${i + 1}`)} />
             </div>
           ))}
         </div>

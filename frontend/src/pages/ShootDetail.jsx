@@ -8,6 +8,7 @@ import { isoDate } from '../utils/articleSeo';
 import Breadcrumbs from '../components/Breadcrumbs';
 import { shootPath } from '../utils/shootPath';
 import './ShootDetail.css';
+import { photo } from '../utils/photo';
 
 
 
@@ -145,17 +146,17 @@ const mockShootData = {
   }
 };
 
-const ImageWithSkeleton = ({ src, alt, className = "", fetchPriority, loading = "lazy", onClick }) => {
+const ImageWithSkeleton = ({ src, alt, className = "", fetchPriority, loading = "lazy", onClick, sizes }) => {
   const [loaded, setLoaded] = useState(false);
 
   return (
     <div className={`img-skeleton-container ${loaded ? "is-loaded" : "is-loading"}`} onClick={onClick}>
       {!loaded && <div className="img-skeleton-shimmer" />}
       <img
-        src={src}
+        loading={loading}
+        {...photo(src, sizes)}
         alt={alt}
         className={className}
-        loading={loading}
         decoding="async"
         fetchPriority={fetchPriority}
         onLoad={() => setLoaded(true)}
@@ -356,6 +357,7 @@ const ShootDetail = () => {
                   className="sd-split-img"
                   fetchPriority="high"
                   loading="eager"
+                  sizes="(max-width: 992px) 100vw, 50vw"
                 />
               </div>
             </div>
@@ -416,6 +418,7 @@ const ShootDetail = () => {
                     src={imgUrl}
                     alt={shoot.galleryAlt?.[idx] || `${shoot.title} — wedding photograph ${idx + 1}`}
                     loading="lazy"
+                    sizes="(max-width: 768px) 50vw, (max-width: 1100px) 33vw, 25vw"
                   />
                   <div className="zoom-indicator">EXPLORE FULLSCREEN</div>
                 </div>
@@ -438,7 +441,7 @@ const ShootDetail = () => {
             <span className="sd-next-subtitle">NEXT STORY</span>
             <Link to={shootPath(nextShoot)} className="sd-next-card">
               <div className="sd-next-img-wrap">
-                <img src={nextShoot.heroImage || nextShoot.hero} alt={nextShoot.title} />
+                <img loading="lazy" {...photo(nextShoot.heroImage || nextShoot.hero, "(max-width: 768px) 100vw, 800px")} alt={nextShoot.title} />
               </div>
               <div className="sd-next-info">
                 <h3 className="sd-next-title">{nextShoot.title}</h3>

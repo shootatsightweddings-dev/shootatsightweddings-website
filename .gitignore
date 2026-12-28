@@ -16,6 +16,7 @@ test-results/
 
 # Runtime/generated assets
 backend/uploads/
+backend/image-cache/
 backend/optimized-output/
 backend/uploaded_hero_urls.json
 images/

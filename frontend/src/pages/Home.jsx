@@ -1,5 +1,7 @@
 import { useEffect, useState } from 'react';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
+import useNearScreen from '../hooks/useNearScreen';
+import { photoAt } from '../utils/photo';
 import Hero from '../components/Hero';
 import OurStory from '../components/OurStory';
 import Services from '../components/Services';
@@ -22,6 +24,8 @@ import { DEFAULT_VIDEO_URL, DEFAULT_POSTER_URL } from '../data/videoDefaults';
 const Home = () => {
   const { config } = useSiteConfig();
   const [featuredFilmPlaying, setFeaturedFilmPlaying] = useState(false);
+  const [filmRef, filmNear] = useNearScreen();
+  const [ctaRef, ctaNear] = useNearScreen();
 
   useSEO({
     title: 'Wedding Photographer in Bangalore | Shoot At Sight Weddings',
@@ -83,6 +87,10 @@ const Home = () => {
   const featuredVideoUrl = featuredFilmContent.videoUrl || DEFAULT_VIDEO_URL;
   const featuredPosterUrl = featuredFilmContent.posterUrl || DEFAULT_POSTER_URL;
 
+  // Background photos can't use srcset, so pick the size here, and only once
+  // the visitor scrolls near them.
+  const background = (url) => `url("${photoAt(url, window.innerWidth <= 768 ? 800 : 1800)}")`;
+
   return (
     <>
       <Hero />
@@ -93,7 +101,7 @@ const Home = () => {
 
         <Experience />
 
-        <section className="landing-film-section">
+        <section ref={filmRef} className="landing-film-section">
           <div className="landing-film-video">
             {featuredFilmPlaying ? (
               <video
@@ -119,7 +127,7 @@ const Home = () => {
                   border: 0,
                   padding: 0,
                   cursor: 'pointer',
-                  backgroundImage: `url("${featuredPosterUrl}")`,
+                  backgroundImage: filmNear ? background(featuredPosterUrl) : undefined,
                   backgroundSize: 'cover',
                   backgroundPosition: 'center',
                 }}
@@ -146,8 +154,9 @@ const Home = () => {
         <HomeFaq />
 
         <section
+          ref={ctaRef}
           className="cta-section section-padding"
-          style={{ backgroundImage: `url(${ctaContent.bgImage})` }}
+          style={{ backgroundImage: ctaNear ? background(ctaContent.bgImage) : undefined }}
         >
           <div className="container">
             <div className="cta-content">

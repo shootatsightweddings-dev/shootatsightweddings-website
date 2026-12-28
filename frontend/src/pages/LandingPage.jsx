@@ -7,6 +7,7 @@ import { faqSchema } from '../utils/faqSchema';
 import { landingPages, LANDING_PAGES_PUBLIC } from '../data/landingPages';
 import FilmSources from '../utils/filmSources';
 import './LandingPage.css';
+import { photo } from '../utils/photo';
 
 const origin = 'https://www.shootatsightweddings.com';
 const GUIDE_DATE = '2026-11-18';
@@ -210,7 +211,7 @@ export default function LandingPage({ page }) {
           {page.hero && (
             <div className="lp-hero">
               <img
-                src={page.hero.src} alt={page.hero.alt} fetchPriority="high" width="1200" height="1500"
+                fetchPriority="high" {...photo(page.hero.src, '(max-width: 900px) 100vw, 600px')} alt={page.hero.alt} width="1200" height="1500"
                 style={page.hero.focus ? { objectPosition: page.hero.focus } : undefined}
               />
             </div>
@@ -229,10 +230,10 @@ export default function LandingPage({ page }) {
             <div className="lp-gallery" style={{ '--cols': Math.min(page.gallery.length, 3) }}>
               {page.gallery.map(item => (item.caption ? (
                 <figure key={item.src}>
-                  <img src={item.src} alt={item.alt} loading="lazy" decoding="async" />
+                  <img loading="lazy" decoding="async" {...photo(item.src, '(max-width: 768px) 100vw, 450px')} alt={item.alt} />
                   <figcaption>{item.caption}</figcaption>
                 </figure>
-              ) : <img key={item.src} src={item.src} alt={item.alt} loading="lazy" decoding="async" />))}
+              ) : <img key={item.src} loading="lazy" decoding="async" {...photo(item.src, '(max-width: 768px) 100vw, 450px')} alt={item.alt} />))}
             </div>
             <p><Link to="/portfolio">See the full portfolio</Link></p>
           </section>

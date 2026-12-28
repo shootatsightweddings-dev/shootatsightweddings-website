@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react';
 import { API_URL } from '../config';
+import { photo } from '../utils/photo';
 import './Testimonials.css';
 
 const testimonialsData = [
@@ -115,7 +116,8 @@ const Testimonials = () => {
             <div className="split-photo-col">
               <div className="split-photo-frame">
                 <img
-                  src={activeItem.photo}
+                  loading="lazy"
+                  {...photo(activeItem.photo, '(max-width: 768px) 100vw, 500px')}
                   alt={activeItem.author}
                   className="split-photo-img"
                   key={activeIndex}
@@ -211,7 +213,7 @@ const Testimonials = () => {
 
                   <div className="avatar-header-row">
                     <div className="client-avatar-wrap">
-                      <img src={activeItem.photo} alt={activeItem.author} className="client-avatar-img" />
+                      <img loading="lazy" {...photo(activeItem.photo, '200px')} alt={activeItem.author} className="client-avatar-img" />
                     </div>
                     <div className="avatar-meta">
                       <h3 className="author-name">{activeItem.author}</h3>
@@ -259,7 +261,7 @@ const Testimonials = () => {
             {testimonials.map((t, idx) => (
               <div key={idx} className="grid-testimonial-card">
                 <div className="grid-card-img-wrap">
-                  <img src={t.photo} alt={t.author} className="grid-card-img" />
+                  <img loading="lazy" {...photo(t.photo, '(max-width: 768px) 100vw, 450px')} alt={t.author} className="grid-card-img" />
                   <span className="grid-card-num">{t.num}</span>
                 </div>
                 <div className="grid-card-body">
