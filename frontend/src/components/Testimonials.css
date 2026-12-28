@@ -390,7 +390,7 @@
   font-size: 0.58rem;
   letter-spacing: 2px;
   text-transform: uppercase;
-  color: #b89f65;
+  color: var(--accent-label, #83601f);
   font-weight: 600;
 }
 

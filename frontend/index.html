@@ -2,8 +2,9 @@
 <html lang="en">
   <head>
     <!-- Google tag (gtag.js) — one loader, two destinations: GA4 (traffic/
-         engagement analytics) and the pre-existing Google Ads conversion tag -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-V25HW3VSXB"></script>
+         engagement analytics) and the pre-existing Google Ads conversion tag.
+         Calls made before the tag arrives wait in dataLayer, so none are lost.
+         The tag itself is loaded further down. -->
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
@@ -25,16 +26,40 @@
       }, true);
     </script>
 
-    <!-- Ahrefs Web Analytics (cookieless traffic stats) -->
-    <script src="https://analytics.ahrefs.com/analytics.js" data-key="0PzNs/z3wYbQJB3JveN0xQ" async></script>
-
-    <!-- Microsoft Clarity (heatmaps/session recordings) -->
+    <!-- Loads Google (GA4 + Ads), Ahrefs Web Analytics and Microsoft Clarity
+         right after the page has loaded, so they don't slow it down; sooner if
+         the visitor taps or types, and after 4 seconds at the latest.
+         Skipped in the build's snapshot browser (scripts/prerender.mjs):
+         otherwise each build counts as visits and the injected tags get saved
+         into every page, so visitors would load them twice. -->
     <script>
-      (function(c,l,a,r,i,t,y){
-        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i+"?ref=bwt";
-        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-      })(window, document, "clarity", "script", "yugmn0qlui");
+      (function () {
+        if (window.__PRERENDER__) return;
+        var started = false;
+        var early = ['pointerdown', 'touchstart', 'keydown'];
+        function add(src, key) {
+          var s = document.createElement('script');
+          s.async = true;
+          if (key) s.setAttribute('data-key', key);
+          s.src = src;
+          document.head.appendChild(s);
+        }
+        function start() {
+          if (started) return;
+          started = true;
+          early.forEach(function (name) { window.removeEventListener(name, start, true); });
+          window.clarity = window.clarity || function () { (window.clarity.q = window.clarity.q || []).push(arguments); };
+          add('https://www.googletagmanager.com/gtag/js?id=G-V25HW3VSXB');
+          add('https://analytics.ahrefs.com/analytics.js', '0PzNs/z3wYbQJB3JveN0xQ');
+          add('https://www.clarity.ms/tag/yugmn0qlui?ref=bwt');
+        }
+        early.forEach(function (name) { window.addEventListener(name, start, { capture: true, passive: true }); });
+        window.addEventListener('load', function () {
+          if (window.requestIdleCallback) window.requestIdleCallback(start, { timeout: 1500 });
+          else setTimeout(start, 200);
+        });
+        setTimeout(start, 4000);
+      })();
     </script>
     <script>
       if ('scrollRestoration' in history) {

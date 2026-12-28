@@ -19,6 +19,8 @@ const Shoot = require('./src/models/Shoot');
 const Blog = require('./src/models/Blog');
 const contentPages = require('./src/services/contentPageService');
 const { shootPath } = require('./src/utils/shootPath');
+const { createResizedImages } = require('./src/middlewares/resizedImages');
+const compressedAssets = require('./src/middlewares/compressedAssets');
 
 connectDB();
 
@@ -38,15 +40,17 @@ app.use(helmet({
     reportOnly: true,
     directives: {
       defaultSrc: ["'self'"],
-      scriptSrc: ["'self'", "'unsafe-inline'", 'https://www.googletagmanager.com', 'https://www.clarity.ms', 'https://analytics.ahrefs.com'],
+      scriptSrc: ["'self'", "'unsafe-inline'", 'https://www.googletagmanager.com', 'https://googleads.g.doubleclick.net', 'https://www.clarity.ms', 'https://*.clarity.ms', 'https://analytics.ahrefs.com'],
       styleSrc: ["'self'", "'unsafe-inline'"],
-      imgSrc: ["'self'", 'data:', 'https://img.youtube.com', 'https://www.googletagmanager.com', 'https://www.google.com'],
+      imgSrc: ["'self'", 'data:', 'https://img.youtube.com', 'https://www.googletagmanager.com', 'https://www.google.com', 'https://www.google.co.in', 'https://googleads.g.doubleclick.net', 'https://*.clarity.ms', 'https://c.bing.com'],
       mediaSrc: ["'self'"],
       fontSrc: ["'self'", 'data:'],
       frameSrc: ['https://www.youtube.com', 'https://www.youtube-nocookie.com'],
-      connectSrc: ["'self'", 'https://www.google-analytics.com', 'https://*.google-analytics.com', 'https://www.googletagmanager.com', 'https://www.clarity.ms', 'https://*.clarity.ms', 'https://analytics.ahrefs.com'],
+      connectSrc: ["'self'", 'https://www.google.com', 'https://ad.doubleclick.net', 'https://googleads.g.doubleclick.net', 'https://www.google-analytics.com', 'https://*.google-analytics.com', 'https://www.googletagmanager.com', 'https://www.clarity.ms', 'https://*.clarity.ms', 'https://analytics.ahrefs.com'],
       objectSrc: ["'none'"],
       baseUri: ["'self'"],
+      // Has no effect in report-only mode except a console error on every page.
+      upgradeInsecureRequests: null,
     },
   },
 }));
@@ -80,6 +84,15 @@ app.use(express.static(path.join(__dirname, 'media'), {
       res.setHeader('Cache-Control', 'public, max-age=604800');
     }
   },
+}));
+
+// Phone- and laptop-sized copies of the photos above. Off during the build's
+// page snapshots, which only need the original addresses.
+app.get('/photo/:width/*splat', createResizedImages({
+  mediaDir: path.join(__dirname, 'media'),
+  uploadsDir: path.join(__dirname, 'uploads'),
+  cacheDir: path.join(__dirname, 'image-cache'),
+  disabled: !!process.env.DISABLE_IMAGE_RESIZE,
 }));
 
 app.use('/api', routes);
@@ -166,6 +179,8 @@ if (process.env.NODE_ENV === 'production') {
     res.redirect(301, '/' + query);
   });
 
+  app.use(compressedAssets(DIST_DIR));
+
   app.use(express.static(DIST_DIR, {
     // Prerendered routes live at dist/<route>/index.html; without this,
     // serve-static 301-redirects e.g. /about -> /about/ (directory
@@ -174,6 +189,8 @@ if (process.env.NODE_ENV === 'production') {
     setHeaders: (res, filePath) => {
       if (filePath.includes(`${path.sep}assets${path.sep}`)) {
         res.setHeader('Cache-Control', 'public, max-age=31536000, immutable');
+      } else if (filePath.endsWith('.woff2')) {
+        res.setHeader('Cache-Control', 'public, max-age=2592000');
       } else if (filePath.endsWith('.html')) {
         res.setHeader('Cache-Control', 'public, max-age=0, must-revalidate');
       }

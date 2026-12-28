@@ -6,6 +6,11 @@
 // this site's content is English-only, so the other ~130 unicode-range
 // subsets Google serves (cyrillic, vietnamese, greek, etc.) would be dead
 // weight. Update FONT_QUERY below and re-run if that ever changes.
+//
+// After re-running: Google serves one variable file for every weight of some
+// families (all but Poppins and Great Vibes). This script saves it once per
+// weight, so merge those @font-face rules into one with a weight range, as
+// src/fonts.css has now; otherwise browsers download the same file many times.
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';

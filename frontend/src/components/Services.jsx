@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import gsap from 'gsap';
 import { useSiteConfig } from '../context/siteConfigState';
 import mergedPages from '../data/mergedPages.json';
+import { photo } from '../utils/photo';
 import './Services.css';
 
 const Services = () => {
@@ -127,7 +128,7 @@ const Services = () => {
 
         {/* Floating Image Follower */}
         <div ref={imageRef} className="floating-service-image">
-          {activeImage && <img src={activeImage.url} alt={activeImage.alt} />}
+          {activeImage && <img {...photo(activeImage.url, '600px')} alt={activeImage.alt} />}
         </div>
       </div>
     </section>

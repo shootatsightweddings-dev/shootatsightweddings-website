@@ -11,7 +11,7 @@ const RatingStars = ({ rating }) => {
   const full = Math.floor(rating);
   const half = rating % 1 !== 0;
   return (
-    <div className="rr-stars" aria-label={`${rating} out of 5 stars`}>
+    <div className="rr-stars" role="img" aria-label={`${rating} out of 5 stars`}>
       {[...Array(5)].map((_, i) => (
         <Star key={i} filled={i < full || (i === full && half)} />
       ))}

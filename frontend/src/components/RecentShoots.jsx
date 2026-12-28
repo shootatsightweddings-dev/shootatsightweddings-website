@@ -4,6 +4,7 @@ import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { API_URL } from '../config';
 import { shootPath } from '../utils/shootPath';
+import { photo } from '../utils/photo';
 import './RecentShoots.css';
 
 
@@ -137,7 +138,7 @@ const RecentShoots = () => {
             <div className="horizontal-item">
               <span className="item-number-overlay">0{index + 1}</span>
               <div className="horizontal-img-wrapper">
-                <img src={shoot.img} alt={shoot.title} loading={index < 2 ? 'eager' : 'lazy'} />
+                <img loading="lazy" {...photo(shoot.img, '350px')} alt={`${shoot.title}, ${shoot.cat} photography by Shoot At Sight`} />
                 <div className="view-more-hover">
                   <span>EXPLORE</span>
                 </div>

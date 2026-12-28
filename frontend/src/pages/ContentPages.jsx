@@ -7,6 +7,7 @@ import { renderPageBody } from '../utils/pageBody';
 import { faqSchema } from '../utils/faqSchema';
 import mergedPages from '../data/mergedPages.json';
 import './ContentPages.css';
+import { photo } from '../utils/photo';
 
 const origin='https://www.shootatsightweddings.com';
 const pagePath=(plural,slug)=>mergedPages[`/${plural}/${slug}`] || `/${plural}/${slug}`;
@@ -40,7 +41,7 @@ function PageContent({kind,slug}) {
     <Breadcrumbs currentLabel={page?.title}/>
     <h1 className="section-title-large">{title}</h1>
     {slug&&!page ? <p>This page is unavailable. <Link to={`/${plural}`}>Explore {plural}</Link>.</p> : page ? <>
-      {page.heroImage&&<img className="content-page-hero" src={page.heroImage} alt={page.heroImageAlt} fetchPriority="high"/>}
+      {page.heroImage&&<img className="content-page-hero" fetchPriority="high" {...photo(page.heroImage,'(max-width: 1200px) 100vw, 1200px')} alt={page.heroImageAlt}/>}
       <div className="content-page-body">{renderPageBody(page.body)}</div>
       {!!page.faqs?.length&&<section><h2>Questions about {page.title}</h2>{page.faqs.map((faq,i)=><details key={i}><summary>{faq.q}</summary><p>{faq.a}</p></details>)}</section>}
       <Link className="btn-premium" to="/contact">Discuss your celebration</Link>

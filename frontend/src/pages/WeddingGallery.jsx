@@ -4,6 +4,7 @@ import useSEO from "../hooks/useSEO";
 import Breadcrumbs from "../components/Breadcrumbs";
 import { API_URL } from "../config";
 import { shootPath } from "../utils/shootPath";
+import { photo, photoAt, showFallback } from "../utils/photo";
 import "./WeddingGallery.css";
 
 
@@ -53,7 +54,7 @@ const WeddingGallery = () => {
                 }
                 resolve();
               };
-              img.src = shoot.heroImage;
+              img.src = photoAt(shoot.heroImage, 800); // only its shape is needed
             });
           })
         );
@@ -112,13 +113,10 @@ const WeddingGallery = () => {
                     className="wg-cell wg-cell--horizontal"
                   >
                     <img
-                      src={shoot.heroImage}
-                      alt={shoot.title}
                       loading="lazy"
-                      onError={(e) => {
-                        e.target.onerror = null;
-                        e.target.src = "/aishwarya%20and%20akshay/KRP_8213.webp";
-                      }}
+                      {...photo(shoot.heroImage, "(max-width: 768px) 100vw, 50vw")}
+                      alt={shoot.title}
+                      onError={(e) => showFallback(e, "/aishwarya%20and%20akshay/KRP_8213.webp")}
                     />
                     <div className="wg-cell-overlay">
                       <span className="wg-couple-name">{shoot.title}</span>
@@ -140,13 +138,10 @@ const WeddingGallery = () => {
                     className="wg-cell wg-cell--vertical"
                   >
                     <img
-                      src={shoot.heroImage}
-                      alt={shoot.title}
                       loading="lazy"
-                      onError={(e) => {
-                        e.target.onerror = null;
-                        e.target.src = "/aishwarya%20and%20akshay/KRP_8213.webp";
-                      }}
+                      {...photo(shoot.heroImage, "(max-width: 768px) 100vw, 50vw")}
+                      alt={shoot.title}
+                      onError={(e) => showFallback(e, "/aishwarya%20and%20akshay/KRP_8213.webp")}
                     />
                     <div className="wg-cell-overlay">
                       <span className="wg-couple-name">{shoot.title}</span>

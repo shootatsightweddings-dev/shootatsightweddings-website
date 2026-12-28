@@ -3,6 +3,7 @@ import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { Link } from 'react-router-dom';
 import { useSiteConfig } from '../context/siteConfigState';
+import { photo } from '../utils/photo';
 import './OurStory.css';
 
 gsap.registerPlugin(ScrollTrigger);
@@ -86,13 +87,13 @@ const OurStory = () => {
           {/* VISUALS NOW ON THE LEFT */}
           <div className="story-visuals-new">
             <div className="story-img-wrapper type-1">
-              <img src={storyContent.img1} alt={storyContent.img1Alt || "Wedding portrait"} />
+              <img loading="lazy" decoding="async" {...photo(storyContent.img1, '(max-width: 992px) 100vw, 60vw')} alt={storyContent.img1Alt || "Wedding portrait"} />
             </div>
             <div className="story-img-wrapper type-2">
-              <img src={storyContent.img2} alt={storyContent.img2Alt || "Wedding celebration details"} />
+              <img loading="lazy" decoding="async" {...photo(storyContent.img2, '450px')} alt={storyContent.img2Alt || "Wedding celebration details"} />
             </div>
             <div className="story-img-wrapper type-3">
-              <img src={storyContent.img3} alt={storyContent.img3Alt || "Candid wedding moment"} loading="lazy" decoding="async" />
+              <img loading="lazy" decoding="async" {...photo(storyContent.img3, '450px')} alt={storyContent.img3Alt || "Candid wedding moment"} />
             </div>
           </div>
 

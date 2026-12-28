@@ -140,7 +140,7 @@
   font-size: 10px;
   letter-spacing: 4px;
   text-transform: uppercase;
-  color: var(--accent);
+  color: var(--accent-label, var(--accent));
   margin-bottom: 6px;
   display: block;
 }

@@ -3,9 +3,25 @@ import { useGSAP } from '@gsap/react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { useSiteConfig } from '../context/siteConfigState';
+import { photo, photoAt } from '../utils/photo';
+import LazyVideo from './LazyVideo';
 import './Experience.css';
 
 gsap.registerPlugin(ScrollTrigger);
+
+const PhaseMedia = ({ phase, idx, video }) => {
+  const position = idx === 1 ? 'capture-img' : idx === 2 ? 'heirloom-img' : '';
+  if (video) return <LazyVideo src={video} poster={photoAt(phase.img, 800)} className={`exp-video ${position}`} />;
+  return (
+    <img
+      loading="lazy"
+      decoding="async"
+      {...photo(phase.img, '(max-width: 768px) 100vw, 780px')}
+      alt={phase.imgAlt || phase.heading}
+      className={position}
+    />
+  );
+};
 
 const Experience = () => {
   const containerRef = useRef(null);
@@ -132,28 +148,7 @@ const Experience = () => {
                     </div>
                     <div className="exp-card__image">
                       <div className="img-reveal-wrapper">
-                        {currentVideo ? (
-                          <video
-                            poster={phase.img}
-                            autoPlay
-                            loop
-                            muted
-                            playsInline
-                            className={`exp-video ${idx === 1 ? 'capture-img' : idx === 2 ? 'heirloom-img' : ''}`}
-                          >
-                            <source src={currentVideo} type="video/mp4" />
-                            <source src="/Low%20Bitrate.mp4" type="video/mp4" />
-                            <img src={phase.img} alt={phase.imgAlt || phase.heading} />
-                          </video>
-                        ) : (
-                          <img
-                            src={phase.img}
-                            alt={phase.imgAlt || phase.heading}
-                            loading="lazy"
-                            decoding="async"
-                            className={idx === 1 ? 'capture-img' : idx === 2 ? 'heirloom-img' : ''}
-                          />
-                        )}
+                        <PhaseMedia phase={phase} idx={idx} video={currentVideo} />
                       </div>
                     </div>
                   </>
@@ -161,28 +156,7 @@ const Experience = () => {
                   <>
                     <div className="exp-card__image">
                       <div className="img-reveal-wrapper">
-                        {currentVideo ? (
-                          <video
-                            poster={phase.img}
-                            autoPlay
-                            loop
-                            muted
-                            playsInline
-                            className={`exp-video ${idx === 1 ? 'capture-img' : idx === 2 ? 'heirloom-img' : ''}`}
-                          >
-                            <source src={currentVideo} type="video/mp4" />
-                            <source src="/Low%20Bitrate.mp4" type="video/mp4" />
-                            <img src={phase.img} alt={phase.imgAlt || phase.heading} />
-                          </video>
-                        ) : (
-                          <img
-                            src={phase.img}
-                            alt={phase.imgAlt || phase.heading}
-                            loading="lazy"
-                            decoding="async"
-                            className={idx === 1 ? 'capture-img' : idx === 2 ? 'heirloom-img' : ''}
-                          />
-                        )}
+                        <PhaseMedia phase={phase} idx={idx} video={currentVideo} />
                       </div>
                     </div>
                     <div className="exp-card__text">

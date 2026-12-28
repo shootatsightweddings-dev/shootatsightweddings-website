@@ -10,6 +10,7 @@ import useSEO from '../hooks/useSEO';
 import Breadcrumbs from '../components/Breadcrumbs';
 import { localBlogPosts } from '../data/localBlogPosts';
 import './Blog.css';
+import { photo } from '../utils/photo';
 
 const img1 = "/common/_DSC3521_-_Copy.webp";
 
@@ -133,7 +134,7 @@ const Blog = () => {
 
             <div className="post-visual">
               <div className="blog-img-box">
-                <img src={post.img} alt={post.title} />
+                <img loading="lazy" {...photo(post.img, '(max-width: 768px) 100vw, 700px')} alt={post.altText || post.title} />
               </div>
               <div className="post-cat-vertical">{post.cat}</div>
             </div>

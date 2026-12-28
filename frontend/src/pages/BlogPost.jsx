@@ -6,6 +6,7 @@ import Breadcrumbs from '../components/Breadcrumbs';
 import { localBlogPosts } from '../data/localBlogPosts';
 import './BlogPost.css';
 import { articleSchema } from '../utils/articleSeo';
+import { photo } from '../utils/photo';
 
 const findLocalPost = (slug) => localBlogPosts.find((p) => p.slug === slug);
 
@@ -89,7 +90,7 @@ const BlogPostContent = ({ slug }) => {
 
         {post.img && (
           <div className="blog-post-hero-img">
-            <img src={post.img} alt={post.altText || post.title} loading="eager" fetchPriority="high" />
+            <img loading="eager" fetchPriority="high" {...photo(post.img, '(max-width: 900px) 100vw, 900px')} alt={post.altText || post.title} />
           </div>
         )}
 

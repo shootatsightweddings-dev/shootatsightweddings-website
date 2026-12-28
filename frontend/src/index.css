@@ -199,12 +199,20 @@ h1 i, h2 i, h3 i, h4 i {
   margin-bottom: 80px;
 }
 
+/* Small gold labels were too faint to read on light backgrounds. Same gold,
+   darker, only for small text in these sections; large headings keep --accent. */
+.horizontal-shoots-section,
+.testimonials-section,
+.home-faq { --accent-label: #83601f; }
+.services-section,
+.real-reviews-section { --accent-label: #664a18; }
+
 .subtitle-accent {
   font-family: var(--font-sans);
   font-size: 11px;
   font-weight: 600;
   letter-spacing: 5px;
-  color: var(--accent);
+  color: var(--accent-label, var(--accent));
   text-transform: uppercase;
   display: block;
   margin-bottom: 20px;

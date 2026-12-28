@@ -1,5 +1,7 @@
 import { Link, useLocation } from "react-router-dom";
 import "./Footer.css";
+import { photo } from "../utils/photo";
+import { photoAlt } from "../data/photoAlts";
 import { landingPages, LANDING_PAGES_PUBLIC } from "../data/landingPages";
 
 const portfolioStrips = [
@@ -103,7 +105,7 @@ const Footer = () => {
         <div className="ft-strips">
           {portfolioStrips.map((img, i) => (
             <div key={i} className="ft-strip">
-              <img src={img} alt={`Portfolio ${i + 1}`} loading="lazy" />
+              <img loading="lazy" {...photo(img, "330px")} alt={photoAlt(img, `Portfolio ${i + 1}`)} />
             </div>
           ))}
         </div>
