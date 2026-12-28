@@ -51,14 +51,14 @@ export const landingPages = [
   {
     path: '/wedding-photography-bangalore',
     hub: 'locations',
-    navLabel: 'Wedding Photographer in Bengaluru',
-    primaryKeyword: 'wedding photographer in bengaluru',
-    metaTitle: 'Wedding Photographer in Bengaluru (Bangalore) | Shoot At Sight',
-    metaDescription: `Candid wedding photographers in Bengaluru, rated 5.0 by 83 couples on WedMeGood. 250+ weddings, photos in 6–8 weeks, packages from ${PRICE}.`,
+    navLabel: 'Wedding Photographer in Bangalore',
+    primaryKeyword: 'wedding photographer in bangalore',
+    metaTitle: 'Wedding Photographer in Bangalore (Bengaluru) | Shoot At Sight',
+    metaDescription: `Candid wedding photographers in Bangalore, rated 5.0 by 83 couples on WedMeGood. 250+ weddings, a team of five, packages from ${PRICE}.`,
     eyebrow: 'Bengaluru wedding studio',
-    h1: 'Wedding Photographer in Bengaluru',
+    h1: 'Wedding Photographer in Bangalore (Bengaluru)',
     intro: [
-      'Shoot At Sight Weddings is a team of candid wedding photographers in Bengaluru (Bangalore), making wedding photographs and films. We photograph weddings candidly: we follow the people, rituals and quiet in-between moments as they happen, rather than staging the day.',
+      'Shoot At Sight Weddings is a team of candid wedding photographers in Bangalore (Bengaluru), making wedding photographs and films. We photograph weddings candidly: we follow the people, rituals and quiet in-between moments as they happen, rather than staging the day.',
       'We still make time for the portraits and family photographs you want to keep. Most of our celebrations take place in and around Bangalore, from intimate home ceremonies to multi-day weddings with several events.',
     ],
     hero: { src: img.aishHero, alt: 'Aishwarya and Akshay holding hands on stage at their wedding reception, with cold sparklers either side' },
@@ -80,9 +80,9 @@ export const landingPages = [
         paragraphs: ['Shoot At Sight Weddings is a candid wedding photography and film studio based in Arekere, Bengaluru, led by founder Pavithra. It has photographed 250+ weddings in India and abroad and is rated 5.0 by 83 couples on WedMeGood.'],
         bullets: [
           'Style: candid and editorial wedding photography, plus cinematic wedding films',
-          'Team: a lead photographer and a second shooter in standard packages',
+          'Team: two photographers, two videographers and a director in our wedding package',
           `Price: packages from ${PRICE}`,
-          'Delivery: edited photographs within 6–8 weeks',
+          'Delivery: first 150 photos in 5 to 6 working days, the full package in 45 to 50 days',
           'Also: pre-wedding shoots, drone coverage and destination weddings',
         ],
       },
@@ -112,7 +112,7 @@ export const landingPages = [
         ],
       },
       {
-        heading: 'How to choose the best wedding photographer in Bengaluru',
+        heading: 'How to choose the best wedding photographer in Bangalore',
         paragraphs: ['Every studio calls itself one of the best wedding photographers in Bangalore, and "best" really means best for your wedding. Before you book anyone, including us, check these six things. Our [guide to choosing a wedding photographer in Bangalore](/how-to-choose-wedding-photographer-bangalore) goes further, with the questions to ask and what to get in writing.'],
         bullets: [
           'Full wedding galleries, not only a highlight reel. Ask to see one complete wedding from start to finish, so you know how the whole day is covered.',
@@ -129,7 +129,7 @@ export const landingPages = [
           'Rated 5.0 by 83 couples on [WedMeGood](https://www.wedmegood.com/profile/Shoot-At-Sight-Weddings-4600076)',
           '250+ weddings photographed across India and abroad, including musicians [Raghu Dixit and Varijashree’s wedding](/portfolio/wedding/raghudixith-varijashree) in Bangalore',
           'Weddings and pre-wedding shoots abroad, in [Paris](/pre-wedding-shoot-paris), [Dubai](/pre-wedding-shoot-dubai), [Europe](/pre-wedding-shoot-europe) and Sydney',
-          'A studio led by founder [Pavithra](/about), with a lead photographer and a second shooter in our standard packages',
+          'A studio led by founder [Pavithra](/about), with two photographers, two videographers and a director in our wedding package',
           'Edited photographs delivered within 6–8 weeks',
         ],
       },
@@ -152,7 +152,7 @@ export const landingPages = [
       {
         heading: 'What your coverage includes',
         bullets: [
-          'A lead photographer and a second shooter on the wedding day, so preparation, ceremony and reception are all covered',
+          'Two photographers, two videographers and a director, covering the muhurtham and the reception over 2 days',
           'Additional photographers for larger events, on request',
           '[Cinematic wedding films](/wedding-films-bangalore), from a 3–5 minute highlight film to a full-length documentary film',
           '[Aerial coverage](/drone-wedding-coverage) where the venue and airspace allow it',
@@ -160,12 +160,20 @@ export const landingPages = [
         ],
       },
       {
-        heading: 'What a wedding photographer in Bengaluru costs',
+        heading: 'What a wedding photographer in Bangalore costs',
         paragraphs: [`Our wedding photography and film packages start at ${PRICE}. The final quote depends on the number of events, hours of coverage, team size and add-ons. See [wedding photography packages and pricing in Bangalore](/wedding-photography-packages-bangalore) for inclusions and payment terms.`],
       },
       {
+        heading: 'How booking works',
+        bullets: [
+          'Tell us your dates, venues and the events you want photographed',
+          'We suggest the coverage and team size for your wedding and send a quote',
+          'Before the wedding, we plan the timeline and your must-have family photographs with you',
+        ],
+      },
+      {
         heading: 'When to book',
-        paragraphs: ['Bengaluru’s peak wedding season runs from October to February. For those months, book 9–12 months ahead; for other months, around six months is usually enough. Edited photographs are delivered within 6–8 weeks of the wedding.'],
+        paragraphs: ['Bengaluru’s peak wedding season runs from October to February. For those months, book 9–12 months ahead; for other months, around six months is usually enough.'],
       },
       {
         heading: 'Pre-wedding shoots and weddings outside Bangalore',
@@ -178,9 +186,10 @@ export const landingPages = [
       { q: 'Which wedding venues in Bangalore have you worked at?', a: 'Our portfolio includes full weddings at Tridalam Resort in north Bangalore, Vara The Pavilion in Yelahanka, Royalton Leisure, and Happy Retreats KAI near Bangalore. We also photograph weddings at homes and other venues across the city.' },
       { q: 'Do you photograph South Indian weddings?', a: 'Yes. We have photographed South Indian weddings in Bangalore, including the procession and muhurtham, and a Kerala-style wedding in Chennai. Share your order of rituals with us before the day so we can plan the coverage around it.' },
       { q: 'How much does a candid wedding photographer cost in Bangalore?', a: `Our wedding photography and film packages start at ${PRICE}. The final quote depends on the number of events, hours of coverage, team size and any films or pre-wedding sessions you add.` },
-      { q: 'How many photographers will cover our wedding?', a: 'Our standard packages include a lead photographer and a second shooter. Additional photographers can be arranged for larger events; for intimate weddings, one photographer may be enough.' },
+      { q: 'How many photographers will cover our wedding?', a: 'Our wedding package has a team of five: two photographers, two videographers and a director. Additional photographers can be arranged for larger events.' },
       { q: 'How far in advance should we book?', a: 'For October to February, book 9–12 months ahead. For other months, around six months is usually sufficient.' },
-      { q: 'How long until we receive our photographs?', a: 'Edited photographs are delivered within 6–8 weeks of the wedding through a private online gallery.' },
+      { q: 'How long until we receive our photographs?', a: 'The first 150 photos arrive in 5 to 6 working days and the full package in 45 to 50 days, through a private online gallery.' },
+      { q: 'Which wedding events do you photograph?', a: 'All of them, if you want: haldi, mehendi, sangeet, the wedding ceremony and the reception. You choose which events to cover, and the quote is built around them.' },
     ],
     schema: { type: 'Service', serviceType: 'Wedding photography', areaServed: 'Bengaluru' },
   },
@@ -213,7 +222,7 @@ export const landingPages = [
         heading: 'How editorial differs from candid',
         paragraphs: [
           'Candid photography waits for moments; editorial photography also builds them. For portraits we choose the setting, direct posture and movement lightly, and use the light and lines of your venue the way a fashion shoot would.',
-          'We do not pose the whole day. Ceremonies and family moments are still documented as they happen — see our [candid wedding photographers in Bengaluru](/wedding-photography-bangalore). Editorial work is concentrated in planned portrait sessions within your timeline.',
+          'We do not pose the whole day. Ceremonies and family moments are still documented as they happen — see our [candid wedding photographers in Bangalore](/wedding-photography-bangalore). Editorial work is concentrated in planned portrait sessions within your timeline.',
         ],
       },
       {
@@ -258,7 +267,7 @@ export const landingPages = [
     h1: 'Cinematic Wedding Films in Bangalore',
     intro: [
       'A wedding film keeps what photographs cannot: voices, music, movement and the way people react to one another. We film with the same documentary eye we bring to photography, then edit for story rather than a checklist of events.',
-      'Films can be added to any photography package or booked as a standalone service.',
+      'A cinematic film and a reel are part of our wedding package, and films can also be booked on their own.',
     ],
     hero: { src: img.raghu1, alt: 'A laughing guest in a green kurta and jasmine garland at Raghu Dixit and Varijashree’s wedding' },
     video: TEASER,
@@ -300,7 +309,7 @@ export const landingPages = [
       },
     ],
     faqs: [
-      { q: 'Can we book a wedding film without photography?', a: 'Yes. Films can be added to any photography package or booked as a standalone service.' },
+      { q: 'Can we book a wedding film without photography?', a: 'Yes. A cinematic film and a reel are part of our wedding package, and films can also be booked on their own.' },
       { q: 'How long is a wedding highlight film?', a: 'Highlight films usually run 3–5 minutes. Full-length documentary films are longer and keep the ceremonies and speeches in more detail.' },
       { q: 'When will our wedding film be ready?', a: 'Highlight films take 8–12 weeks. Full-length documentary films can take up to 16 weeks because of the depth of editing.' },
     ],
@@ -476,22 +485,22 @@ export const landingPages = [
         ],
       },
       {
-        heading: 'Choosing between them',
+        heading: 'Compare all 12 places: distance, best time, fees and permission',
         table: {
-          head: ['Location', 'Look', 'Distance from the city', 'Best time'],
+          head: ['Location', 'Look', 'Distance from the city', 'Best time', 'Shoot fee and permission'],
           rows: [
-            ['Lalbagh', 'Garden, glasshouse, lake', 'Central (south)', 'Early morning, weekdays'],
-            ['Cubbon Park', 'Green avenues, colonial buildings', 'Central', 'Early morning'],
-            ['Bangalore Palace', 'Regal, architectural', 'Central (north)', 'Within opening hours'],
-            ['Nandi Hills', 'Sunrise, clouds, hills', 'About 60 km north', 'Sunrise, weekdays'],
-            ['Hesaraghatta', 'Lake, open grassland', 'About 30 km northwest', 'Before sunset'],
-            ['Muthyala Maduvu', 'Waterfall, green valley', 'About 40 km south', 'Morning, after the monsoon'],
-            ['Ramanagara', 'Granite hills, rugged', 'About 50 km southwest', 'Sunrise or late afternoon'],
-            ['Manchanabele', 'Reservoir, hills, sky', 'About 40 km west', 'Sunset'],
-            ['Devanahalli Fort', 'Stone walls, heritage', 'About 40 km north', 'Morning or late afternoon'],
-            ['Skandagiri', 'Hilltop sunrise, clouds', 'Near Nandi Hills', 'Sunrise (pre-booked trek)'],
-            ['City streets', 'Candid, colourful', 'Central', 'Early morning'],
-            ['Farmhouse or resort', 'Private, styled', 'Outskirts', 'Any time'],
+            ['Lalbagh', 'Garden, glasshouse, lake', 'Central (south)', 'Early morning, weekdays', 'Fee and prior permission'],
+            ['Cubbon Park', 'Green avenues, colonial buildings', 'Central', 'Early morning', 'Fee and prior permission'],
+            ['Bangalore Palace', 'Regal, architectural', 'Central (north)', 'Within opening hours', 'Charged by the palace, separate from entry'],
+            ['Nandi Hills', 'Sunrise, clouds, hills', 'About 60 km north', 'Sunrise, weekdays', 'Check current rules before you go'],
+            ['Hesaraghatta', 'Lake, open grassland', 'About 30 km northwest', 'Before sunset', 'Usually no shoot fee; some areas are protected'],
+            ['Muthyala Maduvu', 'Waterfall, green valley', 'About 40 km south', 'Morning, after the monsoon', 'Check current rules before you go'],
+            ['Ramanagara', 'Granite hills, rugged', 'About 50 km southwest', 'Sunrise or late afternoon', 'Usually no shoot fee; some hills are protected'],
+            ['Manchanabele', 'Reservoir, hills, sky', 'About 40 km west', 'Sunset', 'Usually no shoot fee'],
+            ['Devanahalli Fort', 'Stone walls, heritage', 'About 40 km north', 'Morning or late afternoon', 'Protected monument; may need permission'],
+            ['Skandagiri', 'Hilltop sunrise, clouds', 'Near Nandi Hills', 'Sunrise (pre-booked trek)', 'Pre-booked trek entry'],
+            ['City streets', 'Candid, colourful', 'Central', 'Early morning', 'Usually no shoot fee'],
+            ['Farmhouse or resort', 'Private, styled', 'Outskirts', 'Any time', 'Set by the property'],
           ],
         },
       },
@@ -564,6 +573,20 @@ export const landingPages = [
         ],
       },
       {
+        heading: 'A sample Ooty pre-wedding shoot plan',
+        paragraphs: ['Most couples stay at least one night. This is an example, and we adjust it to the weather, your outfits and the places you choose:'],
+        table: {
+          head: ['When', 'Plan'],
+          rows: [
+            ['Day 1, daytime', 'Drive from Bangalore via Mysuru and check in'],
+            ['Day 1, late afternoon', 'A short first session on open grassland or by a lake, in soft light'],
+            ['Day 2, early morning', 'Tea estates or a lake, when mist and reflections are most likely'],
+            ['Day 2, midday', 'A break, lunch and an outfit change while the light is harsh'],
+            ['Day 2, afternoon', 'Pine forest, or a heritage building for a styled look, then the drive back or a second night'],
+          ],
+        },
+      },
+      {
         heading: 'Ooty pre-wedding shoot packages and cost',
         paragraphs: [
           'Ooty pre-wedding shoots are quoted individually. The price depends on the number of shoot days, the locations and permissions involved, and the size of the team. Travel and accommodation are billed separately, based on the location.',
@@ -587,6 +610,8 @@ export const landingPages = [
     faqs: [
       { q: 'How much does a pre-wedding shoot in Ooty cost?', a: 'Ooty shoots are quoted individually, based on shoot days, locations and team size. Travel and accommodation are billed separately. Contact us with your dates for a quote.' },
       { q: 'Do you travel from Bangalore to Ooty for pre-wedding shoots?', a: 'Yes. We are based in Bengaluru and travel to Ooty for pre-wedding shoots.' },
+      { q: 'How many days do we need for an Ooty pre-wedding shoot?', a: 'Plan for at least one night. It gives you an evening and an early morning session, and some spare time if the weather changes.' },
+      { q: 'What is the best month for a pre-wedding shoot in Ooty?', a: 'It depends on the look you want. Winter is cold and often clear, the monsoon brings mist and rain, and the summer holidays are the busiest.' },
       { q: 'Can we shoot in the tea estates?', a: 'Many tea estates are private, so access has to be arranged with the owners in advance. We plan this with you.' },
     ],
     schema: { type: 'Service', serviceType: 'Pre-wedding photography', areaServed: 'Ooty' },
@@ -662,7 +687,7 @@ export const landingPages = [
       },
       {
         heading: 'Getting married in Bangalore instead?',
-        paragraphs: ['See our page on hiring a [wedding photographer in Bengaluru](/wedding-photography-bangalore).'],
+        paragraphs: ['See our page on hiring a [wedding photographer in Bangalore](/wedding-photography-bangalore).'],
       },
     ],
     faqs: [
@@ -999,7 +1024,7 @@ export const landingPages = [
       {
         heading: 'Where we shoot',
         paragraphs: [
-          'In and around Bangalore we shoot at gardens, heritage places, lakes and hilltops; every place, with the best light for each, is in our [pre-wedding shoot locations guide](/pre-wedding-shoot-locations-bangalore). We also travel for pre-wedding shoots in [Ooty](/pre-wedding-shoot-ooty), [Paris](/pre-wedding-shoot-paris), [Dubai](/pre-wedding-shoot-dubai) and [Europe](/pre-wedding-shoot-europe).',
+          'In and around Bangalore we shoot at gardens, heritage places, lakes and hilltops; every place, with the best light for each, is in our [pre-wedding shoot locations guide](/pre-wedding-shoot-locations-bangalore). We also travel for pre-wedding shoots in [Ooty](/pre-wedding-shoot-ooty), [Paris](/pre-wedding-shoot-paris), [Dubai](/pre-wedding-shoot-dubai) and [Europe](/pre-wedding-shoot-europe). Closer to home, we filmed Abhishek & Ashitha’s pre-wedding at Lalitha Mahal in Mysore.',
         ],
       },
       {
@@ -1032,7 +1057,7 @@ export const landingPages = [
       {
         heading: 'See our work',
         paragraphs: [
-          'Browse the [pre-wedding portfolio](/portfolio/pre-wedding), or the full sessions of [Shweta & Madhu in Europe](/portfolio/pre-wedding/shweta-madhu) and [Srinidhi & Ramya in Dubai](/portfolio/pre-wedding/srinidhi-and-ramya). For ideas on styling, read our guide to [designing a pre-wedding moodboard](/blog/behind-the-lens-designing-your-pre-wedding-moodboard). More on what is included: [pre-wedding photography](/services/pre-wedding-photography).',
+          'Browse the [pre-wedding portfolio](/portfolio/pre-wedding), or the full sessions of [Shweta & Madhu in Europe](/portfolio/pre-wedding/shweta-madhu) and [Srinidhi & Ramya in Dubai](/portfolio/pre-wedding/srinidhi-and-ramya). For ideas on styling, read our guide to [designing a pre-wedding moodboard](/blog/behind-the-lens-designing-your-pre-wedding-moodboard).',
         ],
       },
     ],
@@ -1059,7 +1084,7 @@ export const landingPages = [
     navLabel: 'Packages & Pricing',
     primaryKeyword: 'wedding photography packages bangalore',
     metaTitle: 'Wedding Photography Packages & Cost in Bangalore 2026 | Shoot At Sight',
-    metaDescription: `Wedding photography cost in Bangalore in 2026: how studios quote, per-day vs package rates, and our photo and film packages from ${PRICE}.`,
+    metaDescription: `Wedding photography cost in Bangalore in 2026. Our package from ${PRICE}: 2 days, a team of 5, a film, a reel, 800 edited photos and an album.`,
     eyebrow: 'Packages and pricing',
     h1: 'Wedding Photography Packages and Cost in Bangalore',
     intro: [
@@ -1070,7 +1095,7 @@ export const landingPages = [
     sections: [
       {
         heading: 'Wedding photography cost in Bangalore, at a glance',
-        paragraphs: [`Our wedding photography and film packages start at ${PRICE}, with a lead photographer and a second shooter. The final price depends on the number of events, hours of coverage, team size and add-ons such as a film, a pre-wedding shoot or drone coverage. Payment is 30% at booking, 60% on the event day and 10% before the raw images are delivered.`],
+        paragraphs: [`Our wedding photography and film packages start at ${PRICE}. That covers 2 days (the muhurtham and the reception) with two photographers, two videographers and a director, and includes 800 colour-corrected photos, a cinematic film, a reel, a magazine-style album and all the raw images. The final price depends on the number of events, hours of coverage, team size and add-ons such as a pre-wedding shoot or drone coverage. Payment is 30% at booking, 60% on the event day and 10% before the raw images are delivered.`],
       },
       {
         heading: 'How wedding photography is priced in Bangalore (2026)',
@@ -1083,7 +1108,7 @@ export const landingPages = [
             ['Per day, photography only', 'One photographer or a small team for a single event day', 'How many days your wedding needs in total, and whether a second shooter costs extra'],
             ['Per day, photo + video', 'A photographer and a videographer for one day', 'Whether a cinematic film edit is included or only raw or basic footage'],
             ['Full wedding package', 'All events over two or three days, a team, edited photos, and often a film', 'Which events and hours are included, delivery times and the payment schedule'],
-            ['Shoot At Sight wedding package', `From ${PRICE}: lead photographer and second shooter, preparation to reception, edited photos in 6–8 weeks`, 'Films, a pre-wedding shoot and drone coverage can be added; travel outside Bengaluru is extra'],
+            ['Shoot At Sight wedding package', `From ${PRICE}: 2 days (muhurtham and reception), a team of five, 800 edited photos, a cinematic film, a reel and an album`, 'Extra events, a pre-wedding shoot and drone coverage can be added; travel outside Bengaluru is extra'],
           ],
         },
       },
@@ -1096,13 +1121,21 @@ export const landingPages = [
       },
       {
         heading: `The wedding package — from ${PRICE}`,
-        bullets: [
-          'A lead photographer and a second shooter on the wedding day (a single photographer may suit intimate weddings)',
-          'Coverage from preparation through ceremony and reception',
-          'A refined, timeless edit of your photographs',
-          'A private online gallery with full-resolution downloads you can share',
-          'Edited photographs delivered within 6–8 weeks',
-        ],
+        paragraphs: ['One team covers your muhurtham and reception, with photos, film and album included:'],
+        table: {
+          head: ['Included', 'Details'],
+          rows: [
+            ['Coverage', '2 days: the muhurtham and the reception'],
+            ['Team of 5', '2 photographers, 2 videographers and 1 director'],
+            ['First photos', '150 colour-corrected images in 5 to 6 working days'],
+            ['Edited photos', '800 colour-corrected images'],
+            ['Raw images', 'All of them, with no limit on the number'],
+            ['Films', 'One cinematic film and one reel'],
+            ['Album', 'A magazine-style album'],
+            ['Online gallery', 'Easy to browse, with photo recognition so guests can quickly find their own pictures'],
+            ['Delivery', '45 to 50 days'],
+          ],
+        },
       },
       {
         heading: 'What affects the price',
@@ -1110,7 +1143,7 @@ export const landingPages = [
           'The number of events you want covered (for example haldi, mehendi, sangeet, wedding and reception)',
           'Hours of coverage for each event',
           'Team size, including additional photographers for larger weddings',
-          'Add-ons: a [cinematic wedding film](/wedding-films-bangalore), a [pre-wedding shoot](/pre-wedding-shoot-locations-bangalore) or [aerial coverage](/drone-wedding-coverage)',
+          'Add-ons: a full-length [wedding film](/wedding-films-bangalore), a [pre-wedding shoot](/pre-wedding-shoot-locations-bangalore) or [aerial coverage](/drone-wedding-coverage)',
           'Travel and accommodation for weddings outside Bengaluru, billed separately — see [destination weddings](/destination-wedding-photographer)',
         ],
       },
@@ -1138,7 +1171,7 @@ export const landingPages = [
           'How many photographers and videographers will be there, and for how many hours',
           'Which events are covered, and whether travel between venues is included',
           'How many edited photographs you get, and whether you also receive the unedited images',
-          'Delivery times: ours are 6–8 weeks for edited photographs and 8–12 weeks for highlight films',
+          'Delivery times: our wedding package takes 45 to 50 days, with the first 150 photos in 5 to 6 working days',
           'Whether a film, pre-wedding shoot or drone footage is included or extra',
           'The payment schedule, and what happens if a date changes',
           'Recent full weddings, not just highlights: see our [wedding portfolio](/portfolio/wedding) and [films](/films)',
@@ -1164,12 +1197,13 @@ export const landingPages = [
       { q: 'How much does wedding photography cost in Bangalore?', a: `Our wedding photography and film packages start at ${PRICE}. Other studios may quote per day or per package, so compare the total for all your events, not a single day rate. The final price depends on the number of events, hours of coverage, team size, add-ons and any travel.` },
       { q: 'Is it cheaper to pay per day or book a package?', a: 'For a one-day event, a per-day rate can be cheaper. For a two- or three-day wedding, add up every day plus the film and any extras; a package often costs the same or less and keeps one team across all events.' },
       { q: 'How do we confirm our booking?', a: 'With a signed contract and an initial payment of 30% of the total package. The remaining 60% is paid on the event day and the final 10% before the raw images are delivered.' },
-      { q: 'Is a wedding film included?', a: 'Films can be added to any photography package or booked on their own; they are quoted as part of your package.' },
+      { q: 'Is a wedding film included?', a: 'Yes. Our wedding package includes one cinematic film and one reel. Films can also be booked on their own.' },
+      { q: 'How many edited photos do we get?', a: 'You get 800 colour-corrected images, with the first 150 in 5 to 6 working days. You also receive all the raw images.' },
       { q: 'Are travel costs included?', a: 'No. For weddings outside Bengaluru, travel and accommodation are billed separately based on the location.' },
       { q: 'Why do wedding photography prices in Bangalore vary so much?', a: 'Quotes differ mainly in team size, hours of coverage, the number of events, and what is delivered: a film, albums or unedited images. Compare what each quote actually includes, not just the total.' },
       { q: 'Can we book a pre-wedding shoot with our wedding package?', a: 'Yes. A [pre-wedding shoot](/pre-wedding-photographer-bangalore) can be added to your wedding package or booked on its own.' },
       { q: 'How far in advance should we book?', a: 'For weddings between October and February, the busiest season, get in touch 9–12 months ahead. For other months, a few months is often enough, but popular dates fill early.' },
-      { q: 'When will we receive our photos and film?', a: 'Edited photographs are delivered within 6–8 weeks and highlight films within 8–12 weeks, through a private online gallery.' },
+      { q: 'When will we receive our photos and film?', a: 'The first 150 colour-corrected photos arrive in 5 to 6 working days. The full wedding package is delivered in 45 to 50 days.' },
     ],
     schema: { type: 'Service', serviceType: 'Wedding photography', areaServed: 'Bengaluru', price: '170000' },
   },
@@ -1293,7 +1327,7 @@ export const landingPages = [
       {
         heading: 'How we work at Shoot At Sight',
         paragraphs: [
-          `Shoot At Sight Weddings is a Bengaluru studio that has photographed 250+ weddings and holds a 5.0 rating from 83 reviews on WedMeGood. Our wedding packages start at ${PRICE} with a lead photographer and a second shooter, and payment is 30% at booking, 60% on the event day and 10% before the raw images are delivered. Edited photographs arrive in 6–8 weeks and highlight films in 8–12 weeks. Send us your dates and venues on the [contact page](/contact) and we will reply with availability and a quote.`,
+          `Shoot At Sight Weddings is a Bengaluru studio that has photographed 250+ weddings and holds a 5.0 rating from 83 reviews on WedMeGood. Our wedding packages start at ${PRICE} with two photographers, two videographers and a director, and payment is 30% at booking, 60% on the event day and 10% before the raw images are delivered. The first 150 photos arrive in 5 to 6 working days and the full package in 45 to 50 days. Send us your dates and venues on the [contact page](/contact) and we will reply with availability and a quote.`,
         ],
       },
     ],
@@ -1303,7 +1337,7 @@ export const landingPages = [
       { q: 'How far in advance should I book a wedding photographer in Bangalore?', a: 'For weddings between October and February, the busiest season, book 9–12 months ahead. For other months a few months is often enough, though popular muhurtham dates fill early.' },
       { q: 'Should I choose candid or traditional wedding photography?', a: 'Candid captures unposed moments and emotion; traditional covers every ritual and posed family groups. Many couples book a mix, so ask how a studio balances the two on the day.' },
       { q: 'Why do wedding photography quotes in Bangalore vary so much?', a: 'Studios quote differently (per day or per package) and include different things: team size, hours, films, albums and unedited images. List your events and compare the total for the same deliverables.' },
-      { q: 'How much does Shoot At Sight charge?', a: `Our wedding photography and film packages start at ${PRICE}, with a lead photographer and a second shooter. The final quote depends on the events, hours, team size and add-ons.` },
+      { q: 'How much does Shoot At Sight charge?', a: `Our wedding photography and film packages start at ${PRICE}, which covers 2 days with two photographers, two videographers and a director. The final quote depends on the events, hours, team size and add-ons.` },
     ],
     schema: { type: 'Article' },
   },

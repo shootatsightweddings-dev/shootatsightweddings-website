@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import gsap from 'gsap';
 import { useSiteConfig } from '../context/siteConfigState';
+import mergedPages from '../data/mergedPages.json';
 import './Services.css';
 
 const Services = () => {
@@ -78,7 +79,8 @@ const Services = () => {
     const slug=title.includes('drone') || title.includes('aerial') ? 'drone-aerial-coverage'
       : title.includes('pre-wedding') || title.includes('engagement') ? 'pre-wedding-photography'
       : title.includes('film') || title.includes('cinematic') ? 'cinematic-wedding-films' : 'wedding-photography';
-    return '/services/' + slug;
+    const path = '/services/' + slug;
+    return mergedPages[path] || path;
   };
 
   const services = servicesContent.list;

@@ -6,7 +6,7 @@ const { validateSeo } = require('./seoFields');
 const SEARCH_SNIPPETS = {
   'service/wedding-photography': {
     metaTitle: 'Wedding Photography Services in Bangalore | Shoot At Sight',
-    metaDescription: 'Candid and editorial wedding photography for every ritual, from haldi to reception. Lead photographer and second shooter, photos in 6–8 weeks, from ₹1.7 lakh.',
+    metaDescription: 'Candid and editorial wedding photography for every ritual, from haldi to reception. 2 days, a team of 5, 800 edited photos, film and album, from ₹1.7 lakh.',
   },
   'service/cinematic-wedding-films': {
     metaTitle: 'Cinematic Wedding Film Services | Shoot At Sight',
@@ -34,20 +34,20 @@ const defaults = [
     '## Every event, start to finish',
     '- Haldi and mehendi, often at home or a smaller venue\n- Sangeet and reception evenings\n- The muhurtham and wedding ceremony, including early-morning rituals\n- Getting ready, family portraits and the couple portraits in between',
     '## What is included',
-    '- A lead photographer and a second shooter on the wedding day, so both sides of the family and every ritual are covered\n- Additional photographers for larger weddings, on request\n- A refined, timeless edit with true-to-life skin tones, not heavy filters\n- A private online gallery with full-resolution downloads you can share with family\n- Edited photographs delivered within 6–8 weeks',
+    '- Two photographers, two videographers and a director, covering the muhurtham and the reception over 2 days\n- 800 colour-corrected photos, all the raw images, a cinematic film, a reel and a magazine-style album\n- Additional photographers for larger weddings, on request\n- A refined, timeless edit with true-to-life skin tones, not heavy filters\n- A private online gallery with full-resolution downloads you can share with family\n- First 150 photos in 5 to 6 working days, and the full package in 45 to 50 days',
     '## Candid and editorial',
     'Ceremonies and family moments are photographed candidly, without staging. For couple portraits we can also work in a styled, fashion-led way; see [editorial wedding photography](/editorial-wedding-photography-bangalore). Browse complete weddings in our [wedding portfolio](/portfolio/wedding), including [Raghu Dixit & Varijashree](/portfolio/wedding/raghudixith-varijashree) and [Aishwarya & Akshay](/portfolio/wedding/aishwarya-and-akshay).',
     '## How booking works',
-    '- Tell us your dates, venues and the events you want photographed\n- We suggest the coverage and team size for your wedding and send a quote\n- Before the wedding, we plan the timeline and your must-have family photographs with you\n- After the wedding, your edited gallery arrives within 6–8 weeks',
+    '- Tell us your dates, venues and the events you want photographed\n- We suggest the coverage and team size for your wedding and send a quote\n- Before the wedding, we plan the timeline and your must-have family photographs with you\n- After the wedding, the full package arrives in 45 to 50 days',
     '## Add films, drone and a pre-wedding shoot',
-    'Add a [cinematic wedding film](/wedding-films-bangalore), [drone coverage](/drone-wedding-coverage) where the venue allows it, or a [pre-wedding shoot in Bangalore](/services/pre-wedding-photography). We also travel for [destination weddings](/destination-wedding-photographer).',
+    'Add a [cinematic wedding film](/wedding-films-bangalore), [drone coverage](/drone-wedding-coverage) where the venue allows it, or a [pre-wedding shoot in Bangalore](/pre-wedding-photographer-bangalore). We also travel for [destination weddings](/destination-wedding-photographer).',
     '## Price',
     'Wedding photography and film packages start at ₹1.7 lakh. The final quote depends on the number of events, hours of coverage and team size; see [wedding photography packages and cost in Bangalore](/wedding-photography-packages-bangalore), or [contact us](/contact) with your dates.',
   ].join('\n\n'), faqs: [
     { q: 'Which wedding events do you photograph?', a: 'All of them, if you want: haldi, mehendi, sangeet, the wedding ceremony and the reception. You choose which events to cover, and the quote is built around them.' },
-    { q: 'How many photographers will be at our wedding?', a: 'Our standard packages include a lead photographer and a second shooter. Additional photographers can be added for larger weddings.' },
-    { q: 'How long until we get our wedding photos?', a: 'Edited photographs are delivered within 6–8 weeks of the wedding, through a private online gallery with full-resolution downloads.' },
-    { q: 'How much does wedding photography cost?', a: 'Our wedding photography and film packages start at ₹1.7 lakh. The final price depends on the number of events, hours of coverage, team size and add-ons such as films or drone coverage.' },
+    { q: 'How many photographers will be at our wedding?', a: 'Our wedding package includes two photographers, two videographers and a director. Additional photographers can be added for larger weddings.' },
+    { q: 'How long until we get our wedding photos?', a: 'The first 150 photos arrive in 5 to 6 working days and the full package in 45 to 50 days, through a private online gallery with full-resolution downloads.' },
+    { q: 'How much does wedding photography cost?', a: 'Our wedding photography and film packages start at ₹1.7 lakh. The final price depends on the number of events, hours of coverage, team size and add-ons such as a pre-wedding shoot or drone coverage.' },
     { q: 'Do you photograph weddings outside Bangalore?', a: 'Yes. Most of our weddings are in and around Bangalore, and we also travel across India and abroad; travel and stay are billed separately.' },
   ] },
   { kind: 'service', slug: 'cinematic-wedding-films', title: 'Cinematic Wedding Films', body: [
@@ -59,11 +59,11 @@ const defaults = [
     '## Watch real films',
     'See wedding and pre-wedding films from our couples on the [films page](/films).',
     '## Film with photography, or on its own',
-    'Films can be added to any [wedding photography](/services/wedding-photography) package or booked on their own. Add [drone coverage](/drone-wedding-coverage) for aerial shots of your venue where the airspace and venue allow it. Packages start at ₹1.7 lakh; see [wedding photography packages and cost in Bangalore](/wedding-photography-packages-bangalore).',
+    'Our [wedding photography](/wedding-photography-bangalore) package includes one cinematic film and one reel, and films can also be booked on their own. Add [drone coverage](/drone-wedding-coverage) for aerial shots of your venue where the airspace and venue allow it. Packages start at ₹1.7 lakh; see [wedding photography packages and cost in Bangalore](/wedding-photography-packages-bangalore).',
   ].join('\n\n'), faqs: [
     { q: 'How long is a wedding highlight film?', a: 'Highlight films usually run 3–5 minutes. Full-length documentary films are longer and keep the ceremonies and speeches in more detail.' },
     { q: 'When will our wedding film be ready?', a: 'Highlight films take 8–12 weeks. Full-length documentary films can take up to 16 weeks.' },
-    { q: 'Can we book a wedding film without photography?', a: 'Yes. Films can be added to any photography package or booked as a standalone service.' },
+    { q: 'Can we book a wedding film without photography?', a: 'Yes. A film and a reel are part of our wedding package, and films can also be booked as a standalone service.' },
   ] },
   { kind: 'service', slug: 'pre-wedding-photography', title: 'Pre-Wedding Shoot in Bangalore', body: [
     'A pre-wedding shoot is a relaxed session for the two of you before the wedding: photos, a short film, or both. We are a Bengaluru studio, so most of our pre-wedding shoots happen in and around Bangalore, and we also travel to Mysore, Ooty and abroad.',
@@ -92,7 +92,7 @@ const defaults = [
     '## Where we can fly',
     'Bangalore has a lot of restricted airspace, including the areas around HAL Airport, Kempegowda International Airport and Yelahanka Air Force Station. We check your venue against the government airspace map while planning, the venue must also allow drones, and weather can still rule out a flight. If aerial coverage is not possible at your venue, we tell you before you book it. Read more about [drone wedding videography in Bangalore](/drone-wedding-coverage).',
     '## How to book',
-    'Drone coverage is planned as part of your [wedding photography](/services/wedding-photography) or wedding film, not as a separate shoot. See [wedding photography packages and cost in Bangalore](/wedding-photography-packages-bangalore), or [contact us](/contact) with your venue.',
+    'Drone coverage is planned as part of your [wedding photography](/wedding-photography-bangalore) or wedding film, not as a separate shoot. See [wedding photography packages and cost in Bangalore](/wedding-photography-packages-bangalore), or [contact us](/contact) with your venue.',
   ].join('\n\n'), faqs: [
     { q: 'Can you fly a drone at any wedding venue in Bangalore?', a: 'No. Several areas, including around HAL Airport, Kempegowda International Airport and Yelahanka Air Force Station, are restricted airspace. The venue must also permit drones, and weather can rule out a flight. We check this while planning.' },
     { q: 'Is drone coverage booked separately?', a: 'It is planned as part of your wedding photography or film, where the venue and airspace allow it.' },

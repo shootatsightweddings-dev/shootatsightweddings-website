@@ -39,6 +39,9 @@ const BASE_URL = `http://localhost:${PORT}`;
 // published ("public": true in landingPageRoutes.json).
 const LANDING = JSON.parse(readFileSync(path.join(__dirname, '../src/data/landingPageRoutes.json'), 'utf8'));
 
+// Pages that now 301 to another page: not prerendered or listed in the sitemap.
+const MERGED = JSON.parse(readFileSync(path.join(__dirname, '../src/data/mergedPages.json'), 'utf8'));
+
 const STATIC_ROUTES = [
   { path: '/', changefreq: 'weekly', priority: '1.0' },
   { path: '/about', changefreq: 'monthly', priority: '0.8' },
@@ -184,10 +187,11 @@ function buildLlmsTxt(routes) {
 - Weddings covered: 250+
 - Rating: 5.0 from 83 couples on WedMeGood
 - Services: candid and editorial wedding photography, cinematic wedding films (3–5 minute highlight films and full-length documentary films), pre-wedding shoots, drone coverage where airspace and the venue allow it, wedding albums
-- Team on the day: a lead photographer and a second shooter
-- Price: wedding photography and film packages start at ₹1.7 lakh
+- Team on the day: two photographers, two videographers and a director
+- Price: wedding photography and film packages start at ₹1.7 lakh, for 2 days (muhurtham and reception)
+- Package includes: 800 colour-corrected photos, all raw images, one cinematic film, one reel, a magazine-style album and an online gallery with photo recognition
 - Payment terms: 30% at booking, 60% on the event day, 10% before delivery
-- Delivery: edited photos in 6–8 weeks, films in 8–12 weeks
+- Delivery: first 150 photos in 5 to 6 working days, full wedding package in 45 to 50 days
 - Pre-wedding shoots: booked on their own or with a wedding package; in Bangalore (Cubbon Park, Lalbagh, Nandi Hills and more), Mysore, Ooty, and abroad in Paris, Dubai and Europe
 - Where we work: Bangalore, Udupi, Hyderabad, Mysore, Chennai and across India; abroad in Paris, Dubai, Europe and Sydney
 - Bangalore venues in the portfolio: Tridalam Resort, Vara The Pavilion (Yelahanka), Royalton Leisure and Happy Retreats KAI
@@ -265,7 +269,7 @@ async function main() {
     if (!pageResponse.ok) throw new Error('Could not enumerate published service and location pages');
     const { pages: contentPages = [] } = await pageResponse.json();
     const dynamicRoutes = [
-      ...contentPages.map(page=>({path:`/${page.kind === 'service' ? 'services' : 'locations'}/${page.slug}`,changefreq:'monthly',priority:'0.7',lastmod:page.updatedAt})),
+      ...contentPages.map(page=>({path:`/${page.kind === 'service' ? 'services' : 'locations'}/${page.slug}`,changefreq:'monthly',priority:'0.7',lastmod:page.updatedAt})).filter(route=>!MERGED[route.path]),
       ...shoots.map((s) => ({
         path: shootPath(s),
         changefreq: 'monthly',
