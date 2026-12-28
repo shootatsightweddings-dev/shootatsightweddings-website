@@ -27,7 +27,7 @@ const defaultFaqs = [
     items: [
       {
         q: "How many photographers will be present on the wedding day?",
-        a: "Our standard packages include a lead photographer and a second shooter to ensure every angle and candid moment is covered — from the bridal prep to the reception. For larger events, additional photographers can be arranged."
+        a: "Two. Our wedding package has a team of five: two photographers, two videographers and a director. For larger events, additional photographers can be arranged."
       },
       {
         q: "What style of photography do you specialise in?",
@@ -35,7 +35,7 @@ const defaultFaqs = [
       },
       {
         q: "Do you also offer wedding films?",
-        a: "Yes! We offer cinematic wedding films ranging from short highlight reels (3–5 minutes) to full-length documentary films. Films can be added to any photography package or booked as a standalone service."
+        a: "Yes! We offer cinematic wedding films ranging from short highlight reels (3–5 minutes) to full-length documentary films. A cinematic film and a reel are part of our wedding package, and films can also be booked on their own."
       },
       {
         q: "Can we request specific shots or poses?",
@@ -73,7 +73,7 @@ const defaultFaqs = [
       },
       {
         q: "Is a second shooter included in all packages?",
-        a: "Most of our packages include a second photographer. For intimate or elopement-style weddings, a single photographer may be sufficient. We will advise based on your wedding timeline and guest count."
+        a: "Yes. Our wedding package includes two photographers, along with two videographers and a director."
       },
     ],
   },

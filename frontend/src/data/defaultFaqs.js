@@ -10,9 +10,9 @@ export const defaultFaqs = [
   {
     category: 'PHOTOGRAPHY & FILMS',
     items: [
-      { q: 'How many photographers will be present on the wedding day?', a: 'Our standard packages include a lead photographer and a second shooter to ensure every angle and candid moment is covered — from the bridal prep to the reception. For larger events, additional photographers can be arranged.' },
+      { q: 'How many photographers will be present on the wedding day?', a: 'Two. Our wedding package has a team of five: two photographers, two videographers and a director. For larger events, additional photographers can be arranged.' },
       { q: 'What style of photography do you specialise in?', a: 'We shoot in a high-end editorial, documentary style — raw, cinematic, and emotive. We focus on unscripted moments, architectural light, and the quiet emotions that define your story. You can explore our portfolio to get a feel for our signature aesthetic.' },
-      { q: 'Do you also offer wedding films?', a: 'Yes! We offer cinematic wedding films ranging from short highlight reels (3–5 minutes) to full-length documentary films. Films can be added to any photography package or booked as a standalone service.' },
+      { q: 'Do you also offer wedding films?', a: 'Yes! We offer cinematic wedding films ranging from short highlight reels (3–5 minutes) to full-length documentary films. A cinematic film and a reel are part of our wedding package, and films can also be booked on their own.' },
       { q: 'Can we request specific shots or poses?', a: 'Of course! We encourage you to share a mood board or inspiration images before the wedding. While we work best with natural, unposed moments, we always ensure your must-have portraits and family formals are captured perfectly.' },
     ],
   },
@@ -29,7 +29,7 @@ export const defaultFaqs = [
     items: [
       { q: 'What are your packages and pricing?', a: 'Wedding photography and film packages start at ₹1.7 lakh, tailored to the scale and vision of your celebration. Please visit our Contact page or reach out via WhatsApp to receive a customised quote based on your wedding details.' },
       { q: 'Do you offer engagement or pre-wedding shoots?', a: 'Yes! Pre-wedding shoots are one of our favourite sessions — it gives us a chance to understand how you move together and helps you feel comfortable in front of our cameras before the big day. Pre-wedding sessions are available as add-ons or as standalone bookings.' },
-      { q: 'Is a second shooter included in all packages?', a: 'Most of our packages include a second photographer. For intimate or elopement-style weddings, a single photographer may be sufficient. We will advise based on your wedding timeline and guest count.' },
+      { q: 'Is a second shooter included in all packages?', a: 'Yes. Our wedding package includes two photographers, along with two videographers and a director.' },
     ],
   },
 ];

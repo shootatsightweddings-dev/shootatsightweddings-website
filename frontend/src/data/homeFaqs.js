@@ -7,7 +7,7 @@ export const homeFaqs = [
   },
   {
     q: 'What does a Shoot At Sight wedding package include?',
-    a: 'Our standard packages include a lead photographer and a second shooter, and cinematic wedding films can be added. Edited photographs arrive in 6–8 weeks and highlight films in 8–12 weeks. Details are on our [packages page](/wedding-photography-packages-bangalore).',
+    a: 'Our wedding package covers 2 days with two photographers, two videographers and a director. It includes 800 colour-corrected photos, a cinematic film, a reel and an album, delivered in 45 to 50 days. Details are on our [packages page](/wedding-photography-packages-bangalore).',
   },
   {
     q: 'How do we book Shoot At Sight for our wedding?',
