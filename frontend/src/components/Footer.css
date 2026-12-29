@@ -440,10 +440,10 @@
   }
 }
 
-/* ── Service page links (4 per row; 2 on phones), then the hubs ── */
+/* ── Service page links (3 per row; 2 on phones), then the hubs ── */
 .ft-explore {
   display: grid;
-  grid-template-columns: repeat(4, max-content);
+  grid-template-columns: repeat(3, max-content);
   justify-content: center;
   justify-items: center;
   gap: 12px 36px;

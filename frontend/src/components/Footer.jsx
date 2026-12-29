@@ -21,6 +21,12 @@ const navLinks = [
   { to: "/contact",  label: "CONTACT" },
 ];
 
+// Weddings lead the footer: of the pre-wedding pages only the main one is
+// listed, and it links on to the location and destination guides.
+const footerPages = landingPages.filter(
+  (page) => !page.path.startsWith("/pre-wedding-") || page.path === "/pre-wedding-photographer-bangalore"
+);
+
 
 const Footer = () => {
   const location = useLocation();
@@ -137,7 +143,7 @@ const Footer = () => {
           via landingPageRoutes.json, plus the services/locations hubs. */}
       {LANDING_PAGES_PUBLIC && (
         <nav aria-label="Wedding photography services" className="ft-explore">
-          {landingPages.map((page) => (
+          {footerPages.map((page) => (
             <Link key={page.path} className="ft-nav-link" to={page.path}>{page.navLabel}</Link>
           ))}
         </nav>

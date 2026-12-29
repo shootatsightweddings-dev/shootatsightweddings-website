@@ -173,7 +173,7 @@ function buildLlmsTxt(routes) {
   }).filter(Boolean);
   return `# Shoot At Sight Weddings
 
-> Wedding photography and film studio in Bengaluru (Bangalore), India, led by founder Pavithra. Candid and editorial wedding photography, cinematic wedding films, pre-wedding shoots and drone coverage, in Bangalore, across India and abroad. Rated 5.0 by 83 couples on WedMeGood. Packages start at ₹1.7 lakh.
+> Wedding photography and film studio in Bengaluru (Bangalore), India, led by founder Pavithra. Candid and editorial wedding photography, cinematic wedding films, pre-wedding shoots and drone coverage, in Bangalore, across India and abroad. Rated 5.0 by 83 couples on WedMeGood. Packages: ₹75,000 (one day), ₹1.3 lakh and ₹1.7 lakh (main package).
 
 - Studio: #7, Sindhoor, 2nd Cross Rd, Venugopal Reddy Layout, Arekere, Bengaluru, Karnataka 560076
 - Phone: +91 99002 33338
@@ -186,12 +186,14 @@ function buildLlmsTxt(routes) {
 - Founder and lead photographer: Pavithra
 - Weddings covered: 250+
 - Rating: 5.0 from 83 couples on WedMeGood
-- Services: candid and editorial wedding photography, cinematic wedding films (3–5 minute highlight films and full-length documentary films), pre-wedding shoots, drone coverage where airspace and the venue allow it, wedding albums
-- Team on the day: two photographers, two videographers and a director
-- Price: wedding photography and film packages start at ₹1.7 lakh, for 2 days (muhurtham and reception)
-- Package includes: 800 colour-corrected photos, all raw images, one cinematic film, one reel, a magazine-style album and an online gallery with photo recognition
+- Services: candid and editorial wedding photography, cinematic wedding films (about 5–7 minutes), drone coverage where airspace and the venue allow it, pre-wedding shoots, wedding albums (extra charge)
+- Team on the day (main package): two photographers, two videographers and a director
+- One-day wedding package, ₹75,000: 7–8 hours of coverage on one day, with the same deliverables as the main package
+- Affordable wedding package, ₹1.3 lakh: all raw images, the best 80 edited photos in 5–6 working days, 400–800 edited photos in 15–20 working days, one cinematic film and one reel; the couple provides a 1 TB SSD
+- Main wedding package, ₹1.7 lakh: 2 days (muhurtham and reception), 800 colour-corrected photos, all raw images, one cinematic film, one reel and an online gallery with photo recognition
+- Album: not included in any package; charged separately
 - Payment terms: 30% at booking, 60% on the event day, 10% before delivery
-- Delivery: first 150 photos in 5 to 6 working days, full wedding package in 45 to 50 days
+- Delivery (main package): the first 150 of the 800 photos in 5 to 6 working days; all photos, the film and the reel within 45 to 50 days
 - Pre-wedding shoots: booked on their own or with a wedding package; in Bangalore (Cubbon Park, Lalbagh, Nandi Hills and more), Mysore, Ooty, and abroad in Paris, Dubai and Europe
 - Where we work: Bangalore, Udupi, Hyderabad, Mysore, Chennai and across India; abroad in Paris, Dubai, Europe and Sydney
 - Bangalore venues in the portfolio: Tridalam Resort, Vara The Pavilion (Yelahanka), Royalton Leisure and Happy Retreats KAI
