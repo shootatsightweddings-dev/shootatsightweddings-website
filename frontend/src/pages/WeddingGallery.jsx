@@ -11,7 +11,7 @@ import "./WeddingGallery.css";
 const WeddingGallery = () => {
   useSEO({
     title: "Real Wedding Photos, Bangalore & Beyond | Shoot At Sight",
-    description: "See complete wedding galleries: Raghu Dixit & Varijashree, an Udupi beach wedding, Hyderabad, Sydney and more. Candid and editorial, from ₹1.7 lakh.",
+    description: "See complete wedding galleries: Raghu Dixit & Varijashree, an Udupi beach wedding, Hyderabad, Sydney and more. Candid and editorial, from ₹75,000.",
   });
 
   const [verticalShoots, setVerticalShoots] = useState([]);

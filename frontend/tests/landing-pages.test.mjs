@@ -53,10 +53,10 @@ test('meta titles and descriptions are present, unique and reasonably sized', ()
   }
 });
 
-test('no competitor pricing appears on the pages', () => {
+test('only the studio’s own package prices appear on the pages', () => {
   for (const page of landingPages) {
     const prices = allText(page).match(/₹\s?[\d.,]+\s?(lakh|L|,000)?/gi) || [];
-    for (const price of prices) assert.match(price, /₹1\.7 lakh/, `${page.path} mentions an unconfirmed price: ${price}`);
+    for (const price of prices) assert.match(price.trim(), /^₹(1\.7 lakh|1\.3 lakh|75,000[.,]?)$/, `${page.path} mentions an unconfirmed price: ${price}`);
   }
 });
 

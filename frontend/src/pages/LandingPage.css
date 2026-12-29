@@ -27,6 +27,9 @@
 .landing-page a:not(.btn-premium) { color:var(--accent); text-decoration:underline; text-underline-offset:3px; }
 .lp-table-wrap { overflow-x:auto; margin:8px 0 20px; }
 .lp-table-wrap table { width:100%; border-collapse:collapse; font-size:16px; min-width:480px; }
+.lp-table-wrap .lp-table-wide { min-width:720px; }
+/* Row labels stay in view while the comparison table scrolls sideways. */
+.lp-table-wrap .lp-table-wide th:first-child { position:sticky; left:0; background:var(--bg-color); }
 .lp-table-wrap th, .lp-table-wrap td { text-align:left; padding:12px 14px; border-bottom:1px solid #8d756b44; vertical-align:top; color:var(--text-secondary); }
 .lp-table-wrap thead th { font-family:var(--font-sans); font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--text-primary); }
 .lp-table-wrap tbody th { color:var(--text-primary); font-weight:600; }

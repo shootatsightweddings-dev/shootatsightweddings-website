@@ -34,7 +34,7 @@ const Contact = () => {
 
   useSEO({
     title: 'Book a Wedding Photographer in Bangalore | Shoot At Sight',
-    description: `Check your wedding date: call or WhatsApp ${contactContent.phone}, or email us. Packages from ₹1.7 lakh. Rated 5.0 on WedMeGood by 83 couples.`,
+    description: `Check your wedding date: call or WhatsApp ${contactContent.phone}, or email us. Packages from ₹75,000. Rated 5.0 on WedMeGood by 83 couples.`,
     ogImage: contactContent.contactImg,
   });
 
@@ -241,7 +241,10 @@ ${form.vision}`
                   required
                 >
                   <option value="" disabled>Select Package</option>
-                  <option value="Wedding Package (₹1.7 Lakh)">Wedding Package (₹1.7 Lakh)</option>
+                  <option value="One-Day Wedding Package (₹75,000)">One-Day Wedding Package (₹75,000)</option>
+                  <option value="Affordable Wedding Package (₹1.3 Lakh)">Affordable Wedding Package (₹1.3 Lakh)</option>
+                  <option value="Main Wedding Package (₹1.7 Lakh)">Main Wedding Package (₹1.7 Lakh)</option>
+                  <option value="Not sure yet">Not sure yet</option>
                 </select>
               </div>
 

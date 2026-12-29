@@ -46,7 +46,7 @@ function mainSchema(page) {
       author: { '@id': `${origin}/#business` }, publisher: { '@id': `${origin}/#business` },
     }];
   }
-  const { serviceType, areaServed, price } = page.schema;
+  const { serviceType, areaServed, packages } = page.schema;
   return [{
     '@context': 'https://schema.org', '@type': 'Service', '@id': `${url}#service`,
     name: page.h1, serviceType, description: page.metaDescription, url,
@@ -57,10 +57,7 @@ function mainSchema(page) {
       ? areaServed.map((a) => (typeof a === 'string' ? { '@type': 'Country', name: a } : { '@type': a.type, name: a.name }))
       : areaServed ? { '@type': areaServed === 'India' ? 'Country' : 'City', name: areaServed } : undefined,
     image: absolute(page.hero?.src),
-    offers: price ? {
-      '@type': 'Offer', priceCurrency: 'INR', url,
-      priceSpecification: { '@type': 'PriceSpecification', priceCurrency: 'INR', minPrice: Number(price) },
-    } : undefined,
+    offers: packages?.map(({ name, price }) => ({ '@type': 'Offer', name, price, priceCurrency: 'INR', url })),
   }];
 }
 
@@ -170,7 +167,7 @@ function Section({ section, index }) {
       {section.bullets && <ul>{section.bullets.map((text, i) => <li key={i}>{inline(text, `${index}-b${i}`)}</li>)}</ul>}
       {section.table && (
         <div className="lp-table-wrap">
-          <table>
+          <table className={section.table.head.length > 3 ? 'lp-table-wide' : undefined}>
             <thead><tr>{section.table.head.map(h => <th key={h} scope="col">{h}</th>)}</tr></thead>
             <tbody>{section.table.rows.map((row, r) => (
               <tr key={r}>{row.map((cell, c) => c === 0 ? <th key={c} scope="row">{inline(cell, `${index}-${r}-${c}`)}</th> : <td key={c}>{inline(cell, `${index}-${r}-${c}`)}</td>)}</tr>

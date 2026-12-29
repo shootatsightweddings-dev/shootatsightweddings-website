@@ -29,7 +29,7 @@ const Home = () => {
 
   useSEO({
     title: 'Wedding Photographer in Bangalore | Shoot At Sight Weddings',
-    description: 'Candid & editorial wedding photography and cinematic films in Bangalore. 250+ weddings, rated 5.0 on WedMeGood (83 reviews). Packages from ₹1.7 lakh.',
+    description: 'Candid & editorial wedding photography and cinematic films in Bangalore. 250+ weddings, rated 5.0 on WedMeGood (83 reviews). Packages from ₹75,000.',
     ogImage: '/NAVEEN%20AND%20KATE/SYD08467.webp',
     jsonLd: [
       {

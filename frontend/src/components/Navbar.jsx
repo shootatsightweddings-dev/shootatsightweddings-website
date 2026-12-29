@@ -44,6 +44,7 @@ const Navbar = () => {
               <Link to="/about" className="nav-link-item">ABOUT</Link>
               <Link to="/portfolio" className="nav-link-item">PORTFOLIO</Link>
               <Link to="/films" className="nav-link-item">FILMS</Link>
+              <Link to="/wedding-photography-packages-bangalore" className="nav-link-item">PACKAGES</Link>
               <Link to="/blog" className="nav-link-item">BLOG</Link>
               <Link to="/faq" className="nav-link-item">FAQ</Link>
               <Link to="/contact" className="nav-link-item">CONTACT</Link>
@@ -89,14 +90,17 @@ const Navbar = () => {
             <Link to="/films" className="mobile-menu-link-item" onClick={toggleMenu}>
               <span>04 //</span> FILMS
             </Link>
+            <Link to="/wedding-photography-packages-bangalore" className="mobile-menu-link-item" onClick={toggleMenu}>
+              <span>05 //</span> PACKAGES
+            </Link>
             <Link to="/blog" className="mobile-menu-link-item" onClick={toggleMenu}>
-              <span>05 //</span> BLOG
+              <span>06 //</span> BLOG
             </Link>
             <Link to="/faq" className="mobile-menu-link-item" onClick={toggleMenu}>
-              <span>06 //</span> FAQ
+              <span>07 //</span> FAQ
             </Link>
             <Link to="/contact" className="mobile-menu-link-item" onClick={toggleMenu}>
-              <span>07 //</span> CONTACT
+              <span>08 //</span> CONTACT
             </Link>
           </div>
 

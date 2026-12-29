@@ -10,16 +10,16 @@ export const defaultFaqs = [
   {
     category: 'PHOTOGRAPHY & FILMS',
     items: [
-      { q: 'How many photographers will be present on the wedding day?', a: 'Two. Our wedding package has a team of five: two photographers, two videographers and a director. For larger events, additional photographers can be arranged.' },
+      { q: 'How many photographers will be present on the wedding day?', a: 'In our main wedding package, two. It has a team of five: two photographers, two videographers and a director. For larger events, additional photographers can be arranged.' },
       { q: 'What style of photography do you specialise in?', a: 'We shoot in a high-end editorial, documentary style — raw, cinematic, and emotive. We focus on unscripted moments, architectural light, and the quiet emotions that define your story. You can explore our portfolio to get a feel for our signature aesthetic.' },
-      { q: 'Do you also offer wedding films?', a: 'Yes! We offer cinematic wedding films ranging from short highlight reels (3–5 minutes) to full-length documentary films. A cinematic film and a reel are part of our wedding package, and films can also be booked on their own.' },
+      { q: 'Do you also offer wedding films?', a: 'Yes! We offer cinematic wedding films of about 5–7 minutes. A cinematic film and a reel are part of every wedding package, and films can also be booked on their own.' },
       { q: 'Can we request specific shots or poses?', a: 'Of course! We encourage you to share a mood board or inspiration images before the wedding. While we work best with natural, unposed moments, we always ensure your must-have portraits and family formals are captured perfectly.' },
     ],
   },
   {
     category: 'DELIVERY & EDITING',
     items: [
-      { q: 'How long does it take to receive our photos and films?', a: 'Edited photographs are delivered within 6–8 weeks of your wedding date. Wedding highlight films take 8–12 weeks. Full-length documentary films may take up to 16 weeks due to the depth of editing involved.' },
+      { q: 'How long does it take to receive our photos and films?', a: 'All photos, the cinematic film and the reel are delivered within 45–50 days. In our main package, the first 150 of your 800 photos arrive in 5–6 working days. In the ₹1.3 lakh package, the complete edited photo set arrives in 15–20 working days.' },
       { q: 'How will our photos and videos be delivered?', a: 'All images are delivered via a private online gallery where you can download full-resolution files, share with family and friends, and order prints directly. Videos are shared via a private streaming link.' },
       { q: 'What editing style do you apply to photos?', a: 'We apply a refined, timeless edit — true-to-life skin tones, balanced contrast, and cinematic warmth. We do not apply heavy presets or filters that could look dated in years to come. Our goal is photos you will cherish forever.' },
     ],
@@ -27,9 +27,9 @@ export const defaultFaqs = [
   {
     category: 'PRICING & PACKAGES',
     items: [
-      { q: 'What are your packages and pricing?', a: 'Wedding photography and film packages start at ₹1.7 lakh, tailored to the scale and vision of your celebration. Please visit our Contact page or reach out via WhatsApp to receive a customised quote based on your wedding details.' },
+      { q: 'What are your packages and pricing?', a: 'Our packages cost ₹75,000 for a one-day wedding, ₹1.3 lakh for our more affordable full-wedding package and ₹1.7 lakh for our main 2-day package. Each includes edited photos, all the raw images, a cinematic film and a reel; an album is an extra charge. Please visit our Contact page or reach out via WhatsApp to receive a customised quote based on your wedding details.' },
       { q: 'Do you offer engagement or pre-wedding shoots?', a: 'Yes! Pre-wedding shoots are one of our favourite sessions — it gives us a chance to understand how you move together and helps you feel comfortable in front of our cameras before the big day. Pre-wedding sessions are available as add-ons or as standalone bookings.' },
-      { q: 'Is a second shooter included in all packages?', a: 'Yes. Our wedding package includes two photographers, along with two videographers and a director.' },
+      { q: 'Is a second shooter included in all packages?', a: 'Our main ₹1.7 lakh package includes two photographers, along with two videographers and a director. For the other packages, we confirm the team in your quote.' },
     ],
   },
 ];
