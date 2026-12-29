@@ -42,12 +42,12 @@ const defaults = [
     '## Add films, drone and a pre-wedding shoot',
     'Add a [cinematic wedding film](/wedding-films-bangalore), [drone coverage](/drone-wedding-coverage) where the venue allows it, or a [pre-wedding shoot in Bangalore](/pre-wedding-photographer-bangalore). We also travel for [destination weddings](/destination-wedding-photographer).',
     '## Price',
-    'Our packages cost ₹75,000 for a one-day wedding, ₹1.3 lakh for our more affordable full-wedding package and ₹1.7 lakh for our main 2-day package. The final quote depends on the number of events, hours of coverage and team size; see [wedding photography packages and cost in Bangalore](/wedding-photography-packages-bangalore), or [contact us](/contact) with your dates.',
+    'Our packages cost ₹75,000 for a one-day wedding, ₹1.3 lakh for our more affordable 2-day package and ₹1.7 lakh for our main 2-day package. The final quote depends on the number of events, hours of coverage and team size; see [wedding photography packages and cost in Bangalore](/wedding-photography-packages-bangalore), or [contact us](/contact) with your dates.',
   ].join('\n\n'), faqs: [
     { q: 'Which wedding events do you photograph?', a: 'All of them, if you want: haldi, mehendi, sangeet, the wedding ceremony and the reception. You choose which events to cover, and the quote is built around them.' },
-    { q: 'How many photographers will be at our wedding?', a: 'Our main wedding package includes two photographers, two videographers and a director. Additional photographers can be added for larger weddings.' },
+    { q: 'How many photographers will be at our wedding?', a: 'Our main wedding package includes two photographers, two videographers and a director. The one-day package has one photographer and one videographer. Additional photographers can be added for larger weddings.' },
     { q: 'How long until we get our wedding photos?', a: 'In our main package, the first 150 of your 800 photos arrive in 5 to 6 working days and everything within 45 to 50 days, through a private online gallery with full-resolution downloads.' },
-    { q: 'How much does wedding photography cost?', a: 'Our packages cost ₹75,000 for a one-day wedding, ₹1.3 lakh for our more affordable full-wedding package and ₹1.7 lakh for our main 2-day package. The final price depends on the number of events, hours of coverage, team size and add-ons.' },
+    { q: 'How much does wedding photography cost?', a: 'Our packages cost ₹75,000 for a one-day wedding, ₹1.3 lakh for our more affordable 2-day package and ₹1.7 lakh for our main 2-day package. The final price depends on the number of events, hours of coverage, team size and add-ons.' },
     { q: 'Do you photograph weddings outside Bangalore?', a: 'Yes. Most of our weddings are in and around Bangalore, and we also travel across India and abroad; travel and stay are billed separately.' },
   ] },
   { kind: 'service', slug: 'cinematic-wedding-films', title: 'Cinematic Wedding Films', body: [
