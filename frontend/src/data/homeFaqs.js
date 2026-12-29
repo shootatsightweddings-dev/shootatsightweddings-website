@@ -3,7 +3,7 @@
 export const homeFaqs = [
   {
     q: 'How much does a wedding photographer cost in Bangalore?',
-    a: 'Our packages cost ₹75,000 for a one-day wedding, ₹1.3 lakh for our more affordable full-wedding package and ₹1.7 lakh for our main 2-day package. Photographers charge either per day or as a full package, so ask what each quote includes. See [our packages and pricing guide](/wedding-photography-packages-bangalore) for how to compare.',
+    a: 'Our packages cost ₹75,000 for a one-day wedding, ₹1.3 lakh for our more affordable 2-day package and ₹1.7 lakh for our main 2-day package. Photographers charge either per day or as a full package, so ask what each quote includes. See [our packages and pricing guide](/wedding-photography-packages-bangalore) for how to compare.',
   },
   {
     q: 'What does a Shoot At Sight wedding package include?',

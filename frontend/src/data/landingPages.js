@@ -46,9 +46,9 @@ const TEASER = {
 // Facts shared across pages (from FAQ.jsx / Contact.jsx).
 // Package details confirmed by the studio on 29 Dec 2026.
 const PRICE = '₹1.7 lakh'; // main package: 2 days, team of five
-const PRICE_VALUE = '₹1.3 lakh'; // more affordable package
-const PRICE_DAY = '₹75,000'; // one day, 7-8 hours
-const PACKAGE_PRICES = `${PRICE_DAY} for a one-day wedding, ${PRICE_VALUE} for our more affordable full-wedding package and ${PRICE} for our main 2-day package`;
+const PRICE_VALUE = '₹1.3 lakh'; // more affordable package: same 2 days, fewer deliverables
+const PRICE_DAY = '₹75,000'; // one day, 7-8 hours, 1 photographer and 1 videographer
+const PACKAGE_PRICES = `${PRICE_DAY} for a one-day wedding, ${PRICE_VALUE} for our more affordable 2-day package and ${PRICE} for our main 2-day package`;
 
 export const landingPages = [
   // 1 ─────────────────────────────────────────────────────────────────────
@@ -169,8 +169,8 @@ export const landingPages = [
         table: {
           head: ['Package', 'Price', 'In short'],
           rows: [
-            ['One-day wedding', PRICE_DAY, '7–8 hours on one day, with the same deliverables as the main package'],
-            ['Affordable wedding package', PRICE_VALUE, '400–800 edited photos, all raw images, one film and one reel'],
+            ['One-day wedding', PRICE_DAY, '7–8 hours on one day, one photographer and one videographer, with the same deliverables as the main package'],
+            ['Affordable wedding package', PRICE_VALUE, '2 days, 400–800 edited photos, all raw images, one film and one reel'],
             ['Main wedding package', PRICE, '2 days, a team of five, 800 edited photos, all raw images, one film and one reel'],
           ],
         },
@@ -198,7 +198,7 @@ export const landingPages = [
       { q: 'Which wedding venues in Bangalore have you worked at?', a: 'Our portfolio includes full weddings at Tridalam Resort in north Bangalore, Vara The Pavilion in Yelahanka, Royalton Leisure, and Happy Retreats KAI near Bangalore. We also photograph weddings at homes and other venues across the city.' },
       { q: 'Do you photograph South Indian weddings?', a: 'Yes. We have photographed South Indian weddings in Bangalore, including the procession and muhurtham, and a Kerala-style wedding in Chennai. Share your order of rituals with us before the day so we can plan the coverage around it.' },
       { q: 'How much does a candid wedding photographer cost in Bangalore?', a: `Our packages cost ${PACKAGE_PRICES}. The final quote depends on the number of events, hours of coverage, team size and add-ons.` },
-      { q: 'How many photographers will cover our wedding?', a: 'Our main wedding package has a team of five: two photographers, two videographers and a director. Additional photographers can be arranged for larger events.' },
+      { q: 'How many photographers will cover our wedding?', a: 'Our main wedding package has a team of five: two photographers, two videographers and a director. The one-day package has one photographer and one videographer. Additional photographers can be arranged for larger events.' },
       { q: 'How far in advance should we book?', a: 'For October to February, book 9–12 months ahead. For other months, around six months is usually sufficient.' },
       { q: 'How long until we receive our photographs?', a: 'In our main package, the first 150 of your 800 photos arrive in 5 to 6 working days, and everything is delivered within 45 to 50 days, through a private online gallery.' },
       { q: 'Which wedding events do you photograph?', a: 'All of them, if you want: haldi, mehendi, sangeet, the wedding ceremony and the reception. You choose which events to cover, and the quote is built around them.' },
@@ -1116,8 +1116,8 @@ export const landingPages = [
           head: ['', `One day: ${PRICE_DAY}`, `Affordable: ${PRICE_VALUE}`, `Main: ${PRICE}`],
           rows: [
             ['Best for', 'A wedding held on a single day', 'Couples working to a lower budget', 'A muhurtham and reception, with the full team'],
-            ['Coverage', 'One full day, 7–8 hours', 'Your wedding events, agreed in your quote', '2 days: the muhurtham and the reception'],
-            ['Team', 'Confirmed in your quote', 'Confirmed in your quote', '2 photographers, 2 videographers and 1 director'],
+            ['Coverage', 'One full day, 7–8 hours', '2 days: the muhurtham and the reception', '2 days: the muhurtham and the reception'],
+            ['Team', '1 photographer and 1 videographer', 'Confirmed in your quote', '2 photographers, 2 videographers and 1 director'],
             ['Edited photos', '800, as in the main package', '400–800', '800'],
             ['First photos', '150 of the 800 in 5–6 working days', 'Best 80 in 5–6 working days', '150 of the 800 in 5–6 working days'],
             ['Raw images', 'All of them', 'All of them, from every event covered', 'All of them'],
@@ -1139,7 +1139,7 @@ export const landingPages = [
             ['Per day, photography only', 'One photographer or a small team for a single event day', 'How many days your wedding needs in total, and whether a second shooter costs extra'],
             ['Per day, photo + video', 'A photographer and a videographer for one day', 'Whether a cinematic film edit is included or only raw or basic footage'],
             ['Full wedding package', 'All events over two or three days, a team, edited photos, and often a film', 'Which events and hours are included, delivery times and the payment schedule'],
-            ['Shoot At Sight packages', `${PRICE_DAY} for one day, or ${PRICE_VALUE} and ${PRICE} for a full wedding, each with edited photos, raw images, a cinematic film and a reel`, 'An album, extra events, a pre-wedding shoot and drone coverage can be added; travel outside Bengaluru is extra'],
+            ['Shoot At Sight packages', `${PRICE_DAY} for one day, or ${PRICE_VALUE} and ${PRICE} for 2 days, each with edited photos, raw images, a cinematic film and a reel`, 'An album, extra events, a pre-wedding shoot and drone coverage can be added; travel outside Bengaluru is extra'],
           ],
         },
       },
@@ -1170,7 +1170,7 @@ export const landingPages = [
       },
       {
         heading: `Affordable wedding package — ${PRICE_VALUE}`,
-        paragraphs: ['For couples who want their whole wedding photographed and filmed on a lower budget:'],
+        paragraphs: ['The same 2 days of coverage as the main package, the muhurtham and the reception, with a smaller set of deliverables for a lower budget:'],
         bullets: [
           'Unlimited raw images from every event covered',
           'The best 80 colour-corrected photos in 5–6 working days',
@@ -1181,7 +1181,7 @@ export const landingPages = [
       },
       {
         heading: `One-day wedding package — ${PRICE_DAY}`,
-        paragraphs: ['For weddings held on a single day. You get 7–8 hours of coverage and the same deliverables as the main package: 800 colour-corrected photos (the first 150 in 5–6 working days), all the raw images, one cinematic film and one reel, within 45–50 days.'],
+        paragraphs: ['For weddings held on a single day. You get 7–8 hours of coverage by one photographer and one videographer, and the same deliverables as the main package: 800 colour-corrected photos (the first 150 in 5–6 working days), all the raw images, one cinematic film and one reel, within 45–50 days.'],
       },
       {
         heading: 'What affects the price',
@@ -1246,7 +1246,7 @@ export const landingPages = [
       { q: 'Is a wedding film included?', a: 'Yes. All three packages include one cinematic film, about 5–7 minutes long, and one reel. Films can also be booked on their own.' },
       { q: 'How many edited photos do we get?', a: `The main and one-day packages include 800 colour-corrected images in total; the first 150 of those arrive in 5 to 6 working days. The ${PRICE_VALUE} package includes 400–800. You also receive all the raw images.` },
       { q: 'Is a wedding album included?', a: 'No. An album is not part of the package price and is charged separately. Ask for it when you request your quote.' },
-      { q: 'What is the most affordable wedding package?', a: `For a single day, the one-day package is ${PRICE_DAY} for 7–8 hours. For a full wedding on a lower budget, the ${PRICE_VALUE} package includes 400–800 edited photos, all the raw images, a cinematic film and a reel.` },
+      { q: 'What is the most affordable wedding package?', a: `For a single day, the one-day package is ${PRICE_DAY} for 7–8 hours. For a 2-day wedding on a lower budget, the ${PRICE_VALUE} package includes 400–800 edited photos, all the raw images, a cinematic film and a reel.` },
       { q: 'Are travel costs included?', a: 'No. For weddings outside Bengaluru, travel and accommodation are billed separately based on the location.' },
       { q: 'Why do wedding photography prices in Bangalore vary so much?', a: 'Quotes differ mainly in team size, hours of coverage, the number of events, and what is delivered: a film, albums or unedited images. Compare what each quote actually includes, not just the total.' },
       { q: 'Can we book a pre-wedding shoot with our wedding package?', a: 'Yes. A [pre-wedding shoot](/pre-wedding-photographer-bangalore) can be added to your wedding package or booked on its own.' },

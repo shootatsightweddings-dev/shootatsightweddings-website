@@ -188,8 +188,8 @@ function buildLlmsTxt(routes) {
 - Rating: 5.0 from 83 couples on WedMeGood
 - Services: candid and editorial wedding photography, cinematic wedding films (about 5–7 minutes), drone coverage where airspace and the venue allow it, pre-wedding shoots, wedding albums (extra charge)
 - Team on the day (main package): two photographers, two videographers and a director
-- One-day wedding package, ₹75,000: 7–8 hours of coverage on one day, with the same deliverables as the main package
-- Affordable wedding package, ₹1.3 lakh: all raw images, the best 80 edited photos in 5–6 working days, 400–800 edited photos in 15–20 working days, one cinematic film and one reel; the couple provides a 1 TB SSD
+- One-day wedding package, ₹75,000: 7–8 hours of coverage on one day by one photographer and one videographer, with the same deliverables as the main package
+- Affordable wedding package, ₹1.3 lakh: 2 days (muhurtham and reception), all raw images, the best 80 edited photos in 5–6 working days, 400–800 edited photos in 15–20 working days, one cinematic film and one reel; the couple provides a 1 TB SSD
 - Main wedding package, ₹1.7 lakh: 2 days (muhurtham and reception), 800 colour-corrected photos, all raw images, one cinematic film, one reel and an online gallery with photo recognition
 - Album: not included in any package; charged separately
 - Payment terms: 30% at booking, 60% on the event day, 10% before delivery
